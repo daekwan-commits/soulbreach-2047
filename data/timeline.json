@@ -1,0 +1,62 @@
+[
+  {
+    "year": 2026,
+    "era": "pre_flood",
+    "titleKey": "timeline.2026.title",
+    "descKey": "timeline.2026.desc"
+  },
+  {
+    "year": 2029,
+    "era": "pre_flood",
+    "titleKey": "timeline.2029.title",
+    "descKey": "timeline.2029.desc"
+  },
+  {
+    "year": 2033,
+    "era": "pre_flood",
+    "titleKey": "timeline.2033.title",
+    "descKey": "timeline.2033.desc"
+  },
+  {
+    "year": 2036,
+    "era": "soul_sync",
+    "titleKey": "timeline.2036.title",
+    "descKey": "timeline.2036.desc"
+  },
+  {
+    "year": 2039,
+    "era": "great_flood",
+    "titleKey": "timeline.2039.title",
+    "descKey": "timeline.2039.desc"
+  },
+  {
+    "year": 2041,
+    "era": "post_flood",
+    "titleKey": "timeline.2041.title",
+    "descKey": "timeline.2041.desc"
+  },
+  {
+    "year": 2043,
+    "era": "post_flood",
+    "titleKey": "timeline.2043.title",
+    "descKey": "timeline.2043.desc"
+  },
+  {
+    "year": 2045,
+    "era": "cold_neon",
+    "titleKey": "timeline.2045.title",
+    "descKey": "timeline.2045.desc"
+  },
+  {
+    "year": 2046,
+    "era": "ghost_signal",
+    "titleKey": "timeline.2046.title",
+    "descKey": "timeline.2046.desc"
+  },
+  {
+    "year": 2047,
+    "era": "present_day",
+    "titleKey": "timeline.2047.title",
+    "descKey": "timeline.2047.desc"
+  }
+]

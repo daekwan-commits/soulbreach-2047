@@ -1,0 +1,136 @@
+{
+  "assets": [
+    {
+      "id": "keyart_sky_spire",
+      "filename": "keyart_sky_spire.png",
+      "category": "district_keyart",
+      "entityId": "sky_spire",
+      "aspectRatio": "9:16",
+      "width": 756,
+      "height": 1344,
+      "bytes": 1584135,
+      "sha256": "bc0f9c5bb969cd646843f92455311cea5a5fba40da7bc157cd558d07bcb06b5c"
+    },
+    {
+      "id": "keyart_undermarket",
+      "filename": "keyart_undermarket.png",
+      "category": "district_keyart",
+      "entityId": "undermarket",
+      "aspectRatio": "9:16",
+      "width": 756,
+      "height": 1344,
+      "bytes": 1787051,
+      "sha256": "05f8a4fd7d89858d693e26adb5d37e9e64848d43e674d82e0d6d529fdc50fba6"
+    },
+    {
+      "id": "keyart_dead_tide",
+      "filename": "keyart_dead_tide.png",
+      "category": "district_keyart",
+      "entityId": "dead_tide",
+      "aspectRatio": "9:16",
+      "width": 756,
+      "height": 1344,
+      "bytes": 1524418,
+      "sha256": "0728a5970718baec56bbe712505b74f5197ebbae7b6dfe5f98afa448aff627df"
+    },
+    {
+      "id": "billboard_holo_pack",
+      "filename": "billboard_holo_pack.png",
+      "category": "texture_atlas",
+      "entityId": "billboards",
+      "aspectRatio": "16:9",
+      "width": 1344,
+      "height": 756,
+      "bytes": 1059221,
+      "sha256": "f483a678deccb5b97dfb8989f9f588f173a8abf1fc8f1c811d1e6c5b1d04dc84"
+    },
+    {
+      "id": "npc_01_sera_kang",
+      "filename": "npc_01_sera_kang.png",
+      "category": "portrait",
+      "entityId": "sera_kang",
+      "aspectRatio": "1:1",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 1318375,
+      "sha256": "f8027eb8583c7d8eac9b07f184f5ffb3a969df36068b9b2a3e6dfb7d1e1e0a87"
+    },
+    {
+      "id": "npc_02_doc_voss",
+      "filename": "npc_02_doc_voss.png",
+      "category": "portrait",
+      "entityId": "doc_voss",
+      "aspectRatio": "1:1",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 1482499,
+      "sha256": "446ee2f514c6c0a456b7edeb278cc49e970aa388e6b580566b872c5ff5f3ab11"
+    },
+    {
+      "id": "npc_03_zero_mori",
+      "filename": "npc_03_zero_mori.png",
+      "category": "portrait",
+      "entityId": "zero_mori",
+      "aspectRatio": "1:1",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 1446472,
+      "sha256": "fda3357241e32cf4ae4f62cac75af9c6b0e23670b1ccee529c3320be4c32d6bb"
+    },
+    {
+      "id": "npc_04_captain_reyes",
+      "filename": "npc_04_captain_reyes.png",
+      "category": "portrait",
+      "entityId": "captain_reyes",
+      "aspectRatio": "1:1",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 1464982,
+      "sha256": "787c47e6a259b8ebcb9cea3c6d5ea699373b69112956e7a683f34734436d65d1"
+    },
+    {
+      "id": "npc_05_lyra_chen",
+      "filename": "npc_05_lyra_chen.png",
+      "category": "portrait",
+      "entityId": "lyra_chen",
+      "aspectRatio": "1:1",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 1496587,
+      "sha256": "93c1c79d3ed32e97cdacc3a20a7d355b71d32c08bd3907e8cf825dc1f50b08af"
+    },
+    {
+      "id": "npc_06_boss_jin",
+      "filename": "npc_06_boss_jin.png",
+      "category": "portrait",
+      "entityId": "boss_jin",
+      "aspectRatio": "1:1",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 1331069,
+      "sha256": "1d1fc4a4103e0edb3c0868d41b9815b29c450717e22ba7ecda6f1d666f27c6c7"
+    },
+    {
+      "id": "npc_07_mama_solis",
+      "filename": "npc_07_mama_solis.png",
+      "category": "portrait",
+      "entityId": "mama_solis",
+      "aspectRatio": "1:1",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 1498863,
+      "sha256": "50baf3d78ffce64a85afb88483fe4fe2f203fd1413c9a5f08163b3ef40a3a210"
+    },
+    {
+      "id": "npc_08_detective_han",
+      "filename": "npc_08_detective_han.png",
+      "category": "portrait",
+      "entityId": "detective_han",
+      "aspectRatio": "1:1",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 1498751,
+      "sha256": "8904eecbfe84f025aa8c9538b13e4bcf063b8e43c40dfbf321bbd17d945b8583"
+    }
+  ]
+}

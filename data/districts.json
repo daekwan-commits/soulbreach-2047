@@ -1,0 +1,227 @@
+[
+  {
+    "id": "sky_spire",
+    "nameKey": "district.sky_spire.name",
+    "summaryKey": "district.sky_spire.summary",
+    "elevationRangeM": {
+      "min": 180,
+      "max": 820
+    },
+    "weather": "stratospheric_mist",
+    "weatherKey": "district.sky_spire.weather",
+    "accentHex": "#38BDF8",
+    "secondaryHex": "#F5D08A",
+    "keyArtFile": "keyart_sky_spire.png",
+    "factions": ["orbis_kagura", "pacifica_watch"],
+    "landmarks": [
+      {
+        "id": "lm_orbital_anchor_crown",
+        "nameKey": "district.sky_spire.landmark.orbital_anchor.name",
+        "descKey": "district.sky_spire.landmark.orbital_anchor.desc",
+        "elevationM": 820
+      },
+      {
+        "id": "lm_spire_lab_14",
+        "nameKey": "district.sky_spire.landmark.lab_14.name",
+        "descKey": "district.sky_spire.landmark.lab_14.desc",
+        "elevationM": 540
+      },
+      {
+        "id": "lm_watch_command_deck",
+        "nameKey": "district.sky_spire.landmark.watch_deck.name",
+        "descKey": "district.sky_spire.landmark.watch_deck.desc",
+        "elevationM": 310
+      },
+      {
+        "id": "lm_kagura_rotunda",
+        "nameKey": "district.sky_spire.landmark.rotunda.name",
+        "descKey": "district.sky_spire.landmark.rotunda.desc",
+        "elevationM": 640
+      }
+    ],
+    "enemyArchetypes": [
+      {
+        "id": "en_aegis_enforcer",
+        "nameKey": "district.sky_spire.enemy.aegis_enforcer.name",
+        "descKey": "district.sky_spire.enemy.aegis_enforcer.desc",
+        "threatTier": 3,
+        "weakness": "electrical"
+      },
+      {
+        "id": "en_kagura_sniper",
+        "nameKey": "district.sky_spire.enemy.kagura_sniper.name",
+        "descKey": "district.sky_spire.enemy.kagura_sniper.desc",
+        "threatTier": 4,
+        "weakness": "optics"
+      },
+      {
+        "id": "en_watch_drone",
+        "nameKey": "district.sky_spire.enemy.watch_drone.name",
+        "descKey": "district.sky_spire.enemy.watch_drone.desc",
+        "threatTier": 2,
+        "weakness": "hijack"
+      }
+    ],
+    "skywayRoute": {
+      "id": "skyway_alpha_01",
+      "code": "SKYWAY-ALPHA-01",
+      "nameKey": "district.sky_spire.skyway.name",
+      "descKey": "district.sky_spire.skyway.desc",
+      "startElevationM": 240,
+      "endElevationM": 610,
+      "speedLimitKmh": 360
+    }
+  },
+  {
+    "id": "undermarket",
+    "nameKey": "district.undermarket.name",
+    "summaryKey": "district.undermarket.summary",
+    "elevationRangeM": {
+      "min": 0,
+      "max": 179
+    },
+    "weather": "acid_rain_noir",
+    "weatherKey": "district.undermarket.weather",
+    "accentHex": "#F43F5E",
+    "secondaryHex": "#22D3EE",
+    "keyArtFile": "keyart_undermarket.png",
+    "factions": ["chrome_tigers", "civic_front", "pacifica_watch"],
+    "landmarks": [
+      {
+        "id": "lm_tiger_neon_arcade",
+        "nameKey": "district.undermarket.landmark.tiger_arcade.name",
+        "descKey": "district.undermarket.landmark.tiger_arcade.desc",
+        "elevationM": 92
+      },
+      {
+        "id": "lm_voss_clinic",
+        "nameKey": "district.undermarket.landmark.voss_clinic.name",
+        "descKey": "district.undermarket.landmark.voss_clinic.desc",
+        "elevationM": 38
+      },
+      {
+        "id": "lm_civic_relay_tower",
+        "nameKey": "district.undermarket.landmark.civic_relay.name",
+        "descKey": "district.undermarket.landmark.civic_relay.desc",
+        "elevationM": 148
+      },
+      {
+        "id": "lm_solis_lounge",
+        "nameKey": "district.undermarket.landmark.solis_lounge.name",
+        "descKey": "district.undermarket.landmark.solis_lounge.desc",
+        "elevationM": 66
+      },
+      {
+        "id": "lm_zero_elevation_lock",
+        "nameKey": "district.undermarket.landmark.zero_lock.name",
+        "descKey": "district.undermarket.landmark.zero_lock.desc",
+        "elevationM": 0
+      }
+    ],
+    "enemyArchetypes": [
+      {
+        "id": "en_tiger_bladerunner",
+        "nameKey": "district.undermarket.enemy.tiger_bladerunner.name",
+        "descKey": "district.undermarket.enemy.tiger_bladerunner.desc",
+        "threatTier": 3,
+        "weakness": "parry"
+      },
+      {
+        "id": "en_scavenger_gunner",
+        "nameKey": "district.undermarket.enemy.scavenger_gunner.name",
+        "descKey": "district.undermarket.enemy.scavenger_gunner.desc",
+        "threatTier": 2,
+        "weakness": "thermal"
+      },
+      {
+        "id": "en_rogue_riot_mech",
+        "nameKey": "district.undermarket.enemy.riot_mech.name",
+        "descKey": "district.undermarket.enemy.riot_mech.desc",
+        "threatTier": 4,
+        "weakness": "rear_core"
+      }
+    ],
+    "skywayRoute": {
+      "id": "skyway_neon_02",
+      "code": "SKYWAY-NEON-02",
+      "nameKey": "district.undermarket.skyway.name",
+      "descKey": "district.undermarket.skyway.desc",
+      "startElevationM": 12,
+      "endElevationM": 155,
+      "speedLimitKmh": 300
+    }
+  },
+  {
+    "id": "dead_tide",
+    "nameKey": "district.dead_tide.name",
+    "summaryKey": "district.dead_tide.summary",
+    "elevationRangeM": {
+      "min": -120,
+      "max": -1
+    },
+    "weather": "submerged_abyss",
+    "weatherKey": "district.dead_tide.weather",
+    "accentHex": "#A855F7",
+    "secondaryHex": "#14B8A6",
+    "keyArtFile": "keyart_dead_tide.png",
+    "factions": ["blackwall_syndicate", "pacifica_watch"],
+    "landmarks": [
+      {
+        "id": "lm_flooded_metro_4",
+        "nameKey": "district.dead_tide.landmark.flooded_metro.name",
+        "descKey": "district.dead_tide.landmark.flooded_metro.desc",
+        "elevationM": -34
+      },
+      {
+        "id": "lm_north_sluice_04",
+        "nameKey": "district.dead_tide.landmark.sluice_04.name",
+        "descKey": "district.dead_tide.landmark.sluice_04.desc",
+        "elevationM": -58
+      },
+      {
+        "id": "lm_blackwall_vault_0",
+        "nameKey": "district.dead_tide.landmark.vault_zero.name",
+        "descKey": "district.dead_tide.landmark.vault_zero.desc",
+        "elevationM": -108
+      },
+      {
+        "id": "lm_ghost_buoy_relay",
+        "nameKey": "district.dead_tide.landmark.ghost_buoy.name",
+        "descKey": "district.dead_tide.landmark.ghost_buoy.desc",
+        "elevationM": -18
+      }
+    ],
+    "enemyArchetypes": [
+      {
+        "id": "en_blackwall_cultist",
+        "nameKey": "district.dead_tide.enemy.blackwall_cultist.name",
+        "descKey": "district.dead_tide.enemy.blackwall_cultist.desc",
+        "threatTier": 3,
+        "weakness": "purge"
+      },
+      {
+        "id": "en_submerged_automaton",
+        "nameKey": "district.dead_tide.enemy.submerged_automaton.name",
+        "descKey": "district.dead_tide.enemy.submerged_automaton.desc",
+        "threatTier": 4,
+        "weakness": "electrical"
+      },
+      {
+        "id": "en_nyx_phantom_echo",
+        "nameKey": "district.dead_tide.enemy.phantom_echo.name",
+        "descKey": "district.dead_tide.enemy.phantom_echo.desc",
+        "threatTier": 5,
+        "weakness": "purge"
+      }
+    ],
+    "skywayRoute": {
+      "id": "skyway_abyss_03",
+      "code": "SKYWAY-ABYSS-03",
+      "nameKey": "district.dead_tide.skyway.name",
+      "descKey": "district.dead_tide.skyway.desc",
+      "startElevationM": -15,
+      "endElevationM": -105,
+      "speedLimitKmh": 240
+    }
+  }
+]
