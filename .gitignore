@@ -1,0 +1,53 @@
+# Unity generated folders
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+[Rr]ecordings/
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+*.unityproj
+*.sln.docstates
+unity-project/*.csproj
+unity-project/*.sln
+unity-project/.vs/
+unity-project/.idea/
+
+# .NET / C# build outputs
+src/**/bin/
+src/**/obj/
+*.user
+*.suo
+TestResults/
+
+# Node.js / TypeScript backend
+backend/node_modules/
+backend/dist/
+backend/data/*.db
+backend/data/*.sqlite*
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# Environment & secrets
+.env
+.env.local
+.env.*.local
+*.pem
+*.keystore
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.swp
+*~
+__pycache__/
+*.pyc
