@@ -1,0 +1,200 @@
+[
+  {
+    "id": "cw_os_street_deck_mk2",
+    "nameKey": "cw.cw_os_street_deck_mk2.name",
+    "descKey": "cw.cw_os_street_deck_mk2.desc",
+    "slot": "neural_os",
+    "rarity": "R",
+    "craftShardCost": 60,
+    "salvageShardValue": 15,
+    "stats": { "hp": 20, "armor": 5, "ram": 4, "critRate": 0.02, "dpsBonus": 0.04, "timeDilation": 0.0, "blackwallResist": 0.05 },
+    "inBannerIds": ["banner_soul_sync_01", "banner_blackwall_echo_01"]
+  },
+  {
+    "id": "cw_os_orbis_netlink",
+    "nameKey": "cw.cw_os_orbis_netlink.name",
+    "descKey": "cw.cw_os_orbis_netlink.desc",
+    "slot": "neural_os",
+    "rarity": "SR",
+    "craftShardCost": 240,
+    "salvageShardValue": 60,
+    "stats": { "hp": 45, "armor": 10, "ram": 6, "critRate": 0.05, "dpsBonus": 0.10, "timeDilation": 0.0, "blackwallResist": 0.12 },
+    "inBannerIds": ["banner_soul_sync_01"]
+  },
+  {
+    "id": "cw_os_civic_mesh",
+    "nameKey": "cw.cw_os_civic_mesh.name",
+    "descKey": "cw.cw_os_civic_mesh.desc",
+    "slot": "neural_os",
+    "rarity": "SR",
+    "craftShardCost": 240,
+    "salvageShardValue": 60,
+    "stats": { "hp": 60, "armor": 12, "ram": 6, "critRate": 0.04, "dpsBonus": 0.08, "timeDilation": 0.0, "blackwallResist": 0.18 },
+    "inBannerIds": ["banner_blackwall_echo_01"]
+  },
+  {
+    "id": "cw_os_nyx_whisper",
+    "nameKey": "cw.cw_os_nyx_whisper.name",
+    "descKey": "cw.cw_os_nyx_whisper.desc",
+    "slot": "neural_os",
+    "rarity": "SSR",
+    "craftShardCost": 960,
+    "salvageShardValue": 240,
+    "stats": { "hp": 80, "armor": 15, "ram": 9, "critRate": 0.09, "dpsBonus": 0.22, "timeDilation": 0.0, "blackwallResist": 0.35 },
+    "inBannerIds": ["banner_blackwall_echo_01"]
+  },
+  {
+    "id": "cw_os_kagura_sovereign",
+    "nameKey": "cw.cw_os_kagura_sovereign.name",
+    "descKey": "cw.cw_os_kagura_sovereign.desc",
+    "slot": "neural_os",
+    "rarity": "SSR",
+    "craftShardCost": 960,
+    "salvageShardValue": 240,
+    "stats": { "hp": 110, "armor": 22, "ram": 8, "critRate": 0.08, "dpsBonus": 0.20, "timeDilation": 0.05, "blackwallResist": 0.28 },
+    "inBannerIds": ["banner_soul_sync_01"]
+  },
+  {
+    "id": "cw_sande_reflex_chip",
+    "nameKey": "cw.cw_sande_reflex_chip.name",
+    "descKey": "cw.cw_sande_reflex_chip.desc",
+    "slot": "sandevistan",
+    "rarity": "R",
+    "craftShardCost": 60,
+    "salvageShardValue": 15,
+    "stats": { "hp": 15, "armor": 5, "ram": 0, "critRate": 0.04, "dpsBonus": 0.05, "timeDilation": 0.25, "blackwallResist": 0.0 },
+    "inBannerIds": ["banner_soul_sync_01", "banner_blackwall_echo_01"]
+  },
+  {
+    "id": "cw_sande_tiger_fang",
+    "nameKey": "cw.cw_sande_tiger_fang.name",
+    "descKey": "cw.cw_sande_tiger_fang.desc",
+    "slot": "sandevistan",
+    "rarity": "SR",
+    "craftShardCost": 240,
+    "salvageShardValue": 60,
+    "stats": { "hp": 35, "armor": 8, "ram": 0, "critRate": 0.10, "dpsBonus": 0.14, "timeDilation": 0.45, "blackwallResist": 0.0 },
+    "inBannerIds": ["banner_soul_sync_01"]
+  },
+  {
+    "id": "cw_sande_watch_tempo",
+    "nameKey": "cw.cw_sande_watch_tempo.name",
+    "descKey": "cw.cw_sande_watch_tempo.desc",
+    "slot": "sandevistan",
+    "rarity": "SR",
+    "craftShardCost": 240,
+    "salvageShardValue": 60,
+    "stats": { "hp": 50, "armor": 14, "ram": 1, "critRate": 0.07, "dpsBonus": 0.11, "timeDilation": 0.40, "blackwallResist": 0.06 },
+    "inBannerIds": ["banner_blackwall_echo_01"]
+  },
+  {
+    "id": "cw_sande_zero_hour",
+    "nameKey": "cw.cw_sande_zero_hour.name",
+    "descKey": "cw.cw_sande_zero_hour.desc",
+    "slot": "sandevistan",
+    "rarity": "SSR",
+    "craftShardCost": 960,
+    "salvageShardValue": 240,
+    "stats": { "hp": 70, "armor": 16, "ram": 2, "critRate": 0.16, "dpsBonus": 0.26, "timeDilation": 0.70, "blackwallResist": 0.10 },
+    "inBannerIds": ["banner_soul_sync_01"]
+  },
+  {
+    "id": "cw_opt_kiro_lite",
+    "nameKey": "cw.cw_opt_kiro_lite.name",
+    "descKey": "cw.cw_opt_kiro_lite.desc",
+    "slot": "optics",
+    "rarity": "R",
+    "craftShardCost": 60,
+    "salvageShardValue": 15,
+    "stats": { "hp": 10, "armor": 3, "ram": 1, "critRate": 0.05, "dpsBonus": 0.03, "timeDilation": 0.0, "blackwallResist": 0.02 },
+    "inBannerIds": ["banner_soul_sync_01", "banner_blackwall_echo_01"]
+  },
+  {
+    "id": "cw_opt_rain_piercer",
+    "nameKey": "cw.cw_opt_rain_piercer.name",
+    "descKey": "cw.cw_opt_rain_piercer.desc",
+    "slot": "optics",
+    "rarity": "R",
+    "craftShardCost": 60,
+    "salvageShardValue": 15,
+    "stats": { "hp": 15, "armor": 4, "ram": 1, "critRate": 0.06, "dpsBonus": 0.04, "timeDilation": 0.0, "blackwallResist": 0.04 },
+    "inBannerIds": ["banner_soul_sync_01", "banner_blackwall_echo_01"]
+  },
+  {
+    "id": "cw_opt_han_forensic",
+    "nameKey": "cw.cw_opt_han_forensic.name",
+    "descKey": "cw.cw_opt_han_forensic.desc",
+    "slot": "optics",
+    "rarity": "SR",
+    "craftShardCost": 240,
+    "salvageShardValue": 60,
+    "stats": { "hp": 30, "armor": 8, "ram": 2, "critRate": 0.12, "dpsBonus": 0.09, "timeDilation": 0.0, "blackwallResist": 0.10 },
+    "inBannerIds": ["banner_blackwall_echo_01"]
+  },
+  {
+    "id": "cw_opt_solis_broker",
+    "nameKey": "cw.cw_opt_solis_broker.name",
+    "descKey": "cw.cw_opt_solis_broker.desc",
+    "slot": "optics",
+    "rarity": "SR",
+    "craftShardCost": 240,
+    "salvageShardValue": 60,
+    "stats": { "hp": 25, "armor": 6, "ram": 3, "critRate": 0.11, "dpsBonus": 0.10, "timeDilation": 0.0, "blackwallResist": 0.08 },
+    "inBannerIds": ["banner_soul_sync_01"]
+  },
+  {
+    "id": "cw_opt_oracle_eye",
+    "nameKey": "cw.cw_opt_oracle_eye.name",
+    "descKey": "cw.cw_opt_oracle_eye.desc",
+    "slot": "optics",
+    "rarity": "SSR",
+    "craftShardCost": 960,
+    "salvageShardValue": 240,
+    "stats": { "hp": 55, "armor": 12, "ram": 4, "critRate": 0.20, "dpsBonus": 0.18, "timeDilation": 0.05, "blackwallResist": 0.22 },
+    "inBannerIds": ["banner_blackwall_echo_01"]
+  },
+  {
+    "id": "cw_frm_dock_subdermal",
+    "nameKey": "cw.cw_frm_dock_subdermal.name",
+    "descKey": "cw.cw_frm_dock_subdermal.desc",
+    "slot": "frame",
+    "rarity": "R",
+    "craftShardCost": 60,
+    "salvageShardValue": 15,
+    "stats": { "hp": 60, "armor": 18, "ram": 0, "critRate": 0.0, "dpsBonus": 0.02, "timeDilation": 0.0, "blackwallResist": 0.05 },
+    "inBannerIds": ["banner_soul_sync_01", "banner_blackwall_echo_01"]
+  },
+  {
+    "id": "cw_frm_ballast_plate",
+    "nameKey": "cw.cw_frm_ballast_plate.name",
+    "descKey": "cw.cw_frm_ballast_plate.desc",
+    "slot": "frame",
+    "rarity": "R",
+    "craftShardCost": 60,
+    "salvageShardValue": 15,
+    "stats": { "hp": 75, "armor": 22, "ram": 0, "critRate": 0.0, "dpsBonus": 0.01, "timeDilation": 0.0, "blackwallResist": 0.08 },
+    "inBannerIds": ["banner_soul_sync_01", "banner_blackwall_echo_01"]
+  },
+  {
+    "id": "cw_frm_chrome_carapace",
+    "nameKey": "cw.cw_frm_chrome_carapace.name",
+    "descKey": "cw.cw_frm_chrome_carapace.desc",
+    "slot": "frame",
+    "rarity": "SR",
+    "craftShardCost": 240,
+    "salvageShardValue": 60,
+    "stats": { "hp": 140, "armor": 42, "ram": 1, "critRate": 0.02, "dpsBonus": 0.06, "timeDilation": 0.0, "blackwallResist": 0.14 },
+    "inBannerIds": ["banner_soul_sync_01"]
+  },
+  {
+    "id": "cw_frm_aegis_orbital",
+    "nameKey": "cw.cw_frm_aegis_orbital.name",
+    "descKey": "cw.cw_frm_aegis_orbital.desc",
+    "slot": "frame",
+    "rarity": "SSR",
+    "craftShardCost": 960,
+    "salvageShardValue": 240,
+    "stats": { "hp": 260, "armor": 75, "ram": 2, "critRate": 0.05, "dpsBonus": 0.12, "timeDilation": 0.0, "blackwallResist": 0.30 },
+    "inBannerIds": ["banner_blackwall_echo_01"]
+  }
+]

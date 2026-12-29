@@ -1,0 +1,102 @@
+[
+  {
+    "id": "orbis_kagura",
+    "nameKey": "faction.orbis_kagura.name",
+    "summaryKey": "faction.orbis_kagura.summary",
+    "ideologyKey": "faction.orbis_kagura.ideology",
+    "accentHex": "#38BDF8",
+    "territoryPct": 32,
+    "homeDistrict": "sky_spire",
+    "leaderName": "Kenji Kagura",
+    "leaderNameKey": "faction.orbis_kagura.leader",
+    "rivals": ["civic_front", "blackwall_syndicate"],
+    "allies": ["pacifica_watch"],
+    "repTiers": [
+      { "id": "hostile", "labelKey": "rep.hostile", "minRep": -100, "maxRep": -50, "shopPriceModifier": 1.5 },
+      { "id": "wary", "labelKey": "rep.wary", "minRep": -49, "maxRep": -10, "shopPriceModifier": 1.2 },
+      { "id": "neutral", "labelKey": "rep.neutral", "minRep": -9, "maxRep": 19, "shopPriceModifier": 1.0 },
+      { "id": "allied", "labelKey": "rep.allied", "minRep": 20, "maxRep": 59, "shopPriceModifier": 0.85 },
+      { "id": "exalted", "labelKey": "rep.exalted", "minRep": 60, "maxRep": 100, "shopPriceModifier": 0.75 }
+    ]
+  },
+  {
+    "id": "pacifica_watch",
+    "nameKey": "faction.pacifica_watch.name",
+    "summaryKey": "faction.pacifica_watch.summary",
+    "ideologyKey": "faction.pacifica_watch.ideology",
+    "accentHex": "#60A5FA",
+    "territoryPct": 20,
+    "homeDistrict": "sky_spire",
+    "leaderName": "Commander Isabella Cruz",
+    "leaderNameKey": "faction.pacifica_watch.leader",
+    "rivals": ["blackwall_syndicate", "chrome_tigers"],
+    "allies": ["orbis_kagura"],
+    "repTiers": [
+      { "id": "hostile", "labelKey": "rep.hostile", "minRep": -100, "maxRep": -50, "shopPriceModifier": 1.5 },
+      { "id": "wary", "labelKey": "rep.wary", "minRep": -49, "maxRep": -10, "shopPriceModifier": 1.2 },
+      { "id": "neutral", "labelKey": "rep.neutral", "minRep": -9, "maxRep": 19, "shopPriceModifier": 1.0 },
+      { "id": "allied", "labelKey": "rep.allied", "minRep": 20, "maxRep": 59, "shopPriceModifier": 0.85 },
+      { "id": "exalted", "labelKey": "rep.exalted", "minRep": 60, "maxRep": 100, "shopPriceModifier": 0.75 }
+    ]
+  },
+  {
+    "id": "chrome_tigers",
+    "nameKey": "faction.chrome_tigers.name",
+    "summaryKey": "faction.chrome_tigers.summary",
+    "ideologyKey": "faction.chrome_tigers.ideology",
+    "accentHex": "#F43F5E",
+    "territoryPct": 18,
+    "homeDistrict": "undermarket",
+    "leaderName": "Jin Tae-Oh",
+    "leaderNameKey": "faction.chrome_tigers.leader",
+    "rivals": ["orbis_kagura", "pacifica_watch"],
+    "allies": ["civic_front"],
+    "repTiers": [
+      { "id": "hostile", "labelKey": "rep.hostile", "minRep": -100, "maxRep": -50, "shopPriceModifier": 1.5 },
+      { "id": "wary", "labelKey": "rep.wary", "minRep": -49, "maxRep": -10, "shopPriceModifier": 1.2 },
+      { "id": "neutral", "labelKey": "rep.neutral", "minRep": -9, "maxRep": 19, "shopPriceModifier": 1.0 },
+      { "id": "allied", "labelKey": "rep.allied", "minRep": 20, "maxRep": 59, "shopPriceModifier": 0.85 },
+      { "id": "exalted", "labelKey": "rep.exalted", "minRep": 60, "maxRep": 100, "shopPriceModifier": 0.75 }
+    ]
+  },
+  {
+    "id": "civic_front",
+    "nameKey": "faction.civic_front.name",
+    "summaryKey": "faction.civic_front.summary",
+    "ideologyKey": "faction.civic_front.ideology",
+    "accentHex": "#10B981",
+    "territoryPct": 16,
+    "homeDistrict": "undermarket",
+    "leaderName": "Lyra Chen",
+    "leaderNameKey": "faction.civic_front.leader",
+    "rivals": ["orbis_kagura", "blackwall_syndicate"],
+    "allies": ["chrome_tigers"],
+    "repTiers": [
+      { "id": "hostile", "labelKey": "rep.hostile", "minRep": -100, "maxRep": -50, "shopPriceModifier": 1.5 },
+      { "id": "wary", "labelKey": "rep.wary", "minRep": -49, "maxRep": -10, "shopPriceModifier": 1.2 },
+      { "id": "neutral", "labelKey": "rep.neutral", "minRep": -9, "maxRep": 19, "shopPriceModifier": 1.0 },
+      { "id": "allied", "labelKey": "rep.allied", "minRep": 20, "maxRep": 59, "shopPriceModifier": 0.85 },
+      { "id": "exalted", "labelKey": "rep.exalted", "minRep": 60, "maxRep": 100, "shopPriceModifier": 0.75 }
+    ]
+  },
+  {
+    "id": "blackwall_syndicate",
+    "nameKey": "faction.blackwall_syndicate.name",
+    "summaryKey": "faction.blackwall_syndicate.summary",
+    "ideologyKey": "faction.blackwall_syndicate.ideology",
+    "accentHex": "#A855F7",
+    "territoryPct": 14,
+    "homeDistrict": "dead_tide",
+    "leaderName": "Zero Mori",
+    "leaderNameKey": "faction.blackwall_syndicate.leader",
+    "rivals": ["orbis_kagura", "pacifica_watch", "civic_front"],
+    "allies": [],
+    "repTiers": [
+      { "id": "hostile", "labelKey": "rep.hostile", "minRep": -100, "maxRep": -50, "shopPriceModifier": 1.5 },
+      { "id": "wary", "labelKey": "rep.wary", "minRep": -49, "maxRep": -10, "shopPriceModifier": 1.2 },
+      { "id": "neutral", "labelKey": "rep.neutral", "minRep": -9, "maxRep": 19, "shopPriceModifier": 1.0 },
+      { "id": "allied", "labelKey": "rep.allied", "minRep": 20, "maxRep": 59, "shopPriceModifier": 0.85 },
+      { "id": "exalted", "labelKey": "rep.exalted", "minRep": 60, "maxRep": 100, "shopPriceModifier": 0.75 }
+    ]
+  }
+]

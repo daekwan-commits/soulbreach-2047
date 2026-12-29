@@ -1,0 +1,1039 @@
+openapi: 3.1.0
+info:
+  title: SOULBREACH 2047 — Halcyon-9 LiveOps API
+  version: 1.0.0
+  description: |
+    Server-authoritative Node.js 22 / TypeScript / SQLite Live-Service F2P backend for
+    SOULBREACH 2047 — Halcyon-9 (할시온-9). Master catalogs and localized strings are
+    loaded directly from `../data/` as the single source of truth.
+servers:
+  - url: http://localhost:3000
+    description: Local development server
+
+tags:
+  - name: System
+  - name: Auth
+  - name: Profile
+  - name: CloudSave
+  - name: Narrative
+  - name: Gigs
+  - name: Gacha
+  - name: Crafting
+  - name: Season
+
+paths:
+  /health:
+    get:
+      tags: [System]
+      summary: Service health check
+      operationId: getHealth
+      responses:
+        '200':
+          description: Backend is healthy
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HealthResponse'
+
+  /v1/master-data:
+    get:
+      tags: [System]
+      summary: Get master data catalogs and SHA-256 content version hash
+      operationId: getMasterData
+      parameters:
+        - name: lang
+          in: query
+          required: false
+          description: Optional localization bundle filter (`ko` or `en`). Omit for both languages.
+          schema:
+            type: string
+            enum: [ko, en]
+      responses:
+        '200':
+          description: Full master data catalog with version hash and item counts
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/MasterDataResponse'
+        '400':
+          $ref: '#/components/responses/BadRequest'
+
+  /v1/auth/guest:
+    post:
+      tags: [Auth]
+      summary: Create an anonymous guest account with starter currencies
+      operationId: createGuestAuth
+      requestBody:
+        required: false
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                username:
+                  type: string
+                  minLength: 2
+                  maxLength: 32
+      responses:
+        '201':
+          description: Guest user and starter profile created
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/AuthResponse'
+        '400':
+          $ref: '#/components/responses/BadRequest'
+
+  /v1/auth/register:
+    post:
+      tags: [Auth]
+      summary: Register a new email/password account with starter currencies
+      operationId: registerUser
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/RegisterRequest'
+      responses:
+        '201':
+          description: User account and starter profile created
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/AuthResponse'
+        '400':
+          $ref: '#/components/responses/BadRequest'
+        '409':
+          $ref: '#/components/responses/Conflict'
+
+  /v1/auth/login:
+    post:
+      tags: [Auth]
+      summary: Authenticate with email and password
+      operationId: loginUser
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/LoginRequest'
+      responses:
+        '200':
+          description: Authenticated session token and profile
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/AuthResponse'
+        '400':
+          $ref: '#/components/responses/BadRequest'
+        '401':
+          $ref: '#/components/responses/Unauthorized'
+
+  /v1/profile:
+    get:
+      tags: [Profile]
+      summary: Fetch authenticated player profile, user info, and inventory
+      operationId: getProfile
+      security:
+        - bearerAuth: []
+      responses:
+        '200':
+          description: Player profile and owned inventory
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ProfileResponse'
+        '401':
+          $ref: '#/components/responses/Unauthorized'
+        '404':
+          $ref: '#/components/responses/NotFound'
+
+  /v1/profile/lifepath:
+    post:
+      tags: [Profile]
+      summary: Select player lifepath and claim its one-time starting bonus
+      operationId: selectLifepath
+      security:
+        - bearerAuth: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [lifepath]
+              properties:
+                lifepath:
+                  $ref: '#/components/schemas/LifepathId'
+      responses:
+        '200':
+          description: Lifepath assigned and starting bonus applied
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/LifepathResponse'
+        '400':
+          $ref: '#/components/responses/BadRequest'
+        '401':
+          $ref: '#/components/responses/Unauthorized'
+        '404':
+          $ref: '#/components/responses/NotFound'
+        '409':
+          $ref: '#/components/responses/Conflict'
+
+  /v1/save:
+    get:
+      tags: [CloudSave]
+      summary: Load cloud save payload for a slot
+      operationId: getCloudSave
+      security:
+        - bearerAuth: []
+      parameters:
+        - name: slot
+          in: query
+          required: false
+          schema:
+            type: integer
+            minimum: 0
+            maximum: 9
+            default: 0
+      responses:
+        '200':
+          description: Stored cloud save record
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/CloudSaveRecord'
+        '400':
+          $ref: '#/components/responses/BadRequest'
+        '401':
+          $ref: '#/components/responses/Unauthorized'
+        '404':
+          $ref: '#/components/responses/NotFound'
+    put:
+      tags: [CloudSave]
+      summary: Upsert cloud save payload with optional optimistic version check
+      operationId: putCloudSave
+      security:
+        - bearerAuth: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/CloudSaveRequest'
+      responses:
+        '200':
+          description: Cloud save stored and version incremented
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/CloudSaveRecord'
+        '400':
+          $ref: '#/components/responses/BadRequest'
+        '401':
+          $ref: '#/components/responses/Unauthorized'
+        '409':
+          $ref: '#/components/responses/Conflict'
+
+  /v1/narrative/state:
+    get:
+      tags: [Narrative]
+      summary: Get narrative flags, faction reputation, NPC trust, and ending evaluations
+      operationId: getNarrativeState
+      security:
+        - bearerAuth: []
+      responses:
+        '200':
+          description: Current narrative state and ending evaluations
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/NarrativeStateResponse'
+        '401':
+          $ref: '#/components/responses/Unauthorized'
+
+  /v1/narrative/choice:
+    post:
+      tags: [Narrative]
+      summary: Validate and apply a dialogue choice atomically
+      operationId: submitNarrativeChoice
+      security:
+        - bearerAuth: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/NarrativeChoiceRequest'
+      responses:
+        '200':
+          description: Dialogue choice applied and narrative state updated
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/NarrativeChoiceResponse'
+        '400':
+          $ref: '#/components/responses/BadRequest'
+        '401':
+          $ref: '#/components/responses/Unauthorized'
+        '403':
+          $ref: '#/components/responses/Forbidden'
+        '404':
+          $ref: '#/components/responses/NotFound'
+
+  /v1/narrative/endings:
+    get:
+      tags: [Narrative]
+      summary: Evaluate all canonical endings and return the resolved ending
+      operationId: getNarrativeEndings
+      security:
+        - bearerAuth: []
+      responses:
+        '200':
+          description: Detailed evaluation for all 3 canonical endings
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/EndingsResolution'
+        '401':
+          $ref: '#/components/responses/Unauthorized'
+
+  /v1/gigs/daily:
+    get:
+      tags: [Gigs]
+      summary: Get the 3 deterministic UTC daily Fixer gigs (1 per district)
+      operationId: getDailyGigs
+      security:
+        - bearerAuth: []
+      parameters:
+        - name: date
+          in: query
+          required: false
+          description: Optional UTC date (`YYYY-MM-DD`). Defaults to current UTC date.
+          schema:
+            type: string
+            pattern: '^\d{4}-\d{2}-\d{2}$'
+      responses:
+        '200':
+          description: Daily Fixer gigs with player completion flags
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/DailyGigsResponse'
+        '400':
+          $ref: '#/components/responses/BadRequest'
+        '401':
+          $ref: '#/components/responses/Unauthorized'
+
+  /v1/gigs/{gigId}/complete:
+    post:
+      tags: [Gigs]
+      summary: Complete one of today's active UTC daily gigs and claim rewards
+      operationId: completeDailyGig
+      security:
+        - bearerAuth: []
+      parameters:
+        - name: gigId
+          in: path
+          required: true
+          schema:
+            type: string
+      responses:
+        '200':
+          description: Gig completed and rewards granted
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/CompleteGigResponse'
+        '400':
+          $ref: '#/components/responses/BadRequest'
+        '401':
+          $ref: '#/components/responses/Unauthorized'
+        '404':
+          $ref: '#/components/responses/NotFound'
+        '409':
+          $ref: '#/components/responses/Conflict'
+
+  /v1/banners:
+    get:
+      tags: [Gacha]
+      summary: List gacha banners, pity rules, salvage/craft costs, and optional player pity state
+      operationId: getBanners
+      security:
+        - {}
+        - bearerAuth: []
+      responses:
+        '200':
+          description: Banner configurations and pity rules
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/BannersResponse'
+        '401':
+          $ref: '#/components/responses/Unauthorized'
+
+  /v1/gacha/pull:
+    post:
+      tags: [Gacha]
+      summary: Execute 1 or 10 server-authoritative gacha pulls
+      operationId: executeGachaPull
+      security:
+        - bearerAuth: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/GachaPullRequest'
+      responses:
+        '200':
+          description: Pull results, duplicate Chrome Shard salvage, and updated pity state
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/GachaPullResponse'
+        '400':
+          $ref: '#/components/responses/BadRequest'
+        '401':
+          $ref: '#/components/responses/Unauthorized'
+        '404':
+          $ref: '#/components/responses/NotFound'
+
+  /v1/craft:
+    post:
+      tags: [Crafting]
+      summary: Deterministically craft an unowned item using Chrome Shards
+      operationId: craftItem
+      security:
+        - bearerAuth: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [itemId]
+              properties:
+                itemId:
+                  type: string
+      responses:
+        '200':
+          description: Item crafted and added to player inventory
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/CraftResponse'
+        '400':
+          $ref: '#/components/responses/BadRequest'
+        '401':
+          $ref: '#/components/responses/Unauthorized'
+        '404':
+          $ref: '#/components/responses/NotFound'
+        '409':
+          $ref: '#/components/responses/Conflict'
+
+  /v1/season/current:
+    get:
+      tags: [Season]
+      summary: Get Season 01 ("Ghost Frequency") 30-tier progress and claim status
+      operationId: getCurrentSeason
+      security:
+        - bearerAuth: []
+      responses:
+        '200':
+          description: Season progression state and all 30 tiers
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/SeasonCurrentResponse'
+        '401':
+          $ref: '#/components/responses/Unauthorized'
+
+  /v1/season/claim/{tier}:
+    post:
+      tags: [Season]
+      summary: Claim free track rewards for an unlocked Season 01 tier
+      operationId: claimSeasonTier
+      security:
+        - bearerAuth: []
+      parameters:
+        - name: tier
+          in: path
+          required: true
+          schema:
+            type: integer
+            minimum: 1
+            maximum: 30
+      responses:
+        '200':
+          description: Season tier claimed and rewards granted
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/SeasonClaimResponse'
+        '400':
+          $ref: '#/components/responses/BadRequest'
+        '401':
+          $ref: '#/components/responses/Unauthorized'
+        '404':
+          $ref: '#/components/responses/NotFound'
+        '409':
+          $ref: '#/components/responses/Conflict'
+
+components:
+  securitySchemes:
+    bearerAuth:
+      type: http
+      scheme: bearer
+      bearerFormat: JWT
+
+  responses:
+    BadRequest:
+      description: Invalid request input or insufficient currency/locked progression
+      content:
+        application/json:
+          schema:
+            $ref: '#/components/schemas/ErrorResponse'
+    Unauthorized:
+      description: Missing, invalid, or expired Bearer JWT or bad credentials
+      content:
+        application/json:
+          schema:
+            $ref: '#/components/schemas/ErrorResponse'
+    Forbidden:
+      description: Action forbidden by gameplay requirements (e.g. lifepathCheck)
+      content:
+        application/json:
+          schema:
+            $ref: '#/components/schemas/ErrorResponse'
+    NotFound:
+      description: Requested resource not found
+      content:
+        application/json:
+          schema:
+            $ref: '#/components/schemas/ErrorResponse'
+    Conflict:
+      description: Resource state conflict (duplicate email, already owned/claimed/completed, stale save version)
+      content:
+        application/json:
+          schema:
+            $ref: '#/components/schemas/ErrorResponse'
+
+  schemas:
+    ErrorResponse:
+      type: object
+      required: [error]
+      properties:
+        error:
+          type: object
+          required: [code, message]
+          properties:
+            code:
+              type: string
+            message:
+              type: string
+            details:
+              type: object
+              additionalProperties: true
+
+    LifepathId:
+      type: string
+      enum: [corpo_auditor, street_fixer, blackwall_diver]
+
+    Rarity:
+      type: string
+      enum: [R, SR, SSR]
+
+    ItemType:
+      type: string
+      enum: [cyberware, quickhack, partner]
+
+    HealthResponse:
+      type: object
+      required: [status, service, version, dataVersion, timestamp]
+      properties:
+        status:
+          type: string
+          example: ok
+        service:
+          type: string
+          example: soulbreach-2047-backend
+        version:
+          type: string
+          example: 1.0.0
+        dataVersion:
+          type: string
+        timestamp:
+          type: string
+          format: date-time
+
+    MasterDataResponse:
+      type: object
+      required: [version, counts, districts, factions, characters, quests, dialogues, cyberware, quickhacks, liveops, timeline, i18n]
+      properties:
+        version:
+          type: string
+        lang:
+          type: string
+          enum: [ko, en]
+        strings:
+          type: object
+          additionalProperties:
+            type: string
+        counts:
+          type: object
+          properties:
+            districts: { type: integer }
+            factions: { type: integer }
+            characters: { type: integer }
+            mainActs: { type: integer }
+            lifepathPrologues: { type: integer }
+            personalArcs: { type: integer }
+            dailyGigTemplates: { type: integer }
+            endings: { type: integer }
+            dialogues: { type: integer }
+            cyberware: { type: integer }
+            quickhacks: { type: integer }
+            banners: { type: integer }
+            seasonTiers: { type: integer }
+            timelineEvents: { type: integer }
+            i18nKeysKo: { type: integer }
+            i18nKeysEn: { type: integer }
+        districts: { type: array, items: { type: object, additionalProperties: true } }
+        factions: { type: array, items: { type: object, additionalProperties: true } }
+        characters: { type: array, items: { type: object, additionalProperties: true } }
+        quests: { type: object, additionalProperties: true }
+        dialogues: { type: array, items: { type: object, additionalProperties: true } }
+        cyberware: { type: array, items: { type: object, additionalProperties: true } }
+        quickhacks: { type: array, items: { type: object, additionalProperties: true } }
+        liveops: { type: object, additionalProperties: true }
+        timeline: { type: array, items: { type: object, additionalProperties: true } }
+        i18n:
+          type: object
+          additionalProperties:
+            type: object
+            additionalProperties:
+              type: string
+
+    PublicUser:
+      type: object
+      required: [id, email, username, isGuest, createdAt]
+      properties:
+        id: { type: string }
+        email: { type: string, format: email }
+        username: { type: string }
+        isGuest: { type: boolean }
+        createdAt: { type: string, format: date-time }
+
+    PlayerProfile:
+      type: object
+      required: [userId, lifepath, currentDistrict, level, credits, neuralKeys, chromeShards, seasonXp, activePartnerId, updatedAt]
+      properties:
+        userId: { type: string }
+        lifepath:
+          oneOf:
+            - $ref: '#/components/schemas/LifepathId'
+            - type: 'null'
+        currentDistrict: { type: string }
+        level: { type: integer }
+        credits: { type: integer }
+        neuralKeys: { type: integer }
+        chromeShards: { type: integer }
+        seasonXp: { type: integer }
+        activePartnerId:
+          type: [string, 'null']
+        updatedAt: { type: string, format: date-time }
+
+    InventoryItem:
+      type: object
+      required: [itemId, itemType, rarity, quantity, firstAcquiredAt]
+      properties:
+        itemId: { type: string }
+        itemType: { $ref: '#/components/schemas/ItemType' }
+        rarity: { $ref: '#/components/schemas/Rarity' }
+        quantity: { type: integer }
+        firstAcquiredAt: { type: string, format: date-time }
+
+    RegisterRequest:
+      type: object
+      required: [email, username, password]
+      properties:
+        email: { type: string, format: email }
+        username: { type: string, minLength: 2, maxLength: 32 }
+        password: { type: string, minLength: 6, maxLength: 128 }
+
+    LoginRequest:
+      type: object
+      required: [email, password]
+      properties:
+        email: { type: string, format: email }
+        password: { type: string }
+
+    AuthResponse:
+      type: object
+      required: [token, expiresAt, user, profile]
+      properties:
+        token: { type: string }
+        expiresAt: { type: string, format: date-time }
+        user: { $ref: '#/components/schemas/PublicUser' }
+        profile: { $ref: '#/components/schemas/PlayerProfile' }
+
+    ProfileResponse:
+      type: object
+      required: [user, profile, inventory]
+      properties:
+        user: { $ref: '#/components/schemas/PublicUser' }
+        profile: { $ref: '#/components/schemas/PlayerProfile' }
+        inventory:
+          type: array
+          items: { $ref: '#/components/schemas/InventoryItem' }
+
+    LifepathResponse:
+      type: object
+      required: [profile, bonus]
+      properties:
+        profile: { $ref: '#/components/schemas/PlayerProfile' }
+        bonus:
+          type: object
+          required: [creditsAdded, startDistrictId, startingItem, updatedFactionRep]
+          properties:
+            creditsAdded: { type: integer }
+            startDistrictId: { type: string }
+            startingItem: { $ref: '#/components/schemas/InventoryItem' }
+            updatedFactionRep:
+              type: object
+              additionalProperties: { type: integer }
+
+    CloudSaveRequest:
+      type: object
+      required: [payload]
+      properties:
+        slot:
+          type: integer
+          minimum: 0
+          maximum: 9
+          default: 0
+        version:
+          type: integer
+          minimum: 0
+        payload:
+          type: object
+          additionalProperties: true
+
+    CloudSaveRecord:
+      type: object
+      required: [userId, slot, version, payload, updatedAt]
+      properties:
+        userId: { type: string }
+        slot: { type: integer }
+        version: { type: integer }
+        payload: { type: object, additionalProperties: true }
+        updatedAt: { type: string, format: date-time }
+
+    NarrativeSnapshot:
+      type: object
+      required: [flags, factionReputation, npcTrust, npcBetrayed]
+      properties:
+        flags:
+          type: array
+          items: { type: string }
+        factionReputation:
+          type: object
+          additionalProperties:
+            type: integer
+            minimum: -100
+            maximum: 100
+        npcTrust:
+          type: object
+          additionalProperties:
+            type: integer
+            minimum: 0
+            maximum: 100
+        npcBetrayed:
+          type: object
+          additionalProperties:
+            type: boolean
+
+    EndingEvaluation:
+      type: object
+      required: [endingId, titleKey, summaryKey, epilogueKey, priority, isEligible, usedFallback, score, missingRequirements]
+      properties:
+        endingId: { type: string }
+        titleKey: { type: string }
+        summaryKey: { type: string }
+        epilogueKey: { type: string }
+        priority: { type: integer }
+        isEligible: { type: boolean }
+        usedFallback: { type: boolean }
+        score: { type: integer }
+        missingRequirements:
+          type: array
+          items: { type: string }
+
+    EndingsResolution:
+      type: object
+      required: [resolvedEnding, endings]
+      properties:
+        resolvedEnding: { $ref: '#/components/schemas/EndingEvaluation' }
+        endings:
+          type: array
+          items: { $ref: '#/components/schemas/EndingEvaluation' }
+
+    NarrativeStateResponse:
+      allOf:
+        - $ref: '#/components/schemas/NarrativeSnapshot'
+        - $ref: '#/components/schemas/EndingsResolution'
+
+    NarrativeChoiceRequest:
+      type: object
+      required: [dialogueId, nodeId, choiceId]
+      properties:
+        dialogueId: { type: string }
+        nodeId: { type: string }
+        choiceId: { type: string }
+
+    NarrativeChoiceResponse:
+      type: object
+      required: [dialogueId, nodeId, choiceId, nextNodeId, lifepathCheckPassed, statCheck, flagsAdded, flagsCleared, updatedFactionRep, updatedNpcTrust, state, resolvedEnding, endings]
+      properties:
+        dialogueId: { type: string }
+        nodeId: { type: string }
+        choiceId: { type: string }
+        nextNodeId:
+          type: [string, 'null']
+        lifepathCheckPassed: { type: boolean }
+        statCheck:
+          oneOf:
+            - type: object
+              properties:
+                stat: { type: string }
+                dc: { type: integer }
+            - type: 'null'
+        flagsAdded:
+          type: array
+          items: { type: string }
+        flagsCleared:
+          type: array
+          items: { type: string }
+        updatedFactionRep:
+          type: object
+          additionalProperties: { type: integer }
+        updatedNpcTrust:
+          type: object
+          additionalProperties: { type: integer }
+        state: { $ref: '#/components/schemas/NarrativeSnapshot' }
+        resolvedEnding: { $ref: '#/components/schemas/EndingEvaluation' }
+        endings:
+          type: array
+          items: { $ref: '#/components/schemas/EndingEvaluation' }
+
+    GigRewards:
+      type: object
+      required: [credits, neuralKeys, chromeShards, seasonXp]
+      properties:
+        credits: { type: integer }
+        neuralKeys: { type: integer }
+        chromeShards: { type: integer }
+        seasonXp: { type: integer }
+
+    DailyGig:
+      type: object
+      required: [gigId, templateId, utcDate, districtId, factionId, giverNpcId, titleKey, descKey, type, difficulty, rewards, completed]
+      properties:
+        gigId: { type: string }
+        templateId: { type: string }
+        utcDate: { type: string }
+        districtId: { type: string }
+        factionId: { type: string }
+        giverNpcId: { type: string }
+        titleKey: { type: string }
+        descKey: { type: string }
+        type: { type: string }
+        difficulty: { type: integer }
+        rewards: { $ref: '#/components/schemas/GigRewards' }
+        completed: { type: boolean }
+
+    DailyGigsResponse:
+      type: object
+      required: [utcDate, gigs]
+      properties:
+        utcDate: { type: string }
+        gigs:
+          type: array
+          minItems: 3
+          maxItems: 3
+          items: { $ref: '#/components/schemas/DailyGig' }
+
+    CompleteGigResponse:
+      type: object
+      required: [gigId, utcDate, completedAt, rewardsGranted, profile, unlockedSeasonTier]
+      properties:
+        gigId: { type: string }
+        utcDate: { type: string }
+        completedAt: { type: string, format: date-time }
+        rewardsGranted: { $ref: '#/components/schemas/GigRewards' }
+        profile: { $ref: '#/components/schemas/PlayerProfile' }
+        unlockedSeasonTier: { type: integer }
+
+    PityState:
+      type: object
+      required: [bannerId, pullsSinceSsr, pullsSinceSr, guaranteedFeatured, totalPulls]
+      properties:
+        bannerId: { type: string }
+        pullsSinceSsr: { type: integer }
+        pullsSinceSr: { type: integer }
+        guaranteedFeatured: { type: boolean }
+        totalPulls: { type: integer }
+
+    BannersResponse:
+      type: object
+      required: [pityRules, salvageValues, craftCosts, banners]
+      properties:
+        pityRules:
+          type: object
+          properties:
+            ssrBaseRate: { type: number }
+            srBaseRate: { type: number }
+            softPityStart: { type: integer }
+            softPityStep: { type: number }
+            hardPity: { type: integer }
+            srGuaranteeInterval: { type: integer }
+            featuredRateUpChance: { type: number }
+        salvageValues:
+          type: object
+          additionalProperties: { type: integer }
+        craftCosts:
+          type: object
+          additionalProperties: { type: integer }
+        banners:
+          type: array
+          items:
+            type: object
+            properties:
+              id: { type: string }
+              nameKey: { type: string }
+              descKey: { type: string }
+              pullCostKeys:
+                type: object
+                properties:
+                  single: { type: integer }
+                  multi: { type: integer }
+              featuredSsrIds:
+                type: array
+                items: { type: string }
+              pool:
+                type: array
+                items:
+                  type: object
+                  properties:
+                    itemId: { type: string }
+                    itemType: { $ref: '#/components/schemas/ItemType' }
+                    rarity: { $ref: '#/components/schemas/Rarity' }
+              pityState: { $ref: '#/components/schemas/PityState' }
+
+    GachaPullRequest:
+      type: object
+      required: [bannerId, count]
+      properties:
+        bannerId: { type: string }
+        count:
+          type: integer
+          enum: [1, 10]
+
+    PullOutcome:
+      type: object
+      required: [itemId, itemType, rarity, isFeatured, isDuplicate, shardsAwarded, wasSoftPity, wasHardPity, wasSrGuarantee, pullNumberSinceLastSsr, totalPullIndex, ssrProbabilityUsed]
+      properties:
+        itemId: { type: string }
+        itemType: { $ref: '#/components/schemas/ItemType' }
+        rarity: { $ref: '#/components/schemas/Rarity' }
+        isFeatured: { type: boolean }
+        isDuplicate: { type: boolean }
+        shardsAwarded: { type: integer }
+        wasSoftPity: { type: boolean }
+        wasHardPity: { type: boolean }
+        wasSrGuarantee: { type: boolean }
+        pullNumberSinceLastSsr: { type: integer }
+        totalPullIndex: { type: integer }
+        ssrProbabilityUsed: { type: number }
+
+    GachaPullResponse:
+      type: object
+      required: [bannerId, count, keysSpent, shardsAwardedTotal, pulls, pityState, currencies]
+      properties:
+        bannerId: { type: string }
+        count: { type: integer }
+        keysSpent: { type: integer }
+        shardsAwardedTotal: { type: integer }
+        pulls:
+          type: array
+          items: { $ref: '#/components/schemas/PullOutcome' }
+        pityState: { $ref: '#/components/schemas/PityState' }
+        currencies:
+          type: object
+          required: [credits, neuralKeys, chromeShards, seasonXp]
+          properties:
+            credits: { type: integer }
+            neuralKeys: { type: integer }
+            chromeShards: { type: integer }
+            seasonXp: { type: integer }
+
+    CraftResponse:
+      type: object
+      required: [itemId, itemType, rarity, shardsSpent, remainingChromeShards, inventoryItem]
+      properties:
+        itemId: { type: string }
+        itemType: { $ref: '#/components/schemas/ItemType' }
+        rarity: { $ref: '#/components/schemas/Rarity' }
+        shardsSpent: { type: integer }
+        remainingChromeShards: { type: integer }
+        inventoryItem: { $ref: '#/components/schemas/InventoryItem' }
+
+    SeasonReward:
+      type: object
+      properties:
+        credits: { type: integer }
+        neuralKeys: { type: integer }
+        chromeShards: { type: integer }
+        cosmetic: { type: string }
+
+    SeasonCurrentResponse:
+      type: object
+      required: [seasonId, nameKey, xpPerTier, maxTier, seasonXp, unlockedTier, claimedTiers, tiers]
+      properties:
+        seasonId: { type: string }
+        nameKey: { type: string }
+        xpPerTier: { type: integer }
+        maxTier: { type: integer }
+        seasonXp: { type: integer }
+        unlockedTier: { type: integer }
+        claimedTiers:
+          type: array
+          items: { type: integer }
+        tiers:
+          type: array
+          items:
+            type: object
+            required: [tier, requiredXp, isUnlocked, isClaimed, freeReward, passReward]
+            properties:
+              tier: { type: integer }
+              requiredXp: { type: integer }
+              isUnlocked: { type: boolean }
+              isClaimed: { type: boolean }
+              freeReward: { $ref: '#/components/schemas/SeasonReward' }
+              passReward: { $ref: '#/components/schemas/SeasonReward' }
+
+    SeasonClaimResponse:
+      type: object
+      required: [seasonId, tier, claimedAt, rewardsGranted, claimedTiers, profile]
+      properties:
+        seasonId: { type: string }
+        tier: { type: integer }
+        claimedAt: { type: string, format: date-time }
+        rewardsGranted: { $ref: '#/components/schemas/SeasonReward' }
+        claimedTiers:
+          type: array
+          items: { type: integer }
+        profile: { $ref: '#/components/schemas/PlayerProfile' }

@@ -1,0 +1,153 @@
+{
+  "economy": {
+    "currencies": [
+      { "id": "credits", "nameKey": "currency.credits.name", "descKey": "currency.credits.desc" },
+      { "id": "neural_keys", "nameKey": "currency.neural_keys.name", "descKey": "currency.neural_keys.desc" },
+      { "id": "chrome_shards", "nameKey": "currency.chrome_shards.name", "descKey": "currency.chrome_shards.desc" },
+      { "id": "season_xp", "nameKey": "currency.season_xp.name", "descKey": "currency.season_xp.desc" }
+    ],
+    "salvageValues": {
+      "R": 15,
+      "SR": 60,
+      "SSR": 240
+    },
+    "craftCosts": {
+      "R": 60,
+      "SR": 240,
+      "SSR": 960
+    },
+    "pity": {
+      "ssrBaseRate": 0.008,
+      "srBaseRate": 0.08,
+      "softPityStart": 65,
+      "softPityStep": 0.06,
+      "hardPity": 80,
+      "srGuaranteeInterval": 10
+    }
+  },
+  "banners": [
+    {
+      "id": "banner_soul_sync_01",
+      "nameKey": "banner.banner_soul_sync_01.name",
+      "descKey": "banner.banner_soul_sync_01.desc",
+      "pullCostKeys": {
+        "single": 1,
+        "multi": 10
+      },
+      "featuredSsrIds": [
+        "cw_os_kagura_sovereign",
+        "cw_sande_zero_hour",
+        "sera_kang",
+        "captain_reyes"
+      ],
+      "pool": [
+        { "itemId": "cw_os_kagura_sovereign", "itemType": "cyberware", "rarity": "SSR" },
+        { "itemId": "cw_sande_zero_hour", "itemType": "cyberware", "rarity": "SSR" },
+        { "itemId": "qh_soul_firewall", "itemType": "quickhack", "rarity": "SSR" },
+        { "itemId": "sera_kang", "itemType": "partner", "rarity": "SSR" },
+        { "itemId": "captain_reyes", "itemType": "partner", "rarity": "SSR" },
+        { "itemId": "boss_jin", "itemType": "partner", "rarity": "SSR" },
+        { "itemId": "cw_os_orbis_netlink", "itemType": "cyberware", "rarity": "SR" },
+        { "itemId": "cw_sande_tiger_fang", "itemType": "cyberware", "rarity": "SR" },
+        { "itemId": "cw_opt_solis_broker", "itemType": "cyberware", "rarity": "SR" },
+        { "itemId": "cw_frm_chrome_carapace", "itemType": "cyberware", "rarity": "SR" },
+        { "itemId": "qh_synapse_burn", "itemType": "quickhack", "rarity": "SR" },
+        { "itemId": "qh_memory_wipe", "itemType": "quickhack", "rarity": "SR" },
+        { "itemId": "doc_voss", "itemType": "partner", "rarity": "SR" },
+        { "itemId": "lyra_chen", "itemType": "partner", "rarity": "SR" },
+        { "itemId": "mama_solis", "itemType": "partner", "rarity": "SR" },
+        { "itemId": "cw_os_street_deck_mk2", "itemType": "cyberware", "rarity": "R" },
+        { "itemId": "cw_sande_reflex_chip", "itemType": "cyberware", "rarity": "R" },
+        { "itemId": "cw_opt_kiro_lite", "itemType": "cyberware", "rarity": "R" },
+        { "itemId": "cw_opt_rain_piercer", "itemType": "cyberware", "rarity": "R" },
+        { "itemId": "cw_frm_dock_subdermal", "itemType": "cyberware", "rarity": "R" },
+        { "itemId": "cw_frm_ballast_plate", "itemType": "cyberware", "rarity": "R" },
+        { "itemId": "qh_overheat", "itemType": "quickhack", "rarity": "R" },
+        { "itemId": "qh_short_circuit", "itemType": "quickhack", "rarity": "R" },
+        { "itemId": "qh_optic_reboot", "itemType": "quickhack", "rarity": "R" },
+        { "itemId": "qh_ping_ghost", "itemType": "quickhack", "rarity": "R" },
+        { "itemId": "qh_weapon_jam", "itemType": "quickhack", "rarity": "R" }
+      ]
+    },
+    {
+      "id": "banner_blackwall_echo_01",
+      "nameKey": "banner.banner_blackwall_echo_01.name",
+      "descKey": "banner.banner_blackwall_echo_01.desc",
+      "pullCostKeys": {
+        "single": 1,
+        "multi": 10
+      },
+      "featuredSsrIds": [
+        "cw_os_nyx_whisper",
+        "qh_blackwall_lance",
+        "zero_mori",
+        "qh_nyx_puppet"
+      ],
+      "pool": [
+        { "itemId": "cw_os_nyx_whisper", "itemType": "cyberware", "rarity": "SSR" },
+        { "itemId": "cw_opt_oracle_eye", "itemType": "cyberware", "rarity": "SSR" },
+        { "itemId": "cw_frm_aegis_orbital", "itemType": "cyberware", "rarity": "SSR" },
+        { "itemId": "qh_blackwall_lance", "itemType": "quickhack", "rarity": "SSR" },
+        { "itemId": "qh_nyx_puppet", "itemType": "quickhack", "rarity": "SSR" },
+        { "itemId": "zero_mori", "itemType": "partner", "rarity": "SSR" },
+        { "itemId": "cw_os_civic_mesh", "itemType": "cyberware", "rarity": "SR" },
+        { "itemId": "cw_sande_watch_tempo", "itemType": "cyberware", "rarity": "SR" },
+        { "itemId": "cw_opt_han_forensic", "itemType": "cyberware", "rarity": "SR" },
+        { "itemId": "qh_turret_hijack", "itemType": "quickhack", "rarity": "SR" },
+        { "itemId": "qh_cyber_purge", "itemType": "quickhack", "rarity": "SR" },
+        { "itemId": "doc_voss", "itemType": "partner", "rarity": "SR" },
+        { "itemId": "mama_solis", "itemType": "partner", "rarity": "SR" },
+        { "itemId": "detective_han", "itemType": "partner", "rarity": "SR" },
+        { "itemId": "cw_os_street_deck_mk2", "itemType": "cyberware", "rarity": "R" },
+        { "itemId": "cw_sande_reflex_chip", "itemType": "cyberware", "rarity": "R" },
+        { "itemId": "cw_opt_kiro_lite", "itemType": "cyberware", "rarity": "R" },
+        { "itemId": "cw_opt_rain_piercer", "itemType": "cyberware", "rarity": "R" },
+        { "itemId": "cw_frm_dock_subdermal", "itemType": "cyberware", "rarity": "R" },
+        { "itemId": "cw_frm_ballast_plate", "itemType": "cyberware", "rarity": "R" },
+        { "itemId": "qh_overheat", "itemType": "quickhack", "rarity": "R" },
+        { "itemId": "qh_short_circuit", "itemType": "quickhack", "rarity": "R" },
+        { "itemId": "qh_optic_reboot", "itemType": "quickhack", "rarity": "R" },
+        { "itemId": "qh_ping_ghost", "itemType": "quickhack", "rarity": "R" },
+        { "itemId": "qh_weapon_jam", "itemType": "quickhack", "rarity": "R" }
+      ]
+    }
+  ],
+  "season": {
+    "id": "season_01_ghost_frequency",
+    "nameKey": "season.ghost_frequency.name",
+    "xpPerTier": 1000,
+    "maxTier": 30,
+    "tiers": [
+      { "tier": 1, "freeReward": { "credits": 1500, "chromeShards": 30 }, "passReward": { "neuralKeys": 2, "chromeShards": 60 } },
+      { "tier": 2, "freeReward": { "neuralKeys": 1 }, "passReward": { "credits": 2500, "chromeShards": 60 } },
+      { "tier": 3, "freeReward": { "credits": 2000 }, "passReward": { "neuralKeys": 1, "cosmetic": "holo_frame_cyan_01" } },
+      { "tier": 4, "freeReward": { "chromeShards": 45 }, "passReward": { "credits": 3000, "chromeShards": 75 } },
+      { "tier": 5, "freeReward": { "neuralKeys": 2, "chromeShards": 45 }, "passReward": { "neuralKeys": 3, "chromeShards": 120 } },
+      { "tier": 6, "freeReward": { "credits": 2200 }, "passReward": { "chromeShards": 80 } },
+      { "tier": 7, "freeReward": { "chromeShards": 45 }, "passReward": { "neuralKeys": 2, "credits": 3000 } },
+      { "tier": 8, "freeReward": { "neuralKeys": 1 }, "passReward": { "chromeShards": 90 } },
+      { "tier": 9, "freeReward": { "credits": 2500 }, "passReward": { "neuralKeys": 2, "cosmetic": "trail_neon_rain_01" } },
+      { "tier": 10, "freeReward": { "neuralKeys": 3, "chromeShards": 90 }, "passReward": { "neuralKeys": 4, "chromeShards": 240 } },
+      { "tier": 11, "freeReward": { "credits": 2600 }, "passReward": { "chromeShards": 90 } },
+      { "tier": 12, "freeReward": { "chromeShards": 60 }, "passReward": { "neuralKeys": 2, "credits": 3500 } },
+      { "tier": 13, "freeReward": { "neuralKeys": 1 }, "passReward": { "chromeShards": 100 } },
+      { "tier": 14, "freeReward": { "credits": 2800 }, "passReward": { "neuralKeys": 2, "chromeShards": 100 } },
+      { "tier": 15, "freeReward": { "neuralKeys": 3, "chromeShards": 120 }, "passReward": { "neuralKeys": 4, "cosmetic": "title_ghost_listener" } },
+      { "tier": 16, "freeReward": { "credits": 3000 }, "passReward": { "chromeShards": 110 } },
+      { "tier": 17, "freeReward": { "chromeShards": 60 }, "passReward": { "neuralKeys": 2, "credits": 4000 } },
+      { "tier": 18, "freeReward": { "neuralKeys": 1 }, "passReward": { "chromeShards": 120 } },
+      { "tier": 19, "freeReward": { "credits": 3200 }, "passReward": { "neuralKeys": 2, "chromeShards": 120 } },
+      { "tier": 20, "freeReward": { "neuralKeys": 4, "chromeShards": 150 }, "passReward": { "neuralKeys": 5, "chromeShards": 300 } },
+      { "tier": 21, "freeReward": { "credits": 3500 }, "passReward": { "chromeShards": 120 } },
+      { "tier": 22, "freeReward": { "chromeShards": 75 }, "passReward": { "neuralKeys": 2, "credits": 4500 } },
+      { "tier": 23, "freeReward": { "neuralKeys": 1 }, "passReward": { "chromeShards": 130 } },
+      { "tier": 24, "freeReward": { "credits": 3800 }, "passReward": { "neuralKeys": 2, "cosmetic": "bike_decal_nyx_violet" } },
+      { "tier": 25, "freeReward": { "neuralKeys": 4, "chromeShards": 180 }, "passReward": { "neuralKeys": 5, "chromeShards": 360 } },
+      { "tier": 26, "freeReward": { "credits": 4000 }, "passReward": { "chromeShards": 140 } },
+      { "tier": 27, "freeReward": { "chromeShards": 90 }, "passReward": { "neuralKeys": 3, "credits": 5000 } },
+      { "tier": 28, "freeReward": { "neuralKeys": 2 }, "passReward": { "chromeShards": 150 } },
+      { "tier": 29, "freeReward": { "credits": 4500 }, "passReward": { "neuralKeys": 3, "chromeShards": 180 } },
+      { "tier": 30, "freeReward": { "neuralKeys": 6, "chromeShards": 300 }, "passReward": { "neuralKeys": 10, "chromeShards": 480, "cosmetic": "suit_ghost_frequency_01" } }
+    ]
+  }
+}

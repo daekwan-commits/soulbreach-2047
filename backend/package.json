@@ -1,0 +1,20 @@
+{
+  "name": "soulbreach-2047-backend",
+  "version": "1.0.0",
+  "description": "SOULBREACH 2047 — Halcyon-9 Live-Service F2P Backend (Node.js 22 / TypeScript / node:sqlite)",
+  "private": true,
+  "type": "commonjs",
+  "main": "dist/server.js",
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "test": "npm run build && node --test dist/tests/api.test.js"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.2"
+  }
+}

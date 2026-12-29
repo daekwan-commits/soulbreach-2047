@@ -1,0 +1,234 @@
+[
+  {
+    "id": "sera_kang",
+    "nameKey": "char.sera_kang.name",
+    "roleKey": "char.sera_kang.role",
+    "factionId": "orbis_kagura",
+    "districtId": "sky_spire",
+    "portraitFile": "npc_01_sera_kang.png",
+    "bioKey": "char.sera_kang.bio",
+    "secretKey": "char.sera_kang.secret",
+    "speechStyleKey": "char.sera_kang.speech",
+    "betrayalConditionKey": "char.sera_kang.betrayal",
+    "partnerSkill": {
+      "id": "neural_purge",
+      "nameKey": "skill.neural_purge.name",
+      "descKey": "skill.neural_purge.desc",
+      "cooldownSec": 18,
+      "type": "purge",
+      "power": 35
+    },
+    "relationships": [
+      { "targetId": "captain_reyes", "type": "uneasy_ally", "weight": 65 },
+      { "targetId": "doc_voss", "type": "former_colleague", "weight": 50 },
+      { "targetId": "zero_mori", "type": "ideological_rival", "weight": -70 },
+      { "targetId": "lyra_chen", "type": "secret_contact", "weight": 40 }
+    ],
+    "personalArcId": "arc_sera_kang",
+    "rarity": "SSR",
+    "inBannerIds": ["banner_soul_sync_01"]
+  },
+  {
+    "id": "doc_voss",
+    "nameKey": "char.doc_voss.name",
+    "roleKey": "char.doc_voss.role",
+    "factionId": "civic_front",
+    "districtId": "undermarket",
+    "portraitFile": "npc_02_doc_voss.png",
+    "bioKey": "char.doc_voss.bio",
+    "secretKey": "char.doc_voss.secret",
+    "speechStyleKey": "char.doc_voss.speech",
+    "betrayalConditionKey": "char.doc_voss.betrayal",
+    "partnerSkill": {
+      "id": "overclock_stim",
+      "nameKey": "skill.overclock_stim.name",
+      "descKey": "skill.overclock_stim.desc",
+      "cooldownSec": 22,
+      "type": "buff",
+      "power": 28
+    },
+    "relationships": [
+      { "targetId": "lyra_chen", "type": "mentor", "weight": 85 },
+      { "targetId": "sera_kang", "type": "former_colleague", "weight": 45 },
+      { "targetId": "mama_solis", "type": "supply_partner", "weight": 55 },
+      { "targetId": "detective_han", "type": "forensic_ally", "weight": 60 }
+    ],
+    "personalArcId": "arc_doc_voss",
+    "rarity": "SR",
+    "inBannerIds": ["banner_soul_sync_01", "banner_blackwall_echo_01"]
+  },
+  {
+    "id": "zero_mori",
+    "nameKey": "char.zero_mori.name",
+    "roleKey": "char.zero_mori.role",
+    "factionId": "blackwall_syndicate",
+    "districtId": "dead_tide",
+    "portraitFile": "npc_03_zero_mori.png",
+    "bioKey": "char.zero_mori.bio",
+    "secretKey": "char.zero_mori.secret",
+    "speechStyleKey": "char.zero_mori.speech",
+    "betrayalConditionKey": "char.zero_mori.betrayal",
+    "partnerSkill": {
+      "id": "daemon_cascade",
+      "nameKey": "skill.daemon_cascade.name",
+      "descKey": "skill.daemon_cascade.desc",
+      "cooldownSec": 20,
+      "type": "damage",
+      "power": 180
+    },
+    "relationships": [
+      { "targetId": "detective_han", "type": "hostile_informant", "weight": -20 },
+      { "targetId": "sera_kang", "type": "ideological_rival", "weight": -75 },
+      { "targetId": "boss_jin", "type": "darknet_client", "weight": 30 },
+      { "targetId": "lyra_chen", "type": "suspicious_rival", "weight": -40 }
+    ],
+    "personalArcId": "arc_zero_mori",
+    "rarity": "SSR",
+    "inBannerIds": ["banner_blackwall_echo_01"]
+  },
+  {
+    "id": "captain_reyes",
+    "nameKey": "char.captain_reyes.name",
+    "roleKey": "char.captain_reyes.role",
+    "factionId": "pacifica_watch",
+    "districtId": "sky_spire",
+    "portraitFile": "npc_04_captain_reyes.png",
+    "bioKey": "char.captain_reyes.bio",
+    "secretKey": "char.captain_reyes.secret",
+    "speechStyleKey": "char.captain_reyes.speech",
+    "betrayalConditionKey": "char.captain_reyes.betrayal",
+    "partnerSkill": {
+      "id": "orbital_suppressor",
+      "nameKey": "skill.orbital_suppressor.name",
+      "descKey": "skill.orbital_suppressor.desc",
+      "cooldownSec": 24,
+      "type": "control",
+      "power": 140
+    },
+    "relationships": [
+      { "targetId": "detective_han", "type": "estranged_partner", "weight": -15 },
+      { "targetId": "sera_kang", "type": "uneasy_ally", "weight": 60 },
+      { "targetId": "boss_jin", "type": "bitter_enemy", "weight": -65 },
+      { "targetId": "mama_solis", "type": "backchannel_broker", "weight": 25 }
+    ],
+    "personalArcId": "arc_captain_reyes",
+    "rarity": "SSR",
+    "inBannerIds": ["banner_soul_sync_01"]
+  },
+  {
+    "id": "lyra_chen",
+    "nameKey": "char.lyra_chen.name",
+    "roleKey": "char.lyra_chen.role",
+    "factionId": "civic_front",
+    "districtId": "undermarket",
+    "portraitFile": "npc_05_lyra_chen.png",
+    "bioKey": "char.lyra_chen.bio",
+    "secretKey": "char.lyra_chen.secret",
+    "speechStyleKey": "char.lyra_chen.speech",
+    "betrayalConditionKey": "char.lyra_chen.betrayal",
+    "partnerSkill": {
+      "id": "holo_decoy",
+      "nameKey": "skill.holo_decoy.name",
+      "descKey": "skill.holo_decoy.desc",
+      "cooldownSec": 16,
+      "type": "stealth",
+      "power": 60
+    },
+    "relationships": [
+      { "targetId": "doc_voss", "type": "protege", "weight": 85 },
+      { "targetId": "boss_jin", "type": "guarded_ally", "weight": 35 },
+      { "targetId": "detective_han", "type": "truth_ally", "weight": 70 },
+      { "targetId": "sera_kang", "type": "secret_contact", "weight": 30 }
+    ],
+    "personalArcId": "arc_lyra_chen",
+    "rarity": "SR",
+    "inBannerIds": ["banner_soul_sync_01"]
+  },
+  {
+    "id": "boss_jin",
+    "nameKey": "char.boss_jin.name",
+    "roleKey": "char.boss_jin.role",
+    "factionId": "chrome_tigers",
+    "districtId": "undermarket",
+    "portraitFile": "npc_06_boss_jin.png",
+    "bioKey": "char.boss_jin.bio",
+    "secretKey": "char.boss_jin.secret",
+    "speechStyleKey": "char.boss_jin.speech",
+    "betrayalConditionKey": "char.boss_jin.betrayal",
+    "partnerSkill": {
+      "id": "monowire_sweep",
+      "nameKey": "skill.monowire_sweep.name",
+      "descKey": "skill.monowire_sweep.desc",
+      "cooldownSec": 15,
+      "type": "damage",
+      "power": 210
+    },
+    "relationships": [
+      { "targetId": "mama_solis", "type": "trusted_counsel", "weight": 80 },
+      { "targetId": "captain_reyes", "type": "bitter_enemy", "weight": -65 },
+      { "targetId": "lyra_chen", "type": "guarded_ally", "weight": 40 },
+      { "targetId": "zero_mori", "type": "darknet_client", "weight": 20 }
+    ],
+    "personalArcId": "arc_boss_jin",
+    "rarity": "SSR",
+    "inBannerIds": ["banner_soul_sync_01"]
+  },
+  {
+    "id": "mama_solis",
+    "nameKey": "char.mama_solis.name",
+    "roleKey": "char.mama_solis.role",
+    "factionId": "chrome_tigers",
+    "districtId": "undermarket",
+    "portraitFile": "npc_07_mama_solis.png",
+    "bioKey": "char.mama_solis.bio",
+    "secretKey": "char.mama_solis.secret",
+    "speechStyleKey": "char.mama_solis.speech",
+    "betrayalConditionKey": "char.mama_solis.betrayal",
+    "partnerSkill": {
+      "id": "tactical_ping",
+      "nameKey": "skill.tactical_ping.name",
+      "descKey": "skill.tactical_ping.desc",
+      "cooldownSec": 14,
+      "type": "utility",
+      "power": 15
+    },
+    "relationships": [
+      { "targetId": "boss_jin", "type": "trusted_counsel", "weight": 80 },
+      { "targetId": "doc_voss", "type": "supply_partner", "weight": 55 },
+      { "targetId": "captain_reyes", "type": "backchannel_broker", "weight": 30 },
+      { "targetId": "detective_han", "type": "info_trade", "weight": 45 }
+    ],
+    "personalArcId": "arc_mama_solis",
+    "rarity": "SR",
+    "inBannerIds": ["banner_soul_sync_01", "banner_blackwall_echo_01"]
+  },
+  {
+    "id": "detective_han",
+    "nameKey": "char.detective_han.name",
+    "roleKey": "char.detective_han.role",
+    "factionId": "pacifica_watch",
+    "districtId": "dead_tide",
+    "portraitFile": "npc_08_detective_han.png",
+    "bioKey": "char.detective_han.bio",
+    "secretKey": "char.detective_han.secret",
+    "speechStyleKey": "char.detective_han.speech",
+    "betrayalConditionKey": "char.detective_han.betrayal",
+    "partnerSkill": {
+      "id": "weakpoint_scan",
+      "nameKey": "skill.weakpoint_scan.name",
+      "descKey": "skill.weakpoint_scan.desc",
+      "cooldownSec": 17,
+      "type": "debuff",
+      "power": 30
+    },
+    "relationships": [
+      { "targetId": "captain_reyes", "type": "estranged_partner", "weight": -15 },
+      { "targetId": "zero_mori", "type": "hostile_informant", "weight": -20 },
+      { "targetId": "lyra_chen", "type": "truth_ally", "weight": 75 },
+      { "targetId": "doc_voss", "type": "forensic_ally", "weight": 60 }
+    ],
+    "personalArcId": "arc_detective_han",
+    "rarity": "SR",
+    "inBannerIds": ["banner_blackwall_echo_01"]
+  }
+]

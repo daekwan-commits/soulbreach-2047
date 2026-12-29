@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="SOULBREACH 2047 — Halcyon-9 (할시온-9) Interactive Universe Codex, Dialogue & Consequence Simulator, Cyberware Lab, and LiveOps Telemetry.">
+  <title>SOULBREACH 2047 — 할시온-9 Codex</title>
+  <!-- EXTERNAL_FONTS_START -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Noto+Sans+KR:wght@400;500;700&family=Orbitron:wght@600;700;800&family=Rajdhani:wght@500;600;700&display=swap">
+  <!-- EXTERNAL_FONTS_END -->
+  <!-- CODEX_CSS_START -->
+  <link rel="stylesheet" href="./styles.css">
+  <!-- CODEX_CSS_END -->
+</head>
+<body>
+  <a href="#main-content" class="skip-link" id="skip-link">본문으로 건너뛰기</a>
+  <div class="ambient-grid" aria-hidden="true"></div>
+  <div class="scanlines" aria-hidden="true"></div>
+
+  <header class="os-header">
+    <div class="os-header-inner">
+      <div class="brand-cluster">
+        <div class="brand-sigil" aria-hidden="true">
+          <svg viewBox="0 0 36 36" width="32" height="32" fill="none">
+            <path d="M18 2L32 10V26L18 34L4 26V10L18 2Z" stroke="#00F0FF" stroke-width="1.6"/>
+            <path d="M18 7L27 12.2V23.8L18 29L9 23.8V12.2L18 7Z" stroke="#FF2A85" stroke-width="1.2" opacity="0.85"/>
+            <path d="M18 11V25M11 18H25" stroke="#00F0FF" stroke-width="1.4"/>
+            <circle cx="18" cy="18" r="2.6" fill="#FFB800"/>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <h1 class="brand-title" id="brand-title">SOULBREACH 2047</h1>
+          <div class="brand-sub" id="brand-sub">할시온-9 // Neural-OS Codex v1.0</div>
+        </div>
+      </div>
+
+      <nav class="os-nav" aria-label="Codex sections">
+        <div class="os-tablist" role="tablist" id="primary-tablist" aria-label="Universe Codex Tabs">
+          <button type="button" class="os-tab" role="tab" id="tab-world" data-tab="world" aria-selected="true" tabindex="0">
+            <span class="tab-code" aria-hidden="true">01</span>
+            <span class="tab-label" data-ui="tab_world">WORLD</span>
+          </button>
+          <button type="button" class="os-tab" role="tab" id="tab-cast" data-tab="cast" aria-selected="false" tabindex="-1">
+            <span class="tab-code" aria-hidden="true">02</span>
+            <span class="tab-label" data-ui="tab_cast">CAST</span>
+          </button>
+          <button type="button" class="os-tab" role="tab" id="tab-net" data-tab="net" aria-selected="false" tabindex="-1">
+            <span class="tab-code" aria-hidden="true">03</span>
+            <span class="tab-label" data-ui="tab_net">NET</span>
+          </button>
+          <button type="button" class="os-tab" role="tab" id="tab-loadout" data-tab="loadout" aria-selected="false" tabindex="-1">
+            <span class="tab-code" aria-hidden="true">04</span>
+            <span class="tab-label" data-ui="tab_loadout">LOADOUT</span>
+          </button>
+          <button type="button" class="os-tab" role="tab" id="tab-liveops" data-tab="liveops" aria-selected="false" tabindex="-1">
+            <span class="tab-code" aria-hidden="true">05</span>
+            <span class="tab-label" data-ui="tab_liveops">LIVEOPS</span>
+          </button>
+        </div>
+      </nav>
+
+      <div class="header-controls">
+        <div class="signal-chip" aria-hidden="true">
+          <span class="signal-pip"></span>
+          <span class="mono-num">9.42 GHz</span>
+        </div>
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" class="lang-btn" id="btn-lang-ko" data-lang="ko" aria-pressed="true">KR</button>
+          <button type="button" class="lang-btn" id="btn-lang-en" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="os-main">
+    <div class="panels-stack">
+      <div role="tabpanel" class="tab-panel" id="panel-world" aria-labelledby="tab-world">
+        <div class="tab-panel-inner" id="mount-world"></div>
+      </div>
+      <div role="tabpanel" class="tab-panel" id="panel-cast" aria-labelledby="tab-cast" hidden="until-found">
+        <div class="tab-panel-inner" id="mount-cast"></div>
+      </div>
+      <div role="tabpanel" class="tab-panel" id="panel-net" aria-labelledby="tab-net" hidden="until-found">
+        <div class="tab-panel-inner" id="mount-net"></div>
+      </div>
+      <div role="tabpanel" class="tab-panel" id="panel-loadout" aria-labelledby="tab-loadout" hidden="until-found">
+        <div class="tab-panel-inner" id="mount-loadout"></div>
+      </div>
+      <div role="tabpanel" class="tab-panel" id="panel-liveops" aria-labelledby="tab-liveops" hidden="until-found">
+        <div class="tab-panel-inner" id="mount-liveops"></div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="os-footer">
+    <div class="os-footer-inner">
+      <span id="footer-copy">SOULBREACH 2047 // Halcyon-9 Wave 1 Codex Archive</span>
+      <span class="mono-num" id="footer-telemetry">UTC LIVE // ZERO-ELEVATION LOCK</span>
+    </div>
+  </footer>
+
+  <!-- Native modal dialog for NPC Dossier Drawer -->
+  <dialog id="dossier-dialog" class="dossier-dialog" closedby="any" aria-labelledby="dossier-title">
+    <div class="dossier-shell" id="dossier-shell">
+      <div class="dossier-topbar">
+        <div class="dossier-kicker" id="dossier-kicker">DOSSIER // CLASSIFIED</div>
+        <button type="button" class="icon-close-btn" id="dossier-close-btn" aria-label="Close dossier">✕</button>
+      </div>
+      <div class="dossier-body" id="dossier-body"></div>
+    </div>
+  </dialog>
+
+  <!-- Toast + screen reader live regions -->
+  <div id="toast-bar" class="toast-bar" aria-live="polite" aria-atomic="true"></div>
+  <div id="sr-polite" class="visually-hidden" aria-live="polite" aria-atomic="true"></div>
+  <div id="sr-assertive" class="visually-hidden" aria-live="assertive" aria-atomic="true"></div>
+
+  <!-- CODEX_DATA_START -->
+  <script src="./data_bundle.js"></script>
+  <!-- CODEX_DATA_END -->
+  <!-- CODEX_JS_START -->
+  <script src="./app.js"></script>
+  <!-- CODEX_JS_END -->
+</body>
+</html>
