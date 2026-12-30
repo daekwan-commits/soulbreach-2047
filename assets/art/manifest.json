@@ -131,6 +131,72 @@
       "height": 1024,
       "bytes": 1498751,
       "sha256": "8904eecbfe84f025aa8c9538b13e4bcf063b8e43c40dfbf321bbd17d945b8583"
+    },
+    {
+      "id": "boss_nyx_avatar",
+      "filename": "boss_nyx_avatar.png",
+      "category": "boss_art",
+      "entityId": "nyx_0",
+      "aspectRatio": "1:1",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 1605381,
+      "sha256": "11b7fec64b8ee04ecea34a7d92be75bd0cd59e7eb73941f3f2fd9bc34c0fd19a"
+    },
+    {
+      "id": "enemy_orbital_enforcer",
+      "filename": "enemy_orbital_enforcer.png",
+      "category": "boss_art",
+      "entityId": "orbital_enforcer",
+      "aspectRatio": "1:1",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 1729611,
+      "sha256": "dea993f06081f365c7e7f79641fa4353256c718dba2d1738fd1a52300c70ee47"
+    },
+    {
+      "id": "vehicle_kuro_hoverbike",
+      "filename": "vehicle_kuro_hoverbike.png",
+      "category": "vehicle_art",
+      "entityId": "kuro_x9",
+      "aspectRatio": "16:9",
+      "width": 1344,
+      "height": 756,
+      "bytes": 1708375,
+      "sha256": "ae91c1b2930b9f6971ba8b94ca3c791ff27d7562def5510925904d3ef30116f4"
+    },
+    {
+      "id": "cutin_neural_purge",
+      "filename": "cutin_neural_purge.png",
+      "category": "skill_cutin",
+      "entityId": "neural_purge",
+      "aspectRatio": "16:9",
+      "width": 1344,
+      "height": 756,
+      "bytes": 1630866,
+      "sha256": "bacf89918f8e2656e15be756c2ee88e098affdc0824b17b0fe9bd961f5578f4e"
+    },
+    {
+      "id": "cutin_daemon_cascade",
+      "filename": "cutin_daemon_cascade.png",
+      "category": "skill_cutin",
+      "entityId": "daemon_cascade",
+      "aspectRatio": "16:9",
+      "width": 1344,
+      "height": 756,
+      "bytes": 1714475,
+      "sha256": "31b8c6bdab522330e23de93c2c9bcd5961e756364505a9a429d71f7d0215bd34"
+    },
+    {
+      "id": "cutin_monowire_sweep",
+      "filename": "cutin_monowire_sweep.png",
+      "category": "skill_cutin",
+      "entityId": "monowire_sweep",
+      "aspectRatio": "16:9",
+      "width": 1344,
+      "height": 756,
+      "bytes": 1713358,
+      "sha256": "c6634ed47724e1c3e27121d2a84225aae4f4187621b5e3501677d8564a08a750"
     }
   ]
 }

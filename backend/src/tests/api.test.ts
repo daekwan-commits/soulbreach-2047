@@ -89,15 +89,15 @@ describe('SOULBREACH 2047 LiveOps Backend Integration Suite', () => {
     assert.equal(full.body.counts.characters, 8);
     assert.equal(full.body.counts.cyberware, 18);
     assert.equal(full.body.counts.quickhacks, 12);
-    assert.equal(full.body.counts.i18nKeysKo, 506);
-    assert.equal(full.body.counts.i18nKeysEn, 506);
-    assert.equal(Object.keys(full.body.i18n.ko).length, 506);
-    assert.equal(Object.keys(full.body.i18n.en).length, 506);
+    assert.equal(full.body.counts.i18nKeysKo, 730);
+    assert.equal(full.body.counts.i18nKeysEn, 730);
+    assert.equal(Object.keys(full.body.i18n.ko).length, 730);
+    assert.equal(Object.keys(full.body.i18n.en).length, 730);
 
     const koOnly = await request('/v1/master-data?lang=ko');
     assert.equal(koOnly.status, 200);
     assert.equal(koOnly.body.lang, 'ko');
-    assert.equal(Object.keys(koOnly.body.strings).length, 506);
+    assert.equal(Object.keys(koOnly.body.strings).length, 730);
     assert.equal(koOnly.body.i18n.en, undefined);
 
     const badLang = await request('/v1/master-data?lang=jp');
@@ -597,5 +597,35 @@ describe('SOULBREACH 2047 LiveOps Backend Integration Suite', () => {
     const invalidTier = await request('/v1/season/claim/31', { method: 'POST', token: guest.token });
     assert.equal(invalidTier.status, 400);
     assert.equal(invalidTier.body.error.code, 'INVALID_SEASON_TIER');
+  });
+
+  it('serves unified static hosting (/, /codex/, /art/*) and blocks path traversal', async () => {
+    const webRes = await fetch(`${baseUrl}/`);
+    assert.equal(webRes.status, 200);
+    assert.match(webRes.headers.get('content-type') ?? '', /text\/html/);
+    const webHtml = await webRes.text();
+    assert.match(webHtml, /SOULBREACH 2047/i);
+
+    const codexRedirect = await fetch(`${baseUrl}/codex`, { redirect: 'manual' });
+    assert.equal(codexRedirect.status, 302);
+    assert.equal(codexRedirect.headers.get('location'), '/codex/');
+
+    const codexRes = await fetch(`${baseUrl}/codex/`);
+    assert.equal(codexRes.status, 200);
+    assert.match(codexRes.headers.get('content-type') ?? '', /text\/html/);
+    const codexHtml = await codexRes.text();
+    assert.match(codexHtml, /PLAY 3D LIVE/);
+
+    const artRes = await fetch(`${baseUrl}/art/npc_01_sera_kang.png`);
+    assert.equal(artRes.status, 200);
+    assert.equal(artRes.headers.get('content-type'), 'image/png');
+    const artBuf = new Uint8Array(await artRes.arrayBuffer());
+    assert.ok(artBuf.length > 10000);
+
+    const traversal = await fetch(`${baseUrl}/art/../package.json`);
+    assert.ok(traversal.status === 404 || traversal.status === 403, `expected 403/404, got ${traversal.status}`);
+
+    const encodedTraversal = await fetch(`${baseUrl}/codex/%2e%2e/package.json`);
+    assert.ok(encodedTraversal.status === 404 || encodedTraversal.status === 403);
   });
 });

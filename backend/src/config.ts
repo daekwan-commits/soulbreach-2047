@@ -8,6 +8,9 @@ export interface AppConfig {
   jwtSecret: string;
   jwtTtlSeconds: number;
   dataDir: string;
+  webDir: string;
+  codexDir: string;
+  artDir: string;
   maxBodyBytes: number;
   corsOrigin: string;
 }
@@ -22,11 +25,15 @@ export function loadConfig(overrides: Partial<AppConfig> = {}): AppConfig {
   const parsedMaxBody = process.env.MAX_BODY_BYTES !== undefined ? Number(process.env.MAX_BODY_BYTES) : 1_048_576;
   const maxBodyBytes = Number.isInteger(parsedMaxBody) && parsedMaxBody > 0 ? parsedMaxBody : 1_048_576;
 
-  const rawDbPath = process.env.DB_PATH || path.join('.', 'data', 'soulbreach.db');
+  const defaultDbPath = process.env.K_SERVICE ? '/tmp/soulbreach.db' : path.join('.', 'data', 'soulbreach.db');
+  const rawDbPath = process.env.DB_PATH || defaultDbPath;
   const dbPath = rawDbPath === ':memory:' ? ':memory:' : path.resolve(rawDbPath);
 
-  const defaultDataDir = path.resolve(__dirname, '..', '..', 'data');
-  const dataDir = process.env.DATA_DIR ? path.resolve(process.env.DATA_DIR) : defaultDataDir;
+  const repoRoot = path.resolve(__dirname, '..', '..');
+  const dataDir = process.env.DATA_DIR ? path.resolve(process.env.DATA_DIR) : path.join(repoRoot, 'data');
+  const webDir = process.env.WEB_DIR ? path.resolve(process.env.WEB_DIR) : path.join(repoRoot, 'web-playable', 'dist');
+  const codexDir = process.env.CODEX_DIR ? path.resolve(process.env.CODEX_DIR) : path.join(repoRoot, 'codex');
+  const artDir = process.env.ART_DIR ? path.resolve(process.env.ART_DIR) : path.join(repoRoot, 'assets', 'art');
 
   const jwtSecret =
     process.env.JWT_SECRET && process.env.JWT_SECRET.trim().length > 0
@@ -40,6 +47,9 @@ export function loadConfig(overrides: Partial<AppConfig> = {}): AppConfig {
     jwtSecret,
     jwtTtlSeconds,
     dataDir,
+    webDir,
+    codexDir,
+    artDir,
     maxBodyBytes,
     corsOrigin: process.env.CORS_ORIGIN || '*',
     ...overrides,

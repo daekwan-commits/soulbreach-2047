@@ -1,0 +1,59 @@
+name: SOULBREACH 2047 CI
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Setup .NET 8.0
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: "8.0.x"
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Cross-layer QA verification
+        run: python3 scripts/verify_project.py
+
+      - name: Build CoreLogic solution
+        run: dotnet build src/Soulbreach.sln -c Release
+
+      - name: Run CoreLogic test suite
+        run: dotnet run --project src/CoreLogic.Tests/Soulbreach.Core.Tests.csproj -c Release --no-build
+
+      - name: Backend install and test
+        working-directory: backend
+        run: npm ci && npm test
+
+      - name: Web Playable install and build
+        run: |
+          if [ -d web-playable ] && [ -f web-playable/package.json ]; then
+            if [ -f web-playable/package-lock.json ]; then
+              npm --prefix web-playable ci && npm --prefix web-playable run build
+            else
+              npm --prefix web-playable install && npm --prefix web-playable run build
+            fi
+          else
+            echo "web-playable not present yet; skipping."
+          fi

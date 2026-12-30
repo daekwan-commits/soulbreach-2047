@@ -25,9 +25,12 @@ src/**/obj/
 *.suo
 TestResults/
 
-# Node.js / TypeScript backend
+# Node.js / TypeScript backend & web-playable
 backend/node_modules/
 backend/dist/
+web-playable/node_modules/
+web-playable/dist/
+cloudrun-deploy/
 backend/data/*.db
 backend/data/*.sqlite*
 *.db

@@ -1,5 +1,7 @@
 import crypto from 'node:crypto';
+import fs from 'node:fs';
 import http from 'node:http';
+import path from 'node:path';
 import { URL } from 'node:url';
 import { hashPassword, signJwt, verifyJwt, verifyPassword, type JwtClaims } from './auth';
 import type { AppConfig } from './config';
@@ -164,6 +166,66 @@ function requireProfile(db: GameDatabase, userId: string): PlayerProfile {
 function isUniqueConstraintError(error: unknown): boolean {
   if (!(error instanceof Error)) return false;
   return /UNIQUE constraint failed/i.test(error.message);
+}
+
+const MIME_TYPES: Record<string, string> = {
+  '.html': 'text/html; charset=utf-8',
+  '.js': 'application/javascript; charset=utf-8',
+  '.mjs': 'application/javascript; charset=utf-8',
+  '.css': 'text/css; charset=utf-8',
+  '.json': 'application/json; charset=utf-8',
+  '.png': 'image/png',
+  '.jpg': 'image/jpeg',
+  '.jpeg': 'image/jpeg',
+  '.webp': 'image/webp',
+  '.svg': 'image/svg+xml',
+  '.ico': 'image/x-icon',
+  '.wav': 'audio/wav',
+  '.woff2': 'font/woff2',
+  '.txt': 'text/plain; charset=utf-8',
+};
+
+function tryResolveContainedFile(baseDir: string, relativePath: string): string | null {
+  if (relativePath.includes('\0')) return null;
+  let decoded: string;
+  try {
+    decoded = decodeURIComponent(relativePath);
+  } catch {
+    return null;
+  }
+  if (decoded.includes('\0') || decoded.includes('\\')) return null;
+  const cleaned = decoded.replace(/^\/+/, '');
+  const segments = cleaned.split('/').filter(Boolean);
+  if (segments.some((seg) => seg === '..' || seg.startsWith('.') || seg === 'build_codex.py')) {
+    return null;
+  }
+  const root = path.resolve(baseDir);
+  const candidate = path.resolve(root, segments.join(path.sep));
+  if (candidate !== root && !candidate.startsWith(root + path.sep)) {
+    return null;
+  }
+  if (!fs.existsSync(candidate)) return null;
+  const stat = fs.statSync(candidate);
+  if (!stat.isFile()) return null;
+  return candidate;
+}
+
+function serveFile(res: http.ServerResponse, filePath: string, corsOrigin: string): void {
+  const ext = path.extname(filePath).toLowerCase();
+  const contentType = MIME_TYPES[ext] ?? 'application/octet-stream';
+  const data = fs.readFileSync(filePath);
+  setSecurityAndCorsHeaders(res, corsOrigin);
+  res.statusCode = 200;
+  res.setHeader('Content-Type', contentType);
+  res.setHeader('Content-Length', data.length);
+  if (ext === '.html') {
+    res.setHeader('Cache-Control', 'no-cache');
+  } else if (ext === '.png' || ext === '.webp' || ext === '.jpg' || ext === '.wav') {
+    res.setHeader('Cache-Control', 'public, max-age=86400');
+  } else {
+    res.setHeader('Cache-Control', 'public, max-age=3600');
+  }
+  res.end(data);
 }
 
 export function createApp(config: AppConfig): AppInstance {
@@ -1031,6 +1093,56 @@ export function createApp(config: AppConfig): AppInstance {
 
       sendJson(res, 200, result, config.corsOrigin);
       return;
+    }
+
+    // Static hosting for unified Cloud Run deployment (GET only; keep /v1/* API errors strictly JSON)
+    if (method === 'GET' && !pathname.startsWith('/v1/')) {
+      if (pathname.startsWith('/art/')) {
+        const rel = pathname.slice('/art/'.length);
+        const filePath = tryResolveContainedFile(config.artDir, rel);
+        if (filePath) {
+          serveFile(res, filePath, config.corsOrigin);
+          return;
+        }
+        throw notFound('ASSET_NOT_FOUND', `Art asset not found: ${pathname}`);
+      }
+
+      if (pathname === '/codex') {
+        setSecurityAndCorsHeaders(res, config.corsOrigin);
+        res.statusCode = 302;
+        res.setHeader('Location', '/codex/');
+        res.end();
+        return;
+      }
+
+      if (pathname.startsWith('/codex/')) {
+        const rel = pathname.slice('/codex/'.length) || 'index.html';
+        let filePath = tryResolveContainedFile(config.codexDir, rel);
+        if (!filePath && rel.startsWith('art/')) {
+          filePath = tryResolveContainedFile(config.artDir, rel.slice('art/'.length));
+        }
+        if (filePath) {
+          serveFile(res, filePath, config.corsOrigin);
+          return;
+        }
+        throw notFound('CODEX_ASSET_NOT_FOUND', `Codex asset not found: ${pathname}`);
+      }
+
+      const rel = pathname === '/' ? 'index.html' : pathname.slice(1);
+      const exactFile = tryResolveContainedFile(config.webDir, rel);
+      if (exactFile) {
+        serveFile(res, exactFile, config.corsOrigin);
+        return;
+      }
+
+      // SPA fallback only for extension-less routes (never mask missing .js/.css/.png files)
+      if (!path.extname(pathname)) {
+        const fallbackIndex = tryResolveContainedFile(config.webDir, 'index.html');
+        if (fallbackIndex) {
+          serveFile(res, fallbackIndex, config.corsOrigin);
+          return;
+        }
+      }
     }
 
     throw notFound('ROUTE_NOT_FOUND', `No endpoint matches ${method} ${pathname}`);

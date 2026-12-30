@@ -290,8 +290,8 @@ def check_art_mirror() -> None:
         return
     manifest = load_json(manifest_path)
     assets = manifest.get("assets", [])
-    if len(assets) != 12:
-        err(f"[ART] Expected 12 assets in manifest.json, found {len(assets)}")
+    if len(assets) != 18:
+        err(f"[ART] Expected 18 assets in manifest.json, found {len(assets)}")
     for item in assets:
         fn = item["filename"]
         expected_sha = item["sha256"]
@@ -307,6 +307,33 @@ def check_art_mirror() -> None:
             if actual_sha != expected_sha:
                 err(f"[ART] SHA-256 mismatch for {dlabel}/{fn}")
     notes.append(f"Art Mirror OK: {len(assets)} valid PNGs identical across 3 directories")
+
+
+def check_audio_mirror() -> None:
+    audio_dir = ROOT / "assets" / "audio"
+    unity_audio = UNITY_DIR / "Assets" / "Audio"
+    manifest_path = audio_dir / "manifest.json"
+    if not manifest_path.is_file():
+        err("[AUDIO] Missing assets/audio/manifest.json")
+        return
+    manifest = load_json(manifest_path)
+    items = manifest.get("assets", []) if isinstance(manifest, dict) else manifest
+    if len(items) != 12:
+        err(f"[AUDIO] Expected 12 WAV assets in audio/manifest.json, found {len(items)}")
+    for item in items:
+        fn = item["filename"]
+        expected_sha = item["sha256"]
+        for label, dpath in [("assets/audio", audio_dir), ("unity/Audio", unity_audio)]:
+            fp = dpath / fn
+            if not fp.is_file():
+                err(f"[AUDIO] Missing {label}/{fn}")
+                continue
+            hdr = fp.read_bytes()[:12]
+            if hdr[:4] != b"RIFF" or hdr[8:12] != b"WAVE":
+                err(f"[AUDIO] Invalid RIFF/WAVE header: {label}/{fn}")
+            if sha256_file(fp) != expected_sha:
+                err(f"[AUDIO] SHA-256 mismatch for {label}/{fn}")
+    notes.append(f"Audio Mirror OK: {len(items)} valid WAVs identical across 2 directories")
 
 
 def check_unity_hygiene() -> None:
@@ -341,6 +368,7 @@ def check_unity_hygiene() -> None:
         UNITY_CORE / "Soulbreach.Core.asmdef",
         UNITY_DIR / "Assets" / "Scripts" / "Runtime" / "Soulbreach.Runtime.asmdef",
         UNITY_DIR / "Assets" / "Scripts" / "Editor" / "Soulbreach.Editor.asmdef",
+        UNITY_DIR / "Assets" / "Tests" / "EditMode" / "Soulbreach.Tests.EditMode.asmdef",
     ]
     for jp in json_configs:
         if not jp.is_file():
@@ -397,7 +425,19 @@ def check_backend_and_codex() -> None:
         fp = ROOT / "codex" / cf
         if not fp.is_file() or fp.stat().st_size == 0:
             err(f"[CODEX] Missing or empty codex/{cf}")
-    notes.append(f"Backend & Codex OK: {len(paths)} OpenAPI paths aligned with Unity LiveOpsClient")
+
+    dlg_count = len(load_json(DATA_DIR / "dialogues.json"))
+    if dlg_count != 36:
+        err(f"[DATA] Expected 36 dialogue trees in dialogues.json, found {dlg_count}")
+
+    web_index = ROOT / "web-playable" / "dist" / "index.html"
+    if not web_index.is_file() or web_index.stat().st_size == 0:
+        err("[WEB] Missing web-playable/dist/index.html")
+    ci_yml = ROOT / ".github" / "workflows" / "ci.yml"
+    if not ci_yml.is_file() or ci_yml.stat().st_size == 0:
+        err("[CI] Missing .github/workflows/ci.yml")
+
+    notes.append(f"Backend, Web3D, CI & Codex OK: {len(paths)} OpenAPI paths, {dlg_count} dialogues")
 
 
 def main() -> int:
@@ -405,6 +445,7 @@ def main() -> int:
     check_directory_sync(CORE_SRC, UNITY_CORE, "CoreLogic->Unity", (".cs",))
     check_directory_sync(DATA_DIR, UNITY_DATA, "Data->StreamingAssets", (".json",))
     check_art_mirror()
+    check_audio_mirror()
     check_core_unity_compat()
     check_unity_hygiene()
     check_backend_and_codex()

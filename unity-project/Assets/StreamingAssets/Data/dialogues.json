@@ -15,25 +15,42 @@
             "id": "c1a",
             "textKey": "dlg.01.n1.c1a",
             "nextNodeId": "n2",
-            "setsFlags": ["sera_data_secured"],
-            "factionRepDelta": { "orbis_kagura": 10 },
-            "npcTrustDelta": { "sera_kang": 20 }
+            "setsFlags": [
+              "sera_data_secured"
+            ],
+            "factionRepDelta": {
+              "orbis_kagura": 10
+            },
+            "npcTrustDelta": {
+              "sera_kang": 20
+            }
           },
           {
             "id": "c1b",
             "textKey": "dlg.01.n1.c1b",
             "nextNodeId": "n2",
             "lifepathCheck": "corpo_auditor",
-            "setsFlags": ["sera_data_secured"],
-            "factionRepDelta": { "orbis_kagura": 12, "pacifica_watch": 4 },
-            "npcTrustDelta": { "sera_kang": 24 }
+            "setsFlags": [
+              "sera_data_secured"
+            ],
+            "factionRepDelta": {
+              "orbis_kagura": 12,
+              "pacifica_watch": 4
+            },
+            "npcTrustDelta": {
+              "sera_kang": 24
+            }
           },
           {
             "id": "c1c",
             "textKey": "dlg.01.n1.c1c",
             "nextNodeId": "n3",
-            "factionRepDelta": { "civic_front": 6 },
-            "npcTrustDelta": { "sera_kang": 5 }
+            "factionRepDelta": {
+              "civic_front": 6
+            },
+            "npcTrustDelta": {
+              "sera_kang": 5
+            }
           }
         ]
       },
@@ -46,15 +63,24 @@
             "id": "c2a",
             "textKey": "dlg.01.n2.c2a",
             "nextNodeId": null,
-            "statCheck": { "stat": "intelligence", "dc": 10 },
-            "setsFlags": ["act1_signal_decoded"],
-            "npcTrustDelta": { "sera_kang": 8 }
+            "statCheck": {
+              "stat": "intelligence",
+              "dc": 10
+            },
+            "setsFlags": [
+              "act1_signal_decoded"
+            ],
+            "npcTrustDelta": {
+              "sera_kang": 8
+            }
           },
           {
             "id": "c2b",
             "textKey": "dlg.01.n2.c2b",
             "nextNodeId": null,
-            "npcTrustDelta": { "sera_kang": 4 }
+            "npcTrustDelta": {
+              "sera_kang": 4
+            }
           }
         ]
       },
@@ -67,16 +93,26 @@
             "id": "c3a",
             "textKey": "dlg.01.n3.c3a",
             "nextNodeId": null,
-            "setsFlags": ["sera_data_secured"],
-            "factionRepDelta": { "civic_front": 4 },
-            "npcTrustDelta": { "sera_kang": 12 }
+            "setsFlags": [
+              "sera_data_secured"
+            ],
+            "factionRepDelta": {
+              "civic_front": 4
+            },
+            "npcTrustDelta": {
+              "sera_kang": 12
+            }
           },
           {
             "id": "c3b",
             "textKey": "dlg.01.n3.c3b",
             "nextNodeId": null,
-            "factionRepDelta": { "orbis_kagura": -8 },
-            "npcTrustDelta": { "sera_kang": -10 }
+            "factionRepDelta": {
+              "orbis_kagura": -8
+            },
+            "npcTrustDelta": {
+              "sera_kang": -10
+            }
           }
         ]
       }
@@ -98,25 +134,43 @@
             "id": "c1a",
             "textKey": "dlg.02.n1.c1a",
             "nextNodeId": "n2",
-            "setsFlags": ["reyes_protocol_signed"],
-            "factionRepDelta": { "pacifica_watch": 12, "orbis_kagura": 5 },
-            "npcTrustDelta": { "captain_reyes": 15 }
+            "setsFlags": [
+              "reyes_protocol_signed"
+            ],
+            "factionRepDelta": {
+              "pacifica_watch": 12,
+              "orbis_kagura": 5
+            },
+            "npcTrustDelta": {
+              "captain_reyes": 15
+            }
           },
           {
             "id": "c1b",
             "textKey": "dlg.02.n1.c1b",
             "nextNodeId": "n2",
             "lifepathCheck": "corpo_auditor",
-            "setsFlags": ["reyes_protocol_signed"],
-            "factionRepDelta": { "pacifica_watch": 15, "orbis_kagura": 8 },
-            "npcTrustDelta": { "captain_reyes": 20 }
+            "setsFlags": [
+              "reyes_protocol_signed"
+            ],
+            "factionRepDelta": {
+              "pacifica_watch": 15,
+              "orbis_kagura": 8
+            },
+            "npcTrustDelta": {
+              "captain_reyes": 20
+            }
           },
           {
             "id": "c1c",
             "textKey": "dlg.02.n1.c1c",
             "nextNodeId": "n3",
-            "factionRepDelta": { "chrome_tigers": 5 },
-            "npcTrustDelta": { "captain_reyes": -6 }
+            "factionRepDelta": {
+              "chrome_tigers": 5
+            },
+            "npcTrustDelta": {
+              "captain_reyes": -6
+            }
           }
         ]
       },
@@ -129,14 +183,21 @@
             "id": "c2a",
             "textKey": "dlg.02.n2.c2a",
             "nextNodeId": null,
-            "statCheck": { "stat": "cool", "dc": 10 },
-            "npcTrustDelta": { "captain_reyes": 8 }
+            "statCheck": {
+              "stat": "cool",
+              "dc": 10
+            },
+            "npcTrustDelta": {
+              "captain_reyes": 8
+            }
           },
           {
             "id": "c2b",
             "textKey": "dlg.02.n2.c2b",
             "nextNodeId": null,
-            "npcTrustDelta": { "captain_reyes": 2 }
+            "npcTrustDelta": {
+              "captain_reyes": 2
+            }
           }
         ]
       },
@@ -149,15 +210,24 @@
             "id": "c3a",
             "textKey": "dlg.02.n3.c3a",
             "nextNodeId": null,
-            "factionRepDelta": { "pacifica_watch": 6 },
-            "npcTrustDelta": { "captain_reyes": 8 }
+            "factionRepDelta": {
+              "pacifica_watch": 6
+            },
+            "npcTrustDelta": {
+              "captain_reyes": 8
+            }
           },
           {
             "id": "c3b",
             "textKey": "dlg.02.n3.c3b",
             "nextNodeId": null,
-            "factionRepDelta": { "pacifica_watch": -6, "civic_front": 6 },
-            "npcTrustDelta": { "captain_reyes": -8 }
+            "factionRepDelta": {
+              "pacifica_watch": -6,
+              "civic_front": 6
+            },
+            "npcTrustDelta": {
+              "captain_reyes": -8
+            }
           }
         ]
       }
@@ -179,27 +249,49 @@
             "id": "c1a",
             "textKey": "dlg.03.n1.c1a",
             "nextNodeId": "n2",
-            "setsFlags": ["solis_debt_cleared"],
-            "factionRepDelta": { "chrome_tigers": 12 },
-            "npcTrustDelta": { "mama_solis": 15 }
+            "setsFlags": [
+              "solis_debt_cleared"
+            ],
+            "factionRepDelta": {
+              "chrome_tigers": 12
+            },
+            "npcTrustDelta": {
+              "mama_solis": 15
+            }
           },
           {
             "id": "c1b",
             "textKey": "dlg.03.n1.c1b",
             "nextNodeId": "n2",
             "lifepathCheck": "street_fixer",
-            "setsFlags": ["solis_debt_cleared"],
-            "factionRepDelta": { "chrome_tigers": 16, "civic_front": 4 },
-            "npcTrustDelta": { "mama_solis": 20 }
+            "setsFlags": [
+              "solis_debt_cleared"
+            ],
+            "factionRepDelta": {
+              "chrome_tigers": 16,
+              "civic_front": 4
+            },
+            "npcTrustDelta": {
+              "mama_solis": 20
+            }
           },
           {
             "id": "c1c",
             "textKey": "dlg.03.n1.c1c",
             "nextNodeId": "n2",
-            "statCheck": { "stat": "street_cred", "dc": 9 },
-            "setsFlags": ["solis_debt_cleared"],
-            "factionRepDelta": { "chrome_tigers": 8 },
-            "npcTrustDelta": { "mama_solis": 10 }
+            "statCheck": {
+              "stat": "street_cred",
+              "dc": 9
+            },
+            "setsFlags": [
+              "solis_debt_cleared"
+            ],
+            "factionRepDelta": {
+              "chrome_tigers": 8
+            },
+            "npcTrustDelta": {
+              "mama_solis": 10
+            }
           }
         ]
       },
@@ -212,15 +304,25 @@
             "id": "c2a",
             "textKey": "dlg.03.n2.c2a",
             "nextNodeId": null,
-            "factionRepDelta": { "civic_front": 6 },
-            "npcTrustDelta": { "mama_solis": 8, "doc_voss": 4 }
+            "factionRepDelta": {
+              "civic_front": 6
+            },
+            "npcTrustDelta": {
+              "mama_solis": 8,
+              "doc_voss": 4
+            }
           },
           {
             "id": "c2b",
             "textKey": "dlg.03.n2.c2b",
             "nextNodeId": null,
-            "factionRepDelta": { "blackwall_syndicate": 6 },
-            "npcTrustDelta": { "mama_solis": 6, "zero_mori": 4 }
+            "factionRepDelta": {
+              "blackwall_syndicate": 6
+            },
+            "npcTrustDelta": {
+              "mama_solis": 6,
+              "zero_mori": 4
+            }
           }
         ]
       }
@@ -242,23 +344,38 @@
             "id": "c1a",
             "textKey": "dlg.04.n1.c1a",
             "nextNodeId": "n2",
-            "factionRepDelta": { "civic_front": 10 },
-            "npcTrustDelta": { "doc_voss": 18 }
+            "factionRepDelta": {
+              "civic_front": 10
+            },
+            "npcTrustDelta": {
+              "doc_voss": 18
+            }
           },
           {
             "id": "c1b",
             "textKey": "dlg.04.n1.c1b",
             "nextNodeId": "n2",
-            "statCheck": { "stat": "tech", "dc": 10 },
-            "factionRepDelta": { "civic_front": 12 },
-            "npcTrustDelta": { "doc_voss": 22 }
+            "statCheck": {
+              "stat": "tech",
+              "dc": 10
+            },
+            "factionRepDelta": {
+              "civic_front": 12
+            },
+            "npcTrustDelta": {
+              "doc_voss": 22
+            }
           },
           {
             "id": "c1c",
             "textKey": "dlg.04.n1.c1c",
             "nextNodeId": "n2",
-            "factionRepDelta": { "orbis_kagura": 6 },
-            "npcTrustDelta": { "doc_voss": -6 }
+            "factionRepDelta": {
+              "orbis_kagura": 6
+            },
+            "npcTrustDelta": {
+              "doc_voss": -6
+            }
           }
         ]
       },
@@ -271,13 +388,19 @@
             "id": "c2a",
             "textKey": "dlg.04.n2.c2a",
             "nextNodeId": null,
-            "npcTrustDelta": { "doc_voss": 10, "lyra_chen": 6 }
+            "npcTrustDelta": {
+              "doc_voss": 10,
+              "lyra_chen": 6
+            }
           },
           {
             "id": "c2b",
             "textKey": "dlg.04.n2.c2b",
             "nextNodeId": null,
-            "npcTrustDelta": { "doc_voss": 4, "sera_kang": 6 }
+            "npcTrustDelta": {
+              "doc_voss": 4,
+              "sera_kang": 6
+            }
           }
         ]
       }
@@ -299,26 +422,49 @@
             "id": "c1a",
             "textKey": "dlg.05.n1.c1a",
             "nextNodeId": "n2",
-            "setsFlags": ["civic_relay_armed"],
-            "factionRepDelta": { "civic_front": 15 },
-            "npcTrustDelta": { "lyra_chen": 20, "doc_voss": 10 }
+            "setsFlags": [
+              "civic_relay_armed"
+            ],
+            "factionRepDelta": {
+              "civic_front": 15
+            },
+            "npcTrustDelta": {
+              "lyra_chen": 20,
+              "doc_voss": 10
+            }
           },
           {
             "id": "c1b",
             "textKey": "dlg.05.n1.c1b",
             "nextNodeId": "n2",
             "lifepathCheck": "street_fixer",
-            "setsFlags": ["civic_relay_armed"],
-            "factionRepDelta": { "civic_front": 18, "chrome_tigers": 6 },
-            "npcTrustDelta": { "lyra_chen": 24, "doc_voss": 12 }
+            "setsFlags": [
+              "civic_relay_armed"
+            ],
+            "factionRepDelta": {
+              "civic_front": 18,
+              "chrome_tigers": 6
+            },
+            "npcTrustDelta": {
+              "lyra_chen": 24,
+              "doc_voss": 12
+            }
           },
           {
             "id": "c1c",
             "textKey": "dlg.05.n1.c1c",
             "nextNodeId": "n3",
-            "setsFlags": ["engram_vault_locked"],
-            "factionRepDelta": { "orbis_kagura": 12, "civic_front": -15 },
-            "npcTrustDelta": { "lyra_chen": -20, "doc_voss": -12 }
+            "setsFlags": [
+              "engram_vault_locked"
+            ],
+            "factionRepDelta": {
+              "orbis_kagura": 12,
+              "civic_front": -15
+            },
+            "npcTrustDelta": {
+              "lyra_chen": -20,
+              "doc_voss": -12
+            }
           }
         ]
       },
@@ -331,14 +477,21 @@
             "id": "c2a",
             "textKey": "dlg.05.n2.c2a",
             "nextNodeId": null,
-            "factionRepDelta": { "civic_front": 6 },
-            "npcTrustDelta": { "lyra_chen": 8 }
+            "factionRepDelta": {
+              "civic_front": 6
+            },
+            "npcTrustDelta": {
+              "lyra_chen": 8
+            }
           },
           {
             "id": "c2b",
             "textKey": "dlg.05.n2.c2b",
             "nextNodeId": null,
-            "npcTrustDelta": { "lyra_chen": 4, "detective_han": 6 }
+            "npcTrustDelta": {
+              "lyra_chen": 4,
+              "detective_han": 6
+            }
           }
         ]
       },
@@ -351,13 +504,17 @@
             "id": "c3a",
             "textKey": "dlg.05.n3.c3a",
             "nextNodeId": null,
-            "factionRepDelta": { "pacifica_watch": 5 }
+            "factionRepDelta": {
+              "pacifica_watch": 5
+            }
           },
           {
             "id": "c3b",
             "textKey": "dlg.05.n3.c3b",
             "nextNodeId": null,
-            "npcTrustDelta": { "lyra_chen": -5 }
+            "npcTrustDelta": {
+              "lyra_chen": -5
+            }
           }
         ]
       }
@@ -379,25 +536,47 @@
             "id": "c1a",
             "textKey": "dlg.06.n1.c1a",
             "nextNodeId": "n2",
-            "setsFlags": ["tiger_armory_opened"],
-            "factionRepDelta": { "chrome_tigers": 14, "civic_front": 6 },
-            "npcTrustDelta": { "boss_jin": 18, "mama_solis": 8 }
+            "setsFlags": [
+              "tiger_armory_opened"
+            ],
+            "factionRepDelta": {
+              "chrome_tigers": 14,
+              "civic_front": 6
+            },
+            "npcTrustDelta": {
+              "boss_jin": 18,
+              "mama_solis": 8
+            }
           },
           {
             "id": "c1b",
             "textKey": "dlg.06.n1.c1b",
             "nextNodeId": "n2",
-            "statCheck": { "stat": "body", "dc": 11 },
-            "setsFlags": ["tiger_armory_opened"],
-            "factionRepDelta": { "chrome_tigers": 18 },
-            "npcTrustDelta": { "boss_jin": 24 }
+            "statCheck": {
+              "stat": "body",
+              "dc": 11
+            },
+            "setsFlags": [
+              "tiger_armory_opened"
+            ],
+            "factionRepDelta": {
+              "chrome_tigers": 18
+            },
+            "npcTrustDelta": {
+              "boss_jin": 24
+            }
           },
           {
             "id": "c1c",
             "textKey": "dlg.06.n1.c1c",
             "nextNodeId": "n2",
-            "factionRepDelta": { "pacifica_watch": 8, "chrome_tigers": -8 },
-            "npcTrustDelta": { "boss_jin": -10 }
+            "factionRepDelta": {
+              "pacifica_watch": 8,
+              "chrome_tigers": -8
+            },
+            "npcTrustDelta": {
+              "boss_jin": -10
+            }
           }
         ]
       },
@@ -410,14 +589,21 @@
             "id": "c2a",
             "textKey": "dlg.06.n2.c2a",
             "nextNodeId": null,
-            "factionRepDelta": { "chrome_tigers": 6 },
-            "npcTrustDelta": { "boss_jin": 8 }
+            "factionRepDelta": {
+              "chrome_tigers": 6
+            },
+            "npcTrustDelta": {
+              "boss_jin": 8
+            }
           },
           {
             "id": "c2b",
             "textKey": "dlg.06.n2.c2b",
             "nextNodeId": null,
-            "npcTrustDelta": { "boss_jin": 4, "lyra_chen": 6 }
+            "npcTrustDelta": {
+              "boss_jin": 4,
+              "lyra_chen": 6
+            }
           }
         ]
       }
@@ -439,25 +625,48 @@
             "id": "c1a",
             "textKey": "dlg.07.n1.c1a",
             "nextNodeId": "n2",
-            "setsFlags": ["han_dossier_verified"],
-            "factionRepDelta": { "civic_front": 10, "pacifica_watch": -4 },
-            "npcTrustDelta": { "detective_han": 20, "lyra_chen": 12 }
+            "setsFlags": [
+              "han_dossier_verified"
+            ],
+            "factionRepDelta": {
+              "civic_front": 10,
+              "pacifica_watch": -4
+            },
+            "npcTrustDelta": {
+              "detective_han": 20,
+              "lyra_chen": 12
+            }
           },
           {
             "id": "c1b",
             "textKey": "dlg.07.n1.c1b",
             "nextNodeId": "n2",
-            "statCheck": { "stat": "intelligence", "dc": 11 },
-            "setsFlags": ["han_dossier_verified"],
-            "factionRepDelta": { "civic_front": 12 },
-            "npcTrustDelta": { "detective_han": 24, "lyra_chen": 14 }
+            "statCheck": {
+              "stat": "intelligence",
+              "dc": 11
+            },
+            "setsFlags": [
+              "han_dossier_verified"
+            ],
+            "factionRepDelta": {
+              "civic_front": 12
+            },
+            "npcTrustDelta": {
+              "detective_han": 24,
+              "lyra_chen": 14
+            }
           },
           {
             "id": "c1c",
             "textKey": "dlg.07.n1.c1c",
             "nextNodeId": "n3",
-            "factionRepDelta": { "orbis_kagura": 10, "civic_front": -10 },
-            "npcTrustDelta": { "detective_han": -18 }
+            "factionRepDelta": {
+              "orbis_kagura": 10,
+              "civic_front": -10
+            },
+            "npcTrustDelta": {
+              "detective_han": -18
+            }
           }
         ]
       },
@@ -470,13 +679,19 @@
             "id": "c2a",
             "textKey": "dlg.07.n2.c2a",
             "nextNodeId": null,
-            "npcTrustDelta": { "detective_han": 10, "lyra_chen": 6 }
+            "npcTrustDelta": {
+              "detective_han": 10,
+              "lyra_chen": 6
+            }
           },
           {
             "id": "c2b",
             "textKey": "dlg.07.n2.c2b",
             "nextNodeId": null,
-            "npcTrustDelta": { "detective_han": 6, "captain_reyes": 6 }
+            "npcTrustDelta": {
+              "detective_han": 6,
+              "captain_reyes": 6
+            }
           }
         ]
       },
@@ -489,13 +704,17 @@
             "id": "c3a",
             "textKey": "dlg.07.n3.c3a",
             "nextNodeId": null,
-            "factionRepDelta": { "pacifica_watch": 6 }
+            "factionRepDelta": {
+              "pacifica_watch": 6
+            }
           },
           {
             "id": "c3b",
             "textKey": "dlg.07.n3.c3b",
             "nextNodeId": null,
-            "npcTrustDelta": { "detective_han": -4 }
+            "npcTrustDelta": {
+              "detective_han": -4
+            }
           }
         ]
       }
@@ -517,26 +736,46 @@
             "id": "c1a",
             "textKey": "dlg.08.n1.c1a",
             "nextNodeId": "n2",
-            "setsFlags": ["nyx_handshake_complete"],
-            "factionRepDelta": { "blackwall_syndicate": 15 },
-            "npcTrustDelta": { "zero_mori": 20 }
+            "setsFlags": [
+              "nyx_handshake_complete"
+            ],
+            "factionRepDelta": {
+              "blackwall_syndicate": 15
+            },
+            "npcTrustDelta": {
+              "zero_mori": 20
+            }
           },
           {
             "id": "c1b",
             "textKey": "dlg.08.n1.c1b",
             "nextNodeId": "n2",
             "lifepathCheck": "blackwall_diver",
-            "setsFlags": ["nyx_handshake_complete"],
-            "factionRepDelta": { "blackwall_syndicate": 20 },
-            "npcTrustDelta": { "zero_mori": 26 }
+            "setsFlags": [
+              "nyx_handshake_complete"
+            ],
+            "factionRepDelta": {
+              "blackwall_syndicate": 20
+            },
+            "npcTrustDelta": {
+              "zero_mori": 26
+            }
           },
           {
             "id": "c1c",
             "textKey": "dlg.08.n1.c1c",
             "nextNodeId": "n3",
-            "setsFlags": ["nyx_firewall_purged"],
-            "factionRepDelta": { "blackwall_syndicate": -18, "pacifica_watch": 10 },
-            "npcTrustDelta": { "zero_mori": -22, "sera_kang": 10 }
+            "setsFlags": [
+              "nyx_firewall_purged"
+            ],
+            "factionRepDelta": {
+              "blackwall_syndicate": -18,
+              "pacifica_watch": 10
+            },
+            "npcTrustDelta": {
+              "zero_mori": -22,
+              "sera_kang": 10
+            }
           }
         ]
       },
@@ -549,15 +788,24 @@
             "id": "c2a",
             "textKey": "dlg.08.n2.c2a",
             "nextNodeId": null,
-            "statCheck": { "stat": "netrunning", "dc": 11 },
-            "factionRepDelta": { "blackwall_syndicate": 6 },
-            "npcTrustDelta": { "zero_mori": 10 }
+            "statCheck": {
+              "stat": "netrunning",
+              "dc": 11
+            },
+            "factionRepDelta": {
+              "blackwall_syndicate": 6
+            },
+            "npcTrustDelta": {
+              "zero_mori": 10
+            }
           },
           {
             "id": "c2b",
             "textKey": "dlg.08.n2.c2b",
             "nextNodeId": null,
-            "npcTrustDelta": { "zero_mori": 5 }
+            "npcTrustDelta": {
+              "zero_mori": 5
+            }
           }
         ]
       },
@@ -570,13 +818,17 @@
             "id": "c3a",
             "textKey": "dlg.08.n3.c3a",
             "nextNodeId": null,
-            "factionRepDelta": { "pacifica_watch": 5 }
+            "factionRepDelta": {
+              "pacifica_watch": 5
+            }
           },
           {
             "id": "c3b",
             "textKey": "dlg.08.n3.c3b",
             "nextNodeId": null,
-            "npcTrustDelta": { "zero_mori": -6 }
+            "npcTrustDelta": {
+              "zero_mori": -6
+            }
           }
         ]
       }
@@ -599,25 +851,45 @@
             "id": "c1a",
             "textKey": "dlg.09.n1.c1a",
             "nextNodeId": "n2",
-            "setsFlags": ["act1_signal_decoded", "sera_data_secured"],
-            "factionRepDelta": { "orbis_kagura": 10 },
-            "npcTrustDelta": { "sera_kang": 15 }
+            "setsFlags": [
+              "act1_signal_decoded",
+              "sera_data_secured"
+            ],
+            "factionRepDelta": {
+              "orbis_kagura": 10
+            },
+            "npcTrustDelta": {
+              "sera_kang": 15
+            }
           },
           {
             "id": "c1b",
             "textKey": "dlg.09.n1.c1b",
             "nextNodeId": "n2",
-            "setsFlags": ["act1_signal_decoded"],
-            "factionRepDelta": { "blackwall_syndicate": 10 },
-            "npcTrustDelta": { "zero_mori": 10 }
+            "setsFlags": [
+              "act1_signal_decoded"
+            ],
+            "factionRepDelta": {
+              "blackwall_syndicate": 10
+            },
+            "npcTrustDelta": {
+              "zero_mori": 10
+            }
           },
           {
             "id": "c1c",
             "textKey": "dlg.09.n1.c1c",
             "nextNodeId": "n2",
-            "setsFlags": ["act1_signal_decoded"],
-            "factionRepDelta": { "civic_front": 10 },
-            "npcTrustDelta": { "lyra_chen": 10, "doc_voss": 6 }
+            "setsFlags": [
+              "act1_signal_decoded"
+            ],
+            "factionRepDelta": {
+              "civic_front": 10
+            },
+            "npcTrustDelta": {
+              "lyra_chen": 10,
+              "doc_voss": 6
+            }
           }
         ]
       },
@@ -630,13 +902,18 @@
             "id": "c2a",
             "textKey": "dlg.09.n2.c2a",
             "nextNodeId": null,
-            "npcTrustDelta": { "sera_kang": 4 }
+            "npcTrustDelta": {
+              "sera_kang": 4
+            }
           },
           {
             "id": "c2b",
             "textKey": "dlg.09.n2.c2b",
             "nextNodeId": null,
-            "npcTrustDelta": { "zero_mori": 4, "lyra_chen": 4 }
+            "npcTrustDelta": {
+              "zero_mori": 4,
+              "lyra_chen": 4
+            }
           }
         ]
       }
@@ -659,17 +936,35 @@
             "id": "c1a",
             "textKey": "dlg.10.n1.c1a",
             "nextNodeId": "n2",
-            "setsFlags": ["orbital_key_forged"],
-            "factionRepDelta": { "orbis_kagura": 12, "pacifica_watch": 12 },
-            "npcTrustDelta": { "captain_reyes": 15, "sera_kang": 10 }
+            "setsFlags": [
+              "orbital_key_forged"
+            ],
+            "factionRepDelta": {
+              "orbis_kagura": 12,
+              "pacifica_watch": 12
+            },
+            "npcTrustDelta": {
+              "captain_reyes": 15,
+              "sera_kang": 10
+            }
           },
           {
             "id": "c1b",
             "textKey": "dlg.10.n1.c1b",
             "nextNodeId": "n3",
-            "setsFlags": ["orbital_lift_sabotaged"],
-            "factionRepDelta": { "civic_front": 10, "chrome_tigers": 8, "orbis_kagura": -16, "pacifica_watch": -14 },
-            "npcTrustDelta": { "captain_reyes": -20, "boss_jin": 10 }
+            "setsFlags": [
+              "orbital_lift_sabotaged"
+            ],
+            "factionRepDelta": {
+              "civic_front": 10,
+              "chrome_tigers": 8,
+              "orbis_kagura": -16,
+              "pacifica_watch": -14
+            },
+            "npcTrustDelta": {
+              "captain_reyes": -20,
+              "boss_jin": 10
+            }
           }
         ]
       },
@@ -682,7 +977,10 @@
             "id": "c2a",
             "textKey": "dlg.10.n2.c2a",
             "nextNodeId": null,
-            "npcTrustDelta": { "captain_reyes": 6, "sera_kang": 6 }
+            "npcTrustDelta": {
+              "captain_reyes": 6,
+              "sera_kang": 6
+            }
           }
         ]
       },
@@ -695,7 +993,9 @@
             "id": "c3a",
             "textKey": "dlg.10.n3.c3a",
             "nextNodeId": null,
-            "factionRepDelta": { "civic_front": 4 }
+            "factionRepDelta": {
+              "civic_front": 4
+            }
           }
         ]
       }
@@ -718,17 +1018,31 @@
             "id": "c1a",
             "textKey": "dlg.11.n1.c1a",
             "nextNodeId": "n2",
-            "setsFlags": ["nyx_handshake_complete"],
-            "factionRepDelta": { "blackwall_syndicate": 15 },
-            "npcTrustDelta": { "zero_mori": 15 }
+            "setsFlags": [
+              "nyx_handshake_complete"
+            ],
+            "factionRepDelta": {
+              "blackwall_syndicate": 15
+            },
+            "npcTrustDelta": {
+              "zero_mori": 15
+            }
           },
           {
             "id": "c1b",
             "textKey": "dlg.11.n1.c1b",
             "nextNodeId": "n3",
-            "setsFlags": ["nyx_firewall_purged"],
-            "factionRepDelta": { "pacifica_watch": 10, "blackwall_syndicate": -16 },
-            "npcTrustDelta": { "detective_han": 10, "zero_mori": -18 }
+            "setsFlags": [
+              "nyx_firewall_purged"
+            ],
+            "factionRepDelta": {
+              "pacifica_watch": 10,
+              "blackwall_syndicate": -16
+            },
+            "npcTrustDelta": {
+              "detective_han": 10,
+              "zero_mori": -18
+            }
           }
         ]
       },
@@ -741,7 +1055,9 @@
             "id": "c2a",
             "textKey": "dlg.11.n2.c2a",
             "nextNodeId": null,
-            "npcTrustDelta": { "zero_mori": 8 }
+            "npcTrustDelta": {
+              "zero_mori": 8
+            }
           }
         ]
       },
@@ -754,7 +1070,9 @@
             "id": "c3a",
             "textKey": "dlg.11.n3.c3a",
             "nextNodeId": null,
-            "npcTrustDelta": { "detective_han": 8 }
+            "npcTrustDelta": {
+              "detective_han": 8
+            }
           }
         ]
       }
@@ -777,25 +1095,47 @@
             "id": "c1a",
             "textKey": "dlg.12.n1.c1a",
             "nextNodeId": "n2",
-            "setsFlags": ["ending_path_ascension"],
-            "factionRepDelta": { "orbis_kagura": 15, "pacifica_watch": 10 },
-            "npcTrustDelta": { "sera_kang": 15, "captain_reyes": 10 }
+            "setsFlags": [
+              "ending_path_ascension"
+            ],
+            "factionRepDelta": {
+              "orbis_kagura": 15,
+              "pacifica_watch": 10
+            },
+            "npcTrustDelta": {
+              "sera_kang": 15,
+              "captain_reyes": 10
+            }
           },
           {
             "id": "c1b",
             "textKey": "dlg.12.n1.c1b",
             "nextNodeId": "n3",
-            "setsFlags": ["ending_path_singularity"],
-            "factionRepDelta": { "blackwall_syndicate": 20 },
-            "npcTrustDelta": { "zero_mori": 20 }
+            "setsFlags": [
+              "ending_path_singularity"
+            ],
+            "factionRepDelta": {
+              "blackwall_syndicate": 20
+            },
+            "npcTrustDelta": {
+              "zero_mori": 20
+            }
           },
           {
             "id": "c1c",
             "textKey": "dlg.12.n1.c1c",
             "nextNodeId": "n4",
-            "setsFlags": ["ending_path_liberation"],
-            "factionRepDelta": { "civic_front": 20, "chrome_tigers": 10 },
-            "npcTrustDelta": { "lyra_chen": 15, "doc_voss": 10 }
+            "setsFlags": [
+              "ending_path_liberation"
+            ],
+            "factionRepDelta": {
+              "civic_front": 20,
+              "chrome_tigers": 10
+            },
+            "npcTrustDelta": {
+              "lyra_chen": 15,
+              "doc_voss": 10
+            }
           }
         ]
       },
@@ -832,6 +1172,2427 @@
             "id": "c4a",
             "textKey": "dlg.12.n4.c4a",
             "nextNodeId": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dlg_arc_sera_kang_s1",
+    "npcId": "sera_kang",
+    "districtId": "sky_spire",
+    "titleKey": "dlg.dlg_arc_sera_kang_s1.title",
+    "entryNodeId": "n1",
+    "nodes": [
+      {
+        "id": "n1",
+        "speaker": "sera_kang",
+        "textKey": "dlg.arc.sera_kang.s1.n1",
+        "choices": [
+          {
+            "id": "c1a",
+            "textKey": "dlg.arc.sera_kang.s1.n1.c1a",
+            "nextNodeId": "n2",
+            "lifepathCheck": "corpo_auditor",
+            "setsFlags": [
+              "arc_sera_s1_done",
+              "arc_sera_s1_clean_hash"
+            ],
+            "factionRepDelta": {
+              "orbis_kagura": 6
+            },
+            "npcTrustDelta": {
+              "sera_kang": 12
+            }
+          },
+          {
+            "id": "c1b",
+            "textKey": "dlg.arc.sera_kang.s1.n1.c1b",
+            "nextNodeId": "n2",
+            "setsFlags": [
+              "arc_sera_s1_done",
+              "arc_sera_s1_witnessed"
+            ],
+            "factionRepDelta": {
+              "civic_front": 5
+            },
+            "npcTrustDelta": {
+              "sera_kang": 10
+            }
+          },
+          {
+            "id": "c1c",
+            "textKey": "dlg.arc.sera_kang.s1.n1.c1c",
+            "nextNodeId": "n3",
+            "setsFlags": [
+              "arc_sera_s1_done",
+              "arc_sera_s1_strained"
+            ],
+            "factionRepDelta": {
+              "orbis_kagura": -6,
+              "chrome_tigers": 4
+            },
+            "npcTrustDelta": {
+              "sera_kang": -10
+            }
+          }
+        ]
+      },
+      {
+        "id": "n2",
+        "speaker": "sera_kang",
+        "textKey": "dlg.arc.sera_kang.s1.n2",
+        "choices": [
+          {
+            "id": "c2a",
+            "textKey": "dlg.arc.sera_kang.s1.n2.c2a",
+            "nextNodeId": "n4",
+            "statCheck": {
+              "stat": "intelligence",
+              "dc": 10
+            },
+            "setsFlags": [
+              "arc_sera_s1_override_found"
+            ],
+            "npcTrustDelta": {
+              "sera_kang": 8
+            }
+          },
+          {
+            "id": "c2b",
+            "textKey": "dlg.arc.sera_kang.s1.n2.c2b",
+            "nextNodeId": null,
+            "npcTrustDelta": {
+              "sera_kang": 5
+            }
+          }
+        ]
+      },
+      {
+        "id": "n3",
+        "speaker": "sera_kang",
+        "textKey": "dlg.arc.sera_kang.s1.n3",
+        "choices": [
+          {
+            "id": "c3a",
+            "textKey": "dlg.arc.sera_kang.s1.n3.c3a",
+            "nextNodeId": null,
+            "npcTrustDelta": {
+              "sera_kang": 4
+            }
+          },
+          {
+            "id": "c3b",
+            "textKey": "dlg.arc.sera_kang.s1.n3.c3b",
+            "nextNodeId": null,
+            "factionRepDelta": {
+              "orbis_kagura": -4
+            },
+            "npcTrustDelta": {
+              "sera_kang": -8
+            }
+          }
+        ]
+      },
+      {
+        "id": "n4",
+        "speaker": "sera_kang",
+        "textKey": "dlg.arc.sera_kang.s1.n4",
+        "choices": [
+          {
+            "id": "c4a",
+            "textKey": "dlg.arc.sera_kang.s1.n4.c4a",
+            "nextNodeId": null,
+            "setsFlags": [
+              "sera_data_secured"
+            ],
+            "factionRepDelta": {
+              "orbis_kagura": 4
+            },
+            "npcTrustDelta": {
+              "sera_kang": 6
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dlg_arc_sera_kang_s2",
+    "npcId": "sera_kang",
+    "districtId": "sky_spire",
+    "titleKey": "dlg.dlg_arc_sera_kang_s2.title",
+    "entryNodeId": "n1",
+    "nodes": [
+      {
+        "id": "n1",
+        "speaker": "sera_kang",
+        "textKey": "dlg.arc.sera_kang.s2.n1",
+        "choices": [
+          {
+            "id": "c1a",
+            "textKey": "dlg.arc.sera_kang.s2.n1.c1a",
+            "nextNodeId": "n2",
+            "statCheck": {
+              "stat": "tech",
+              "dc": 11
+            },
+            "setsFlags": [
+              "arc_sera_s2_done",
+              "arc_sera_s2_comforted"
+            ],
+            "factionRepDelta": {
+              "civic_front": 6
+            },
+            "npcTrustDelta": {
+              "sera_kang": 18
+            }
+          },
+          {
+            "id": "c1b",
+            "textKey": "dlg.arc.sera_kang.s2.n1.c1b",
+            "nextNodeId": "n2",
+            "setsFlags": [
+              "arc_sera_s2_done",
+              "arc_sera_s2_archived"
+            ],
+            "factionRepDelta": {
+              "orbis_kagura": 6
+            },
+            "npcTrustDelta": {
+              "sera_kang": 10
+            }
+          },
+          {
+            "id": "c1c",
+            "textKey": "dlg.arc.sera_kang.s2.n1.c1c",
+            "nextNodeId": "n3",
+            "setsFlags": [
+              "arc_sera_s2_done",
+              "arc_sera_s2_cold"
+            ],
+            "npcTrustDelta": {
+              "sera_kang": -12
+            }
+          }
+        ]
+      },
+      {
+        "id": "n2",
+        "speaker": "sera_kang",
+        "textKey": "dlg.arc.sera_kang.s2.n2",
+        "choices": [
+          {
+            "id": "c2a",
+            "textKey": "dlg.arc.sera_kang.s2.n2.c2a",
+            "nextNodeId": null,
+            "factionRepDelta": {
+              "civic_front": 4
+            },
+            "npcTrustDelta": {
+              "sera_kang": 8
+            }
+          },
+          {
+            "id": "c2b",
+            "textKey": "dlg.arc.sera_kang.s2.n2.c2b",
+            "nextNodeId": null,
+            "lifepathCheck": "blackwall_diver",
+            "setsFlags": [
+              "arc_sera_s2_echo_shielded"
+            ],
+            "factionRepDelta": {
+              "blackwall_syndicate": 5
+            },
+            "npcTrustDelta": {
+              "sera_kang": 10
+            }
+          }
+        ]
+      },
+      {
+        "id": "n3",
+        "speaker": "sera_kang",
+        "textKey": "dlg.arc.sera_kang.s2.n3",
+        "choices": [
+          {
+            "id": "c3a",
+            "textKey": "dlg.arc.sera_kang.s2.n3.c3a",
+            "nextNodeId": null,
+            "npcTrustDelta": {
+              "sera_kang": 6
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dlg_arc_sera_kang_s3",
+    "npcId": "sera_kang",
+    "districtId": "sky_spire",
+    "titleKey": "dlg.dlg_arc_sera_kang_s3.title",
+    "entryNodeId": "n1",
+    "nodes": [
+      {
+        "id": "n1",
+        "speaker": "sera_kang",
+        "textKey": "dlg.arc.sera_kang.s3.n1",
+        "choices": [
+          {
+            "id": "c1a",
+            "textKey": "dlg.arc.sera_kang.s3.n1.c1a",
+            "nextNodeId": "n2",
+            "setsFlags": [
+              "arc_sera_s3_done",
+              "arc_sera_s3_covenant",
+              "orbital_key_forged"
+            ],
+            "factionRepDelta": {
+              "orbis_kagura": 10,
+              "pacifica_watch": 6
+            },
+            "npcTrustDelta": {
+              "sera_kang": 16
+            }
+          },
+          {
+            "id": "c1b",
+            "textKey": "dlg.arc.sera_kang.s3.n1.c1b",
+            "nextNodeId": "n2",
+            "statCheck": {
+              "stat": "cool",
+              "dc": 11
+            },
+            "setsFlags": [
+              "arc_sera_s3_done",
+              "arc_sera_s3_dual_seal",
+              "orbital_key_forged"
+            ],
+            "factionRepDelta": {
+              "orbis_kagura": 8,
+              "civic_front": 8
+            },
+            "npcTrustDelta": {
+              "sera_kang": 20
+            }
+          },
+          {
+            "id": "c1c",
+            "textKey": "dlg.arc.sera_kang.s3.n1.c1c",
+            "nextNodeId": "n3",
+            "setsFlags": [
+              "arc_sera_s3_done",
+              "arc_sera_s3_rift"
+            ],
+            "factionRepDelta": {
+              "orbis_kagura": -12,
+              "blackwall_syndicate": 8
+            },
+            "npcTrustDelta": {
+              "sera_kang": -18
+            }
+          }
+        ],
+        "timedSec": 18
+      },
+      {
+        "id": "n2",
+        "speaker": "sera_kang",
+        "textKey": "dlg.arc.sera_kang.s3.n2",
+        "choices": [
+          {
+            "id": "c2a",
+            "textKey": "dlg.arc.sera_kang.s3.n2.c2a",
+            "nextNodeId": null,
+            "npcTrustDelta": {
+              "sera_kang": 6
+            }
+          }
+        ]
+      },
+      {
+        "id": "n3",
+        "speaker": "sera_kang",
+        "textKey": "dlg.arc.sera_kang.s3.n3",
+        "choices": [
+          {
+            "id": "c3a",
+            "textKey": "dlg.arc.sera_kang.s3.n3.c3a",
+            "nextNodeId": null,
+            "npcTrustDelta": {
+              "sera_kang": -4
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dlg_arc_doc_voss_s1",
+    "npcId": "doc_voss",
+    "districtId": "undermarket",
+    "titleKey": "dlg.dlg_arc_doc_voss_s1.title",
+    "entryNodeId": "n1",
+    "nodes": [
+      {
+        "id": "n1",
+        "speaker": "doc_voss",
+        "textKey": "dlg.arc.doc_voss.s1.n1",
+        "choices": [
+          {
+            "id": "c1a",
+            "textKey": "dlg.arc.doc_voss.s1.n1.c1a",
+            "nextNodeId": "n2",
+            "lifepathCheck": "street_fixer",
+            "setsFlags": [
+              "arc_voss_s1_done",
+              "arc_voss_s1_sterile_route"
+            ],
+            "factionRepDelta": {
+              "civic_front": 8,
+              "chrome_tigers": 4
+            },
+            "npcTrustDelta": {
+              "doc_voss": 16
+            }
+          },
+          {
+            "id": "c1b",
+            "textKey": "dlg.arc.doc_voss.s1.n1.c1b",
+            "nextNodeId": "n2",
+            "setsFlags": [
+              "arc_voss_s1_done",
+              "arc_voss_s1_clean_drop"
+            ],
+            "factionRepDelta": {
+              "civic_front": 6
+            },
+            "npcTrustDelta": {
+              "doc_voss": 12
+            }
+          },
+          {
+            "id": "c1c",
+            "textKey": "dlg.arc.doc_voss.s1.n1.c1c",
+            "nextNodeId": "n3",
+            "setsFlags": [
+              "arc_voss_s1_done",
+              "arc_voss_s1_short_supply"
+            ],
+            "factionRepDelta": {
+              "pacifica_watch": 4
+            },
+            "npcTrustDelta": {
+              "doc_voss": -6
+            }
+          }
+        ]
+      },
+      {
+        "id": "n2",
+        "speaker": "doc_voss",
+        "textKey": "dlg.arc.doc_voss.s1.n2",
+        "choices": [
+          {
+            "id": "c2a",
+            "textKey": "dlg.arc.doc_voss.s1.n2.c2a",
+            "nextNodeId": null,
+            "factionRepDelta": {
+              "civic_front": 5
+            },
+            "npcTrustDelta": {
+              "doc_voss": 8
+            }
+          },
+          {
+            "id": "c2b",
+            "textKey": "dlg.arc.doc_voss.s1.n2.c2b",
+            "nextNodeId": null,
+            "npcTrustDelta": {
+              "doc_voss": 5,
+              "mama_solis": 4
+            }
+          }
+        ]
+      },
+      {
+        "id": "n3",
+        "speaker": "doc_voss",
+        "textKey": "dlg.arc.doc_voss.s1.n3",
+        "choices": [
+          {
+            "id": "c3a",
+            "textKey": "dlg.arc.doc_voss.s1.n3.c3a",
+            "nextNodeId": null,
+            "npcTrustDelta": {
+              "doc_voss": 6
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dlg_arc_doc_voss_s2",
+    "npcId": "doc_voss",
+    "districtId": "undermarket",
+    "titleKey": "dlg.dlg_arc_doc_voss_s2.title",
+    "entryNodeId": "n1",
+    "nodes": [
+      {
+        "id": "n1",
+        "speaker": "doc_voss",
+        "textKey": "dlg.arc.doc_voss.s2.n1",
+        "choices": [
+          {
+            "id": "c1a",
+            "textKey": "dlg.arc.doc_voss.s2.n1.c1a",
+            "nextNodeId": "n2",
+            "statCheck": {
+              "stat": "tech",
+              "dc": 10
+            },
+            "setsFlags": [
+              "arc_voss_s2_done",
+              "arc_voss_s2_key_unlocked"
+            ],
+            "factionRepDelta": {
+              "civic_front": 8
+            },
+            "npcTrustDelta": {
+              "doc_voss": 16
+            }
+          },
+          {
+            "id": "c1b",
+            "textKey": "dlg.arc.doc_voss.s2.n1.c1b",
+            "nextNodeId": "n2",
+            "setsFlags": [
+              "arc_voss_s2_done",
+              "arc_voss_s2_confided"
+            ],
+            "factionRepDelta": {
+              "civic_front": 5
+            },
+            "npcTrustDelta": {
+              "doc_voss": 14
+            }
+          },
+          {
+            "id": "c1c",
+            "textKey": "dlg.arc.doc_voss.s2.n1.c1c",
+            "nextNodeId": "n3",
+            "setsFlags": [
+              "arc_voss_s2_done",
+              "arc_voss_s2_mistrust"
+            ],
+            "factionRepDelta": {
+              "orbis_kagura": 5,
+              "civic_front": -8
+            },
+            "npcTrustDelta": {
+              "doc_voss": -14
+            }
+          }
+        ]
+      },
+      {
+        "id": "n2",
+        "speaker": "doc_voss",
+        "textKey": "dlg.arc.doc_voss.s2.n2",
+        "choices": [
+          {
+            "id": "c2a",
+            "textKey": "dlg.arc.doc_voss.s2.n2.c2a",
+            "nextNodeId": null,
+            "npcTrustDelta": {
+              "doc_voss": 8,
+              "detective_han": 6
+            }
+          },
+          {
+            "id": "c2b",
+            "textKey": "dlg.arc.doc_voss.s2.n2.c2b",
+            "nextNodeId": null,
+            "npcTrustDelta": {
+              "doc_voss": 5,
+              "sera_kang": 6
+            }
+          }
+        ]
+      },
+      {
+        "id": "n3",
+        "speaker": "doc_voss",
+        "textKey": "dlg.arc.doc_voss.s2.n3",
+        "choices": [
+          {
+            "id": "c3a",
+            "textKey": "dlg.arc.doc_voss.s2.n3.c3a",
+            "nextNodeId": null,
+            "npcTrustDelta": {
+              "doc_voss": 4
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dlg_arc_doc_voss_s3",
+    "npcId": "doc_voss",
+    "districtId": "undermarket",
+    "titleKey": "dlg.dlg_arc_doc_voss_s3.title",
+    "entryNodeId": "n1",
+    "nodes": [
+      {
+        "id": "n1",
+        "speaker": "doc_voss",
+        "textKey": "dlg.arc.doc_voss.s3.n1",
+        "choices": [
+          {
+            "id": "c1a",
+            "textKey": "dlg.arc.doc_voss.s3.n1.c1a",
+            "nextNodeId": "n2",
+            "setsFlags": [
+              "arc_voss_s3_done",
+              "arc_voss_s3_open_mesh"
+            ],
+            "factionRepDelta": {
+              "civic_front": 14
+            },
+            "npcTrustDelta": {
+              "doc_voss": 18,
+              "lyra_chen": 8
+            }
+          },
+          {
+            "id": "c1b",
+            "textKey": "dlg.arc.doc_voss.s3.n1.c1b",
+            "nextNodeId": "n2",
+            "statCheck": {
+              "stat": "body",
+              "dc": 10
+            },
+            "setsFlags": [
+              "arc_voss_s3_done",
+              "arc_voss_s3_shielded_mesh"
+            ],
+            "factionRepDelta": {
+              "civic_front": 12,
+              "chrome_tigers": 5
+            },
+            "npcTrustDelta": {
+              "doc_voss": 22
+            }
+          },
+          {
+            "id": "c1c",
+            "textKey": "dlg.arc.doc_voss.s3.n1.c1c",
+            "nextNodeId": "n3",
+            "setsFlags": [
+              "arc_voss_s3_done",
+              "arc_voss_s3_paused"
+            ],
+            "factionRepDelta": {
+              "civic_front": -8
+            },
+            "npcTrustDelta": {
+              "doc_voss": -12
+            }
+          }
+        ]
+      },
+      {
+        "id": "n2",
+        "speaker": "doc_voss",
+        "textKey": "dlg.arc.doc_voss.s3.n2",
+        "choices": [
+          {
+            "id": "c2a",
+            "textKey": "dlg.arc.doc_voss.s3.n2.c2a",
+            "nextNodeId": null,
+            "npcTrustDelta": {
+              "doc_voss": 6
+            }
+          }
+        ]
+      },
+      {
+        "id": "n3",
+        "speaker": "doc_voss",
+        "textKey": "dlg.arc.doc_voss.s3.n3",
+        "choices": [
+          {
+            "id": "c3a",
+            "textKey": "dlg.arc.doc_voss.s3.n3.c3a",
+            "nextNodeId": null,
+            "npcTrustDelta": {
+              "doc_voss": 4
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dlg_arc_zero_mori_s1",
+    "npcId": "zero_mori",
+    "districtId": "dead_tide",
+    "titleKey": "dlg.dlg_arc_zero_mori_s1.title",
+    "entryNodeId": "n1",
+    "nodes": [
+      {
+        "id": "n1",
+        "speaker": "zero_mori",
+        "textKey": "dlg.arc.zero_mori.s1.n1",
+        "choices": [
+          {
+            "id": "c1a",
+            "textKey": "dlg.arc.zero_mori.s1.n1.c1a",
+            "nextNodeId": "n2",
+            "lifepathCheck": "blackwall_diver",
+            "setsFlags": [
+              "arc_zero_s1_done",
+              "arc_zero_s1_harmonic_sync"
+            ],
+            "factionRepDelta": {
+              "blackwall_syndicate": 10
+            },
+            "npcTrustDelta": {
+              "zero_mori": 18
+            }
+          },
+          {
+            "id": "c1b",
+            "textKey": "dlg.arc.zero_mori.s1.n1.c1b",
+            "nextNodeId": "n2",
+            "setsFlags": [
+              "arc_zero_s1_done",
+              "arc_zero_s1_dampened"
+            ],
+            "factionRepDelta": {
+              "blackwall_syndicate": 6
+            },
+            "npcTrustDelta": {
+              "zero_mori": 10
+            }
+          },
+          {
+            "id": "c1c",
+            "textKey": "dlg.arc.zero_mori.s1.n1.c1c",
+            "nextNodeId": "n3",
+            "setsFlags": [
+              "arc_zero_s1_done",
+              "arc_zero_s1_cautious"
+            ],
+            "factionRepDelta": {
+              "blackwall_syndicate": -6,
+              "pacifica_watch": 4
+            },
+            "npcTrustDelta": {
+              "zero_mori": -10
+            }
+          }
+        ]
+      },
+      {
+        "id": "n2",
+        "speaker": "zero_mori",
+        "textKey": "dlg.arc.zero_mori.s1.n2",
+        "choices": [
+          {
+            "id": "c2a",
+            "textKey": "dlg.arc.zero_mori.s1.n2.c2a",
+            "nextNodeId": null,
+            "npcTrustDelta": {
+              "zero_mori": 6
+            }
+          }
+        ]
+      },
+      {
+        "id": "n3",
+        "speaker": "zero_mori",
+        "textKey": "dlg.arc.zero_mori.s1.n3",
+        "choices": [
+          {
+            "id": "c3a",
+            "textKey": "dlg.arc.zero_mori.s1.n3.c3a",
+            "nextNodeId": null,
+            "npcTrustDelta": {
+              "zero_mori": 4
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dlg_arc_zero_mori_s2",
+    "npcId": "zero_mori",
+    "districtId": "dead_tide",
+    "titleKey": "dlg.dlg_arc_zero_mori_s2.title",
+    "entryNodeId": "n1",
+    "nodes": [
+      {
+        "id": "n1",
+        "speaker": "zero_mori",
+        "textKey": "dlg.arc.zero_mori.s2.n1",
+        "choices": [
+          {
+            "id": "c1a",
+            "textKey": "dlg.arc.zero_mori.s2.n1.c1a",
+            "nextNodeId": "n2",
+            "statCheck": {
+              "stat": "intelligence",
+              "dc": 11
+            },
+            "setsFlags": [
+              "arc_zero_s2_done",
+              "arc_zero_s2_shared_pulse",
+              "nyx_handshake_complete"
+            ],
+            "factionRepDelta": {
+              "blackwall_syndicate": 12
+            },
+            "npcTrustDelta": {
+              "zero_mori": 20
+            }
+          },
+          {
+            "id": "c1b",
+            "textKey": "dlg.arc.zero_mori.s2.n1.c1b",
+            "nextNodeId": "n2",
+            "setsFlags": [
+              "arc_zero_s2_done",
+              "arc_zero_s2_anchor_kept",
+              "nyx_handshake_complete"
+            ],
+            "factionRepDelta": {
+              "blackwall_syndicate": 8
+            },
+            "npcTrustDelta": {
+              "zero_mori": 14
+            }
+          },
+          {
+            "id": "c1c",
+            "textKey": "dlg.arc.zero_mori.s2.n1.c1c",
+            "nextNodeId": "n3",
+            "setsFlags": [
+              "arc_zero_s2_done",
+              "arc_zero_s2_challenged"
+            ],
+            "factionRepDelta": {
+              "blackwall_syndicate": -8
+            },
+            "npcTrustDelta": {
+              "zero_mori": -14
+            }
+          }
+        ]
+      },
+      {
+        "id": "n2",
+        "speaker": "zero_mori",
+        "textKey": "dlg.arc.zero_mori.s2.n2",
+        "choices": [
+          {
+            "id": "c2a",
+            "textKey": "dlg.arc.zero_mori.s2.n2.c2a",
+            "nextNodeId": null,
+            "npcTrustDelta": {
+              "zero_mori": 8
+            }
+          }
+        ]
+      },
+      {
+        "id": "n3",
+        "speaker": "zero_mori",
+        "textKey": "dlg.arc.zero_mori.s2.n3",
+        "choices": [
+          {
+            "id": "c3a",
+            "textKey": "dlg.arc.zero_mori.s2.n3.c3a",
+            "nextNodeId": null,
+            "npcTrustDelta": {
+              "zero_mori": 5
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dlg_arc_zero_mori_s3",
+    "npcId": "zero_mori",
+    "districtId": "dead_tide",
+    "titleKey": "dlg.dlg_arc_zero_mori_s3.title",
+    "entryNodeId": "n1",
+    "nodes": [
+      {
+        "id": "n1",
+        "speaker": "zero_mori",
+        "textKey": "dlg.arc.zero_mori.s3.n1",
+        "choices": [
+          {
+            "id": "c1a",
+            "textKey": "dlg.arc.zero_mori.s3.n1.c1a",
+            "nextNodeId": "n2",
+            "setsFlags": [
+              "arc_zero_s3_done",
+              "arc_zero_s3_coexist_protocol"
+            ],
+            "factionRepDelta": {
+              "blackwall_syndicate": 12,
+              "civic_front": 4
+            },
+            "npcTrustDelta": {
+              "zero_mori": 18
+            }
+          },
+          {
+            "id": "c1b",
+            "textKey": "dlg.arc.zero_mori.s3.n1.c1b",
+            "nextNodeId": "n2",
+            "statCheck": {
+              "stat": "tech",
+              "dc": 12
+            },
+            "setsFlags": [
+              "arc_zero_s3_done",
+              "arc_zero_s3_damper_built"
+            ],
+            "factionRepDelta": {
+              "blackwall_syndicate": 14
+            },
+            "npcTrustDelta": {
+              "zero_mori": 22
+            }
+          },
+          {
+            "id": "c1c",
+            "textKey": "dlg.arc.zero_mori.s3.n1.c1c",
+            "nextNodeId": "n3",
+            "setsFlags": [
+              "arc_zero_s3_done",
+              "arc_zero_s3_rift"
+            ],
+            "factionRepDelta": {
+              "blackwall_syndicate": -14,
+              "pacifica_watch": 6
+            },
+            "npcTrustDelta": {
+              "zero_mori": -18
+            }
+          }
+        ],
+        "timedSec": 18
+      },
+      {
+        "id": "n2",
+        "speaker": "zero_mori",
+        "textKey": "dlg.arc.zero_mori.s3.n2",
+        "choices": [
+          {
+            "id": "c2a",
+            "textKey": "dlg.arc.zero_mori.s3.n2.c2a",
+            "nextNodeId": null,
+            "npcTrustDelta": {
+              "zero_mori": 6
+            }
+          }
+        ]
+      },
+      {
+        "id": "n3",
+        "speaker": "zero_mori",
+        "textKey": "dlg.arc.zero_mori.s3.n3",
+        "choices": [
+          {
+            "id": "c3a",
+            "textKey": "dlg.arc.zero_mori.s3.n3.c3a",
+            "nextNodeId": null,
+            "npcTrustDelta": {
+              "zero_mori": -4
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dlg_arc_captain_reyes_s1",
+    "npcId": "captain_reyes",
+    "districtId": "sky_spire",
+    "titleKey": "dlg.dlg_arc_captain_reyes_s1.title",
+    "entryNodeId": "n1",
+    "nodes": [
+      {
+        "id": "n1",
+        "speaker": "captain_reyes",
+        "textKey": "dlg.arc.captain_reyes.s1.n1",
+        "choices": [
+          {
+            "id": "c1a",
+            "textKey": "dlg.arc.captain_reyes.s1.n1.c1a",
+            "nextNodeId": "n2",
+            "statCheck": {
+              "stat": "reflex",
+              "dc": 10
+            },
+            "setsFlags": [
+              "arc_reyes_s1_done",
+              "arc_reyes_s1_clean_log",
+              "reyes_protocol_signed"
+            ],
+            "factionRepDelta": {
+              "pacifica_watch": 10
+            },
+            "npcTrustDelta": {
+              "captain_reyes": 16
+            }
+          },
+          {
+            "id": "c1b",
+            "textKey": "dlg.arc.captain_reyes.s1.n1.c1b",
+            "nextNodeId": "n2",
+            "setsFlags": [
+              "arc_reyes_s1_done",
+              "reyes_protocol_signed"
+            ],
+            "factionRepDelta": {
+              "pacifica_watch": 8
+            },
+            "npcTrustDelta": {
+              "captain_reyes": 12
+            }
+          },
+          {
+            "id": "c1c",
+            "textKey": "dlg.arc.captain_reyes.s1.n1.c1c",
+            "nextNodeId": "n3",
+            "setsFlags": [
+              "arc_reyes_s1_done",
+              "arc_reyes_s1_stripped"
+            ],
+            "factionRepDelta": {
+              "pacifica_watch": -8,
+              "chrome_tigers": 4
+            },
+            "npcTrustDelta": {
+              "captain_reyes": -12
+            }
+          }
+        ]
+      },
+      {
+        "id": "n2",
+        "speaker": "captain_reyes",
+        "textKey": "dlg.arc.captain_reyes.s1.n2",
+        "choices": [
+          {
+            "id": "c2a",
+            "textKey": "dlg.arc.captain_reyes.s1.n2.c2a",
+            "nextNodeId": null,
+            "npcTrustDelta": {
+              "captain_reyes": 6
+            }
+          }
+        ]
+      },
+      {
+        "id": "n3",
+        "speaker": "captain_reyes",
+        "textKey": "dlg.arc.captain_reyes.s1.n3",
+        "choices": [
+          {
+            "id": "c3a",
+            "textKey": "dlg.arc.captain_reyes.s1.n3.c3a",
+            "nextNodeId": null,
+            "npcTrustDelta": {
+              "captain_reyes": 4
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dlg_arc_captain_reyes_s2",
+    "npcId": "captain_reyes",
+    "districtId": "sky_spire",
+    "titleKey": "dlg.dlg_arc_captain_reyes_s2.title",
+    "entryNodeId": "n1",
+    "nodes": [
+      {
+        "id": "n1",
+        "speaker": "captain_reyes",
+        "textKey": "dlg.arc.captain_reyes.s2.n1",
+        "choices": [
+          {
+            "id": "c1a",
+            "textKey": "dlg.arc.captain_reyes.s2.n1.c1a",
+            "nextNodeId": "n2",
+            "lifepathCheck": "corpo_auditor",
+            "setsFlags": [
+              "arc_reyes_s2_done",
+              "arc_reyes_s2_confessed"
+            ],
+            "factionRepDelta": {
+              "pacifica_watch": 8,
+              "orbis_kagura": 4
+            },
+            "npcTrustDelta": {
+              "captain_reyes": 18
+            }
+          },
+          {
+            "id": "c1b",
+            "textKey": "dlg.arc.captain_reyes.s2.n1.c1b",
+            "nextNodeId": "n2",
+            "setsFlags": [
+              "arc_reyes_s2_done",
+              "arc_reyes_s2_trusted"
+            ],
+            "factionRepDelta": {
+              "pacifica_watch": 6
+            },
+            "npcTrustDelta": {
+              "captain_reyes": 12
+            }
+          },
+          {
+            "id": "c1c",
+            "textKey": "dlg.arc.captain_reyes.s2.n1.c1c",
+            "nextNodeId": "n3",
+            "setsFlags": [
+              "arc_reyes_s2_done",
+              "arc_reyes_s2_confronted"
+            ],
+            "factionRepDelta": {
+              "civic_front": 6,
+              "pacifica_watch": -8
+            },
+            "npcTrustDelta": {
+              "captain_reyes": -10,
+              "detective_han": 8
+            }
+          }
+        ]
+      },
+      {
+        "id": "n2",
+        "speaker": "captain_reyes",
+        "textKey": "dlg.arc.captain_reyes.s2.n2",
+        "choices": [
+          {
+            "id": "c2a",
+            "textKey": "dlg.arc.captain_reyes.s2.n2.c2a",
+            "nextNodeId": null,
+            "npcTrustDelta": {
+              "captain_reyes": 6,
+              "detective_han": 6
+            }
+          }
+        ]
+      },
+      {
+        "id": "n3",
+        "speaker": "captain_reyes",
+        "textKey": "dlg.arc.captain_reyes.s2.n3",
+        "choices": [
+          {
+            "id": "c3a",
+            "textKey": "dlg.arc.captain_reyes.s2.n3.c3a",
+            "nextNodeId": null,
+            "npcTrustDelta": {
+              "captain_reyes": 4
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dlg_arc_captain_reyes_s3",
+    "npcId": "captain_reyes",
+    "districtId": "sky_spire",
+    "titleKey": "dlg.dlg_arc_captain_reyes_s3.title",
+    "entryNodeId": "n1",
+    "nodes": [
+      {
+        "id": "n1",
+        "speaker": "captain_reyes",
+        "textKey": "dlg.arc.captain_reyes.s3.n1",
+        "choices": [
+          {
+            "id": "c1a",
+            "textKey": "dlg.arc.captain_reyes.s3.n1.c1a",
+            "nextNodeId": "n2",
+            "setsFlags": [
+              "arc_reyes_s3_done",
+              "arc_reyes_s3_evac_priority",
+              "orbital_key_forged"
+            ],
+            "factionRepDelta": {
+              "pacifica_watch": 12,
+              "orbis_kagura": 6
+            },
+            "npcTrustDelta": {
+              "captain_reyes": 18,
+              "sera_kang": 6
+            }
+          },
+          {
+            "id": "c1b",
+            "textKey": "dlg.arc.captain_reyes.s3.n1.c1b",
+            "nextNodeId": "n2",
+            "statCheck": {
+              "stat": "cool",
+              "dc": 11
+            },
+            "setsFlags": [
+              "arc_reyes_s3_done",
+              "arc_reyes_s3_mutiny_clean",
+              "orbital_key_forged"
+            ],
+            "factionRepDelta": {
+              "pacifica_watch": 14,
+              "civic_front": 6
+            },
+            "npcTrustDelta": {
+              "captain_reyes": 22
+            }
+          },
+          {
+            "id": "c1c",
+            "textKey": "dlg.arc.captain_reyes.s3.n1.c1c",
+            "nextNodeId": "n3",
+            "setsFlags": [
+              "arc_reyes_s3_done",
+              "arc_reyes_s3_rift"
+            ],
+            "factionRepDelta": {
+              "pacifica_watch": -14,
+              "orbis_kagura": -8
+            },
+            "npcTrustDelta": {
+              "captain_reyes": -18
+            }
+          }
+        ],
+        "timedSec": 15
+      },
+      {
+        "id": "n2",
+        "speaker": "captain_reyes",
+        "textKey": "dlg.arc.captain_reyes.s3.n2",
+        "choices": [
+          {
+            "id": "c2a",
+            "textKey": "dlg.arc.captain_reyes.s3.n2.c2a",
+            "nextNodeId": null,
+            "npcTrustDelta": {
+              "captain_reyes": 6
+            }
+          }
+        ]
+      },
+      {
+        "id": "n3",
+        "speaker": "captain_reyes",
+        "textKey": "dlg.arc.captain_reyes.s3.n3",
+        "choices": [
+          {
+            "id": "c3a",
+            "textKey": "dlg.arc.captain_reyes.s3.n3.c3a",
+            "nextNodeId": null,
+            "npcTrustDelta": {
+              "captain_reyes": -4
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dlg_arc_lyra_chen_s1",
+    "npcId": "lyra_chen",
+    "districtId": "undermarket",
+    "titleKey": "dlg.dlg_arc_lyra_chen_s1.title",
+    "entryNodeId": "n1",
+    "nodes": [
+      {
+        "id": "n1",
+        "speaker": "lyra_chen",
+        "textKey": "dlg.arc.lyra_chen.s1.n1",
+        "choices": [
+          {
+            "id": "c1a",
+            "textKey": "dlg.arc.lyra_chen.s1.n1.c1a",
+            "nextNodeId": "n2",
+            "lifepathCheck": "street_fixer",
+            "setsFlags": [
+              "arc_lyra_s1_done",
+              "arc_lyra_s1_rooftop_boost"
+            ],
+            "factionRepDelta": {
+              "civic_front": 10,
+              "chrome_tigers": 4
+            },
+            "npcTrustDelta": {
+              "lyra_chen": 18
+            }
+          },
+          {
+            "id": "c1b",
+            "textKey": "dlg.arc.lyra_chen.s1.n1.c1b",
+            "nextNodeId": "n2",
+            "setsFlags": [
+              "arc_lyra_s1_done",
+              "arc_lyra_s1_live_test"
+            ],
+            "factionRepDelta": {
+              "civic_front": 8
+            },
+            "npcTrustDelta": {
+              "lyra_chen": 12
+            }
+          },
+          {
+            "id": "c1c",
+            "textKey": "dlg.arc.lyra_chen.s1.n1.c1c",
+            "nextNodeId": "n3",
+            "setsFlags": [
+              "arc_lyra_s1_done",
+              "arc_lyra_s1_low_power"
+            ],
+            "factionRepDelta": {
+              "civic_front": -4
+            },
+            "npcTrustDelta": {
+              "lyra_chen": -8
+            }
+          }
+        ]
+      },
+      {
+        "id": "n2",
+        "speaker": "lyra_chen",
+        "textKey": "dlg.arc.lyra_chen.s1.n2",
+        "choices": [
+          {
+            "id": "c2a",
+            "textKey": "dlg.arc.lyra_chen.s1.n2.c2a",
+            "nextNodeId": null,
+            "npcTrustDelta": {
+              "lyra_chen": 8
+            }
+          }
+        ]
+      },
+      {
+        "id": "n3",
+        "speaker": "lyra_chen",
+        "textKey": "dlg.arc.lyra_chen.s1.n3",
+        "choices": [
+          {
+            "id": "c3a",
+            "textKey": "dlg.arc.lyra_chen.s1.n3.c3a",
+            "nextNodeId": null,
+            "npcTrustDelta": {
+              "lyra_chen": 4
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dlg_arc_lyra_chen_s2",
+    "npcId": "lyra_chen",
+    "districtId": "undermarket",
+    "titleKey": "dlg.dlg_arc_lyra_chen_s2.title",
+    "entryNodeId": "n1",
+    "nodes": [
+      {
+        "id": "n1",
+        "speaker": "lyra_chen",
+        "textKey": "dlg.arc.lyra_chen.s2.n1",
+        "choices": [
+          {
+            "id": "c1a",
+            "textKey": "dlg.arc.lyra_chen.s2.n1.c1a",
+            "nextNodeId": "n2",
+            "statCheck": {
+              "stat": "intelligence",
+              "dc": 10
+            },
+            "setsFlags": [
+              "arc_lyra_s2_done",
+              "arc_lyra_s2_cipher_decoded",
+              "civic_relay_armed"
+            ],
+            "factionRepDelta": {
+              "civic_front": 12
+            },
+            "npcTrustDelta": {
+              "lyra_chen": 20
+            }
+          },
+          {
+            "id": "c1b",
+            "textKey": "dlg.arc.lyra_chen.s2.n1.c1b",
+            "nextNodeId": "n2",
+            "setsFlags": [
+              "arc_lyra_s2_done",
+              "arc_lyra_s2_memorial_kept",
+              "civic_relay_armed"
+            ],
+            "factionRepDelta": {
+              "civic_front": 10
+            },
+            "npcTrustDelta": {
+              "lyra_chen": 16
+            }
+          },
+          {
+            "id": "c1c",
+            "textKey": "dlg.arc.lyra_chen.s2.n1.c1c",
+            "nextNodeId": "n3",
+            "setsFlags": [
+              "arc_lyra_s2_done",
+              "arc_lyra_s2_cold_cut"
+            ],
+            "npcTrustDelta": {
+              "lyra_chen": -12
+            }
+          }
+        ]
+      },
+      {
+        "id": "n2",
+        "speaker": "lyra_chen",
+        "textKey": "dlg.arc.lyra_chen.s2.n2",
+        "choices": [
+          {
+            "id": "c2a",
+            "textKey": "dlg.arc.lyra_chen.s2.n2.c2a",
+            "nextNodeId": null,
+            "npcTrustDelta": {
+              "lyra_chen": 8,
+              "detective_han": 6
+            }
+          }
+        ]
+      },
+      {
+        "id": "n3",
+        "speaker": "lyra_chen",
+        "textKey": "dlg.arc.lyra_chen.s2.n3",
+        "choices": [
+          {
+            "id": "c3a",
+            "textKey": "dlg.arc.lyra_chen.s2.n3.c3a",
+            "nextNodeId": null,
+            "npcTrustDelta": {
+              "lyra_chen": 6
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dlg_arc_lyra_chen_s3",
+    "npcId": "lyra_chen",
+    "districtId": "undermarket",
+    "titleKey": "dlg.dlg_arc_lyra_chen_s3.title",
+    "entryNodeId": "n1",
+    "nodes": [
+      {
+        "id": "n1",
+        "speaker": "lyra_chen",
+        "textKey": "dlg.arc.lyra_chen.s3.n1",
+        "choices": [
+          {
+            "id": "c1a",
+            "textKey": "dlg.arc.lyra_chen.s3.n1.c1a",
+            "nextNodeId": "n2",
+            "setsFlags": [
+              "arc_lyra_s3_done",
+              "arc_lyra_s3_citywide_live"
+            ],
+            "factionRepDelta": {
+              "civic_front": 14,
+              "chrome_tigers": 4
+            },
+            "npcTrustDelta": {
+              "lyra_chen": 18,
+              "doc_voss": 6
+            }
+          },
+          {
+            "id": "c1b",
+            "textKey": "dlg.arc.lyra_chen.s3.n1.c1b",
+            "nextNodeId": "n2",
+            "statCheck": {
+              "stat": "reflex",
+              "dc": 11
+            },
+            "setsFlags": [
+              "arc_lyra_s3_done",
+              "arc_lyra_s3_unbroken_stream"
+            ],
+            "factionRepDelta": {
+              "civic_front": 16
+            },
+            "npcTrustDelta": {
+              "lyra_chen": 22
+            }
+          },
+          {
+            "id": "c1c",
+            "textKey": "dlg.arc.lyra_chen.s3.n1.c1c",
+            "nextNodeId": "n3",
+            "setsFlags": [
+              "arc_lyra_s3_done",
+              "arc_lyra_s3_rift"
+            ],
+            "factionRepDelta": {
+              "civic_front": -14,
+              "orbis_kagura": 6
+            },
+            "npcTrustDelta": {
+              "lyra_chen": -18
+            }
+          }
+        ],
+        "timedSec": 16
+      },
+      {
+        "id": "n2",
+        "speaker": "lyra_chen",
+        "textKey": "dlg.arc.lyra_chen.s3.n2",
+        "choices": [
+          {
+            "id": "c2a",
+            "textKey": "dlg.arc.lyra_chen.s3.n2.c2a",
+            "nextNodeId": null,
+            "npcTrustDelta": {
+              "lyra_chen": 6
+            }
+          }
+        ]
+      },
+      {
+        "id": "n3",
+        "speaker": "lyra_chen",
+        "textKey": "dlg.arc.lyra_chen.s3.n3",
+        "choices": [
+          {
+            "id": "c3a",
+            "textKey": "dlg.arc.lyra_chen.s3.n3.c3a",
+            "nextNodeId": null,
+            "npcTrustDelta": {
+              "lyra_chen": -4
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dlg_arc_boss_jin_s1",
+    "npcId": "boss_jin",
+    "districtId": "undermarket",
+    "titleKey": "dlg.dlg_arc_boss_jin_s1.title",
+    "entryNodeId": "n1",
+    "nodes": [
+      {
+        "id": "n1",
+        "speaker": "boss_jin",
+        "textKey": "dlg.arc.boss_jin.s1.n1",
+        "choices": [
+          {
+            "id": "c1a",
+            "textKey": "dlg.arc.boss_jin.s1.n1.c1a",
+            "nextNodeId": "n2",
+            "statCheck": {
+              "stat": "body",
+              "dc": 10
+            },
+            "setsFlags": [
+              "arc_jin_s1_done",
+              "arc_jin_s1_iron_mercy"
+            ],
+            "factionRepDelta": {
+              "chrome_tigers": 10,
+              "civic_front": 4
+            },
+            "npcTrustDelta": {
+              "boss_jin": 16
+            }
+          },
+          {
+            "id": "c1b",
+            "textKey": "dlg.arc.boss_jin.s1.n1.c1b",
+            "nextNodeId": "n2",
+            "statCheck": {
+              "stat": "street_cred",
+              "dc": 10
+            },
+            "setsFlags": [
+              "arc_jin_s1_done",
+              "arc_jin_s1_street_example"
+            ],
+            "factionRepDelta": {
+              "chrome_tigers": 12
+            },
+            "npcTrustDelta": {
+              "boss_jin": 18
+            }
+          },
+          {
+            "id": "c1c",
+            "textKey": "dlg.arc.boss_jin.s1.n1.c1c",
+            "nextNodeId": "n3",
+            "setsFlags": [
+              "arc_jin_s1_done",
+              "arc_jin_s1_watch_hint"
+            ],
+            "factionRepDelta": {
+              "chrome_tigers": -10,
+              "pacifica_watch": 5
+            },
+            "npcTrustDelta": {
+              "boss_jin": -12
+            }
+          }
+        ]
+      },
+      {
+        "id": "n2",
+        "speaker": "boss_jin",
+        "textKey": "dlg.arc.boss_jin.s1.n2",
+        "choices": [
+          {
+            "id": "c2a",
+            "textKey": "dlg.arc.boss_jin.s1.n2.c2a",
+            "nextNodeId": null,
+            "npcTrustDelta": {
+              "boss_jin": 6
+            }
+          }
+        ]
+      },
+      {
+        "id": "n3",
+        "speaker": "boss_jin",
+        "textKey": "dlg.arc.boss_jin.s1.n3",
+        "choices": [
+          {
+            "id": "c3a",
+            "textKey": "dlg.arc.boss_jin.s1.n3.c3a",
+            "nextNodeId": null,
+            "npcTrustDelta": {
+              "boss_jin": 4
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dlg_arc_boss_jin_s2",
+    "npcId": "boss_jin",
+    "districtId": "undermarket",
+    "titleKey": "dlg.dlg_arc_boss_jin_s2.title",
+    "entryNodeId": "n1",
+    "nodes": [
+      {
+        "id": "n1",
+        "speaker": "boss_jin",
+        "textKey": "dlg.arc.boss_jin.s2.n1",
+        "choices": [
+          {
+            "id": "c1a",
+            "textKey": "dlg.arc.boss_jin.s2.n1.c1a",
+            "nextNodeId": "n2",
+            "lifepathCheck": "street_fixer",
+            "setsFlags": [
+              "arc_jin_s2_done",
+              "arc_jin_s2_shared_arms",
+              "tiger_armory_opened"
+            ],
+            "factionRepDelta": {
+              "chrome_tigers": 12,
+              "civic_front": 8
+            },
+            "npcTrustDelta": {
+              "boss_jin": 18,
+              "mama_solis": 6
+            }
+          },
+          {
+            "id": "c1b",
+            "textKey": "dlg.arc.boss_jin.s2.n1.c1b",
+            "nextNodeId": "n2",
+            "setsFlags": [
+              "arc_jin_s2_done",
+              "arc_jin_s2_tiger_guard",
+              "tiger_armory_opened"
+            ],
+            "factionRepDelta": {
+              "chrome_tigers": 14
+            },
+            "npcTrustDelta": {
+              "boss_jin": 16
+            }
+          },
+          {
+            "id": "c1c",
+            "textKey": "dlg.arc.boss_jin.s2.n1.c1c",
+            "nextNodeId": "n3",
+            "setsFlags": [
+              "arc_jin_s2_done",
+              "arc_jin_s2_cold"
+            ],
+            "npcTrustDelta": {
+              "boss_jin": -10
+            }
+          }
+        ]
+      },
+      {
+        "id": "n2",
+        "speaker": "boss_jin",
+        "textKey": "dlg.arc.boss_jin.s2.n2",
+        "choices": [
+          {
+            "id": "c2a",
+            "textKey": "dlg.arc.boss_jin.s2.n2.c2a",
+            "nextNodeId": null,
+            "npcTrustDelta": {
+              "boss_jin": 8,
+              "lyra_chen": 6
+            }
+          }
+        ]
+      },
+      {
+        "id": "n3",
+        "speaker": "boss_jin",
+        "textKey": "dlg.arc.boss_jin.s2.n3",
+        "choices": [
+          {
+            "id": "c3a",
+            "textKey": "dlg.arc.boss_jin.s2.n3.c3a",
+            "nextNodeId": null,
+            "npcTrustDelta": {
+              "boss_jin": 5
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dlg_arc_boss_jin_s3",
+    "npcId": "boss_jin",
+    "districtId": "undermarket",
+    "titleKey": "dlg.dlg_arc_boss_jin_s3.title",
+    "entryNodeId": "n1",
+    "nodes": [
+      {
+        "id": "n1",
+        "speaker": "boss_jin",
+        "textKey": "dlg.arc.boss_jin.s3.n1",
+        "choices": [
+          {
+            "id": "c1a",
+            "textKey": "dlg.arc.boss_jin.s3.n1.c1a",
+            "nextNodeId": "n2",
+            "statCheck": {
+              "stat": "body",
+              "dc": 11
+            },
+            "setsFlags": [
+              "arc_jin_s3_done",
+              "arc_jin_s3_core_calmed"
+            ],
+            "factionRepDelta": {
+              "chrome_tigers": 16
+            },
+            "npcTrustDelta": {
+              "boss_jin": 24,
+              "doc_voss": 6
+            }
+          },
+          {
+            "id": "c1b",
+            "textKey": "dlg.arc.boss_jin.s3.n1.c1b",
+            "nextNodeId": "n2",
+            "statCheck": {
+              "stat": "tech",
+              "dc": 11
+            },
+            "setsFlags": [
+              "arc_jin_s3_done",
+              "arc_jin_s3_remote_saved"
+            ],
+            "factionRepDelta": {
+              "chrome_tigers": 14
+            },
+            "npcTrustDelta": {
+              "boss_jin": 20
+            }
+          },
+          {
+            "id": "c1c",
+            "textKey": "dlg.arc.boss_jin.s3.n1.c1c",
+            "nextNodeId": "n3",
+            "setsFlags": [
+              "arc_jin_s3_done",
+              "arc_jin_s3_rift"
+            ],
+            "factionRepDelta": {
+              "chrome_tigers": -12
+            },
+            "npcTrustDelta": {
+              "boss_jin": -18
+            }
+          }
+        ],
+        "timedSec": 15
+      },
+      {
+        "id": "n2",
+        "speaker": "boss_jin",
+        "textKey": "dlg.arc.boss_jin.s3.n2",
+        "choices": [
+          {
+            "id": "c2a",
+            "textKey": "dlg.arc.boss_jin.s3.n2.c2a",
+            "nextNodeId": null,
+            "npcTrustDelta": {
+              "boss_jin": 6
+            }
+          }
+        ]
+      },
+      {
+        "id": "n3",
+        "speaker": "boss_jin",
+        "textKey": "dlg.arc.boss_jin.s3.n3",
+        "choices": [
+          {
+            "id": "c3a",
+            "textKey": "dlg.arc.boss_jin.s3.n3.c3a",
+            "nextNodeId": null,
+            "npcTrustDelta": {
+              "boss_jin": -4
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dlg_arc_mama_solis_s1",
+    "npcId": "mama_solis",
+    "districtId": "undermarket",
+    "titleKey": "dlg.dlg_arc_mama_solis_s1.title",
+    "entryNodeId": "n1",
+    "nodes": [
+      {
+        "id": "n1",
+        "speaker": "mama_solis",
+        "textKey": "dlg.arc.mama_solis.s1.n1",
+        "choices": [
+          {
+            "id": "c1a",
+            "textKey": "dlg.arc.mama_solis.s1.n1.c1a",
+            "nextNodeId": "n2",
+            "lifepathCheck": "street_fixer",
+            "setsFlags": [
+              "arc_solis_s1_done",
+              "arc_solis_s1_clean_slate",
+              "solis_debt_cleared"
+            ],
+            "factionRepDelta": {
+              "chrome_tigers": 10
+            },
+            "npcTrustDelta": {
+              "mama_solis": 18
+            }
+          },
+          {
+            "id": "c1b",
+            "textKey": "dlg.arc.mama_solis.s1.n1.c1b",
+            "nextNodeId": "n2",
+            "setsFlags": [
+              "arc_solis_s1_done",
+              "solis_debt_cleared"
+            ],
+            "factionRepDelta": {
+              "chrome_tigers": 8
+            },
+            "npcTrustDelta": {
+              "mama_solis": 12
+            }
+          },
+          {
+            "id": "c1c",
+            "textKey": "dlg.arc.mama_solis.s1.n1.c1c",
+            "nextNodeId": "n3",
+            "setsFlags": [
+              "arc_solis_s1_done",
+              "arc_solis_s1_threatened"
+            ],
+            "factionRepDelta": {
+              "chrome_tigers": -8,
+              "pacifica_watch": 4
+            },
+            "npcTrustDelta": {
+              "mama_solis": -14
+            }
+          }
+        ]
+      },
+      {
+        "id": "n2",
+        "speaker": "mama_solis",
+        "textKey": "dlg.arc.mama_solis.s1.n2",
+        "choices": [
+          {
+            "id": "c2a",
+            "textKey": "dlg.arc.mama_solis.s1.n2.c2a",
+            "nextNodeId": null,
+            "npcTrustDelta": {
+              "mama_solis": 6
+            }
+          }
+        ]
+      },
+      {
+        "id": "n3",
+        "speaker": "mama_solis",
+        "textKey": "dlg.arc.mama_solis.s1.n3",
+        "choices": [
+          {
+            "id": "c3a",
+            "textKey": "dlg.arc.mama_solis.s1.n3.c3a",
+            "nextNodeId": null,
+            "npcTrustDelta": {
+              "mama_solis": 4
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dlg_arc_mama_solis_s2",
+    "npcId": "mama_solis",
+    "districtId": "undermarket",
+    "titleKey": "dlg.dlg_arc_mama_solis_s2.title",
+    "entryNodeId": "n1",
+    "nodes": [
+      {
+        "id": "n1",
+        "speaker": "mama_solis",
+        "textKey": "dlg.arc.mama_solis.s2.n1",
+        "choices": [
+          {
+            "id": "c1a",
+            "textKey": "dlg.arc.mama_solis.s2.n1.c1a",
+            "nextNodeId": "n2",
+            "statCheck": {
+              "stat": "cool",
+              "dc": 11
+            },
+            "setsFlags": [
+              "arc_solis_s2_done",
+              "arc_solis_s2_leak_turned"
+            ],
+            "factionRepDelta": {
+              "chrome_tigers": 10
+            },
+            "npcTrustDelta": {
+              "mama_solis": 20
+            }
+          },
+          {
+            "id": "c1b",
+            "textKey": "dlg.arc.mama_solis.s2.n1.c1b",
+            "nextNodeId": "n2",
+            "setsFlags": [
+              "arc_solis_s2_done",
+              "arc_solis_s2_leak_silenced"
+            ],
+            "factionRepDelta": {
+              "chrome_tigers": 8
+            },
+            "npcTrustDelta": {
+              "mama_solis": 14
+            }
+          },
+          {
+            "id": "c1c",
+            "textKey": "dlg.arc.mama_solis.s2.n1.c1c",
+            "nextNodeId": "n3",
+            "setsFlags": [
+              "arc_solis_s2_done",
+              "arc_solis_s2_challenged"
+            ],
+            "factionRepDelta": {
+              "civic_front": 6,
+              "chrome_tigers": -8
+            },
+            "npcTrustDelta": {
+              "mama_solis": -14
+            }
+          }
+        ]
+      },
+      {
+        "id": "n2",
+        "speaker": "mama_solis",
+        "textKey": "dlg.arc.mama_solis.s2.n2",
+        "choices": [
+          {
+            "id": "c2a",
+            "textKey": "dlg.arc.mama_solis.s2.n2.c2a",
+            "nextNodeId": null,
+            "npcTrustDelta": {
+              "mama_solis": 6
+            }
+          }
+        ]
+      },
+      {
+        "id": "n3",
+        "speaker": "mama_solis",
+        "textKey": "dlg.arc.mama_solis.s2.n3",
+        "choices": [
+          {
+            "id": "c3a",
+            "textKey": "dlg.arc.mama_solis.s2.n3.c3a",
+            "nextNodeId": null,
+            "npcTrustDelta": {
+              "mama_solis": 4,
+              "doc_voss": 4
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dlg_arc_mama_solis_s3",
+    "npcId": "mama_solis",
+    "districtId": "undermarket",
+    "titleKey": "dlg.dlg_arc_mama_solis_s3.title",
+    "entryNodeId": "n1",
+    "nodes": [
+      {
+        "id": "n1",
+        "speaker": "mama_solis",
+        "textKey": "dlg.arc.mama_solis.s3.n1",
+        "choices": [
+          {
+            "id": "c1a",
+            "textKey": "dlg.arc.mama_solis.s3.n1.c1a",
+            "nextNodeId": "n2",
+            "setsFlags": [
+              "arc_solis_s3_done",
+              "arc_solis_s3_balanced_ledger"
+            ],
+            "factionRepDelta": {
+              "chrome_tigers": 10,
+              "civic_front": 10
+            },
+            "npcTrustDelta": {
+              "mama_solis": 20,
+              "doc_voss": 6
+            }
+          },
+          {
+            "id": "c1b",
+            "textKey": "dlg.arc.mama_solis.s3.n1.c1b",
+            "nextNodeId": "n2",
+            "lifepathCheck": "corpo_auditor",
+            "setsFlags": [
+              "arc_solis_s3_done",
+              "arc_solis_s3_relief_cover"
+            ],
+            "factionRepDelta": {
+              "chrome_tigers": 8,
+              "pacifica_watch": 6,
+              "civic_front": 6
+            },
+            "npcTrustDelta": {
+              "mama_solis": 22
+            }
+          },
+          {
+            "id": "c1c",
+            "textKey": "dlg.arc.mama_solis.s3.n1.c1c",
+            "nextNodeId": "n3",
+            "setsFlags": [
+              "arc_solis_s3_done",
+              "arc_solis_s3_rift"
+            ],
+            "factionRepDelta": {
+              "chrome_tigers": -14,
+              "pacifica_watch": 6
+            },
+            "npcTrustDelta": {
+              "mama_solis": -20
+            }
+          }
+        ]
+      },
+      {
+        "id": "n2",
+        "speaker": "mama_solis",
+        "textKey": "dlg.arc.mama_solis.s3.n2",
+        "choices": [
+          {
+            "id": "c2a",
+            "textKey": "dlg.arc.mama_solis.s3.n2.c2a",
+            "nextNodeId": null,
+            "npcTrustDelta": {
+              "mama_solis": 6
+            }
+          }
+        ]
+      },
+      {
+        "id": "n3",
+        "speaker": "mama_solis",
+        "textKey": "dlg.arc.mama_solis.s3.n3",
+        "choices": [
+          {
+            "id": "c3a",
+            "textKey": "dlg.arc.mama_solis.s3.n3.c3a",
+            "nextNodeId": null,
+            "npcTrustDelta": {
+              "mama_solis": -4
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dlg_arc_detective_han_s1",
+    "npcId": "detective_han",
+    "districtId": "dead_tide",
+    "titleKey": "dlg.dlg_arc_detective_han_s1.title",
+    "entryNodeId": "n1",
+    "nodes": [
+      {
+        "id": "n1",
+        "speaker": "detective_han",
+        "textKey": "dlg.arc.detective_han.s1.n1",
+        "choices": [
+          {
+            "id": "c1a",
+            "textKey": "dlg.arc.detective_han.s1.n1.c1a",
+            "nextNodeId": "n2",
+            "statCheck": {
+              "stat": "tech",
+              "dc": 10
+            },
+            "setsFlags": [
+              "arc_han_s1_done",
+              "arc_han_s1_sealed_box"
+            ],
+            "factionRepDelta": {
+              "civic_front": 8
+            },
+            "npcTrustDelta": {
+              "detective_han": 18
+            }
+          },
+          {
+            "id": "c1b",
+            "textKey": "dlg.arc.detective_han.s1.n1.c1b",
+            "nextNodeId": "n2",
+            "setsFlags": [
+              "arc_han_s1_done",
+              "arc_han_s1_retrieved"
+            ],
+            "factionRepDelta": {
+              "civic_front": 6
+            },
+            "npcTrustDelta": {
+              "detective_han": 12
+            }
+          },
+          {
+            "id": "c1c",
+            "textKey": "dlg.arc.detective_han.s1.n1.c1c",
+            "nextNodeId": "n3",
+            "setsFlags": [
+              "arc_han_s1_done",
+              "arc_han_s1_peeked"
+            ],
+            "npcTrustDelta": {
+              "detective_han": -6
+            }
+          }
+        ]
+      },
+      {
+        "id": "n2",
+        "speaker": "detective_han",
+        "textKey": "dlg.arc.detective_han.s1.n2",
+        "choices": [
+          {
+            "id": "c2a",
+            "textKey": "dlg.arc.detective_han.s1.n2.c2a",
+            "nextNodeId": null,
+            "npcTrustDelta": {
+              "detective_han": 6
+            }
+          }
+        ]
+      },
+      {
+        "id": "n3",
+        "speaker": "detective_han",
+        "textKey": "dlg.arc.detective_han.s1.n3",
+        "choices": [
+          {
+            "id": "c3a",
+            "textKey": "dlg.arc.detective_han.s1.n3.c3a",
+            "nextNodeId": null,
+            "npcTrustDelta": {
+              "detective_han": 6
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dlg_arc_detective_han_s2",
+    "npcId": "detective_han",
+    "districtId": "dead_tide",
+    "titleKey": "dlg.dlg_arc_detective_han_s2.title",
+    "entryNodeId": "n1",
+    "nodes": [
+      {
+        "id": "n1",
+        "speaker": "detective_han",
+        "textKey": "dlg.arc.detective_han.s2.n1",
+        "choices": [
+          {
+            "id": "c1a",
+            "textKey": "dlg.arc.detective_han.s2.n1.c1a",
+            "nextNodeId": "n2",
+            "statCheck": {
+              "stat": "intelligence",
+              "dc": 11
+            },
+            "setsFlags": [
+              "arc_han_s2_done",
+              "arc_han_s2_warning_restored",
+              "han_dossier_verified"
+            ],
+            "factionRepDelta": {
+              "civic_front": 12,
+              "pacifica_watch": -4
+            },
+            "npcTrustDelta": {
+              "detective_han": 20,
+              "lyra_chen": 8
+            }
+          },
+          {
+            "id": "c1b",
+            "textKey": "dlg.arc.detective_han.s2.n1.c1b",
+            "nextNodeId": "n2",
+            "setsFlags": [
+              "arc_han_s2_done",
+              "arc_han_s2_chain_verified",
+              "han_dossier_verified"
+            ],
+            "factionRepDelta": {
+              "civic_front": 10
+            },
+            "npcTrustDelta": {
+              "detective_han": 16
+            }
+          },
+          {
+            "id": "c1c",
+            "textKey": "dlg.arc.detective_han.s2.n1.c1c",
+            "nextNodeId": "n3",
+            "setsFlags": [
+              "arc_han_s2_done",
+              "arc_han_s2_reyes_asked"
+            ],
+            "npcTrustDelta": {
+              "detective_han": -4,
+              "captain_reyes": 4
+            }
+          }
+        ]
+      },
+      {
+        "id": "n2",
+        "speaker": "detective_han",
+        "textKey": "dlg.arc.detective_han.s2.n2",
+        "choices": [
+          {
+            "id": "c2a",
+            "textKey": "dlg.arc.detective_han.s2.n2.c2a",
+            "nextNodeId": null,
+            "npcTrustDelta": {
+              "detective_han": 6,
+              "lyra_chen": 6
+            }
+          }
+        ]
+      },
+      {
+        "id": "n3",
+        "speaker": "detective_han",
+        "textKey": "dlg.arc.detective_han.s2.n3",
+        "choices": [
+          {
+            "id": "c3a",
+            "textKey": "dlg.arc.detective_han.s2.n3.c3a",
+            "nextNodeId": null,
+            "setsFlags": [
+              "han_dossier_verified"
+            ],
+            "npcTrustDelta": {
+              "detective_han": 8
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dlg_arc_detective_han_s3",
+    "npcId": "detective_han",
+    "districtId": "dead_tide",
+    "titleKey": "dlg.dlg_arc_detective_han_s3.title",
+    "entryNodeId": "n1",
+    "nodes": [
+      {
+        "id": "n1",
+        "speaker": "detective_han",
+        "textKey": "dlg.arc.detective_han.s3.n1",
+        "choices": [
+          {
+            "id": "c1a",
+            "textKey": "dlg.arc.detective_han.s3.n1.c1a",
+            "nextNodeId": "n2",
+            "setsFlags": [
+              "arc_han_s3_done",
+              "arc_han_s3_to_lyra"
+            ],
+            "factionRepDelta": {
+              "civic_front": 14,
+              "pacifica_watch": -4
+            },
+            "npcTrustDelta": {
+              "detective_han": 18,
+              "lyra_chen": 12
+            }
+          },
+          {
+            "id": "c1b",
+            "textKey": "dlg.arc.detective_han.s3.n1.c1b",
+            "nextNodeId": "n2",
+            "lifepathCheck": "blackwall_diver",
+            "setsFlags": [
+              "arc_han_s3_done",
+              "arc_han_s3_dual_copy"
+            ],
+            "factionRepDelta": {
+              "civic_front": 10,
+              "pacifica_watch": 6
+            },
+            "npcTrustDelta": {
+              "detective_han": 22,
+              "lyra_chen": 8,
+              "captain_reyes": 8
+            }
+          },
+          {
+            "id": "c1c",
+            "textKey": "dlg.arc.detective_han.s3.n1.c1c",
+            "nextNodeId": "n2",
+            "setsFlags": [
+              "arc_han_s3_done",
+              "arc_han_s3_to_reyes"
+            ],
+            "factionRepDelta": {
+              "pacifica_watch": 10,
+              "civic_front": -4
+            },
+            "npcTrustDelta": {
+              "detective_han": 8,
+              "captain_reyes": 14
+            }
+          },
+          {
+            "id": "c1d",
+            "textKey": "dlg.arc.detective_han.s3.n1.c1d",
+            "nextNodeId": "n3",
+            "setsFlags": [
+              "arc_han_s3_done",
+              "arc_han_s3_rift"
+            ],
+            "factionRepDelta": {
+              "orbis_kagura": 8,
+              "civic_front": -12
+            },
+            "npcTrustDelta": {
+              "detective_han": -20
+            }
+          }
+        ]
+      },
+      {
+        "id": "n2",
+        "speaker": "detective_han",
+        "textKey": "dlg.arc.detective_han.s3.n2",
+        "choices": [
+          {
+            "id": "c2a",
+            "textKey": "dlg.arc.detective_han.s3.n2.c2a",
+            "nextNodeId": null,
+            "npcTrustDelta": {
+              "detective_han": 6
+            }
+          }
+        ]
+      },
+      {
+        "id": "n3",
+        "speaker": "detective_han",
+        "textKey": "dlg.arc.detective_han.s3.n3",
+        "choices": [
+          {
+            "id": "c3a",
+            "textKey": "dlg.arc.detective_han.s3.n3.c3a",
+            "nextNodeId": null,
+            "npcTrustDelta": {
+              "detective_han": -4
+            }
           }
         ]
       }

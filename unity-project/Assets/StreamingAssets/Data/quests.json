@@ -6,13 +6,38 @@
       "titleKey": "quest.act1.title",
       "summaryKey": "quest.act1.summary",
       "districtId": "sky_spire",
-      "involvedCharacters": ["sera_kang", "captain_reyes", "mama_solis"],
-      "keyFlags": ["act1_signal_decoded", "sera_data_secured", "reyes_protocol_signed", "solis_debt_cleared"],
+      "involvedCharacters": [
+        "sera_kang",
+        "captain_reyes",
+        "mama_solis"
+      ],
+      "keyFlags": [
+        "act1_signal_decoded",
+        "sera_data_secured",
+        "reyes_protocol_signed",
+        "solis_debt_cleared"
+      ],
       "objectives": [
-        { "id": "obj_act1_01", "textKey": "quest.act1.obj1", "districtId": "sky_spire" },
-        { "id": "obj_act1_02", "textKey": "quest.act1.obj2", "districtId": "sky_spire" },
-        { "id": "obj_act1_03", "textKey": "quest.act1.obj3", "districtId": "undermarket" },
-        { "id": "obj_act1_04", "textKey": "quest.act1.obj4", "districtId": "undermarket" }
+        {
+          "id": "obj_act1_01",
+          "textKey": "quest.act1.obj1",
+          "districtId": "sky_spire"
+        },
+        {
+          "id": "obj_act1_02",
+          "textKey": "quest.act1.obj2",
+          "districtId": "sky_spire"
+        },
+        {
+          "id": "obj_act1_03",
+          "textKey": "quest.act1.obj3",
+          "districtId": "undermarket"
+        },
+        {
+          "id": "obj_act1_04",
+          "textKey": "quest.act1.obj4",
+          "districtId": "undermarket"
+        }
       ]
     },
     {
@@ -21,7 +46,14 @@
       "titleKey": "quest.act2.title",
       "summaryKey": "quest.act2.summary",
       "districtId": "undermarket",
-      "involvedCharacters": ["doc_voss", "lyra_chen", "boss_jin", "detective_han", "zero_mori", "captain_reyes"],
+      "involvedCharacters": [
+        "doc_voss",
+        "lyra_chen",
+        "boss_jin",
+        "detective_han",
+        "zero_mori",
+        "captain_reyes"
+      ],
       "keyFlags": [
         "civic_relay_armed",
         "tiger_armory_opened",
@@ -33,11 +65,31 @@
         "engram_vault_locked"
       ],
       "objectives": [
-        { "id": "obj_act2_01", "textKey": "quest.act2.obj1", "districtId": "undermarket" },
-        { "id": "obj_act2_02", "textKey": "quest.act2.obj2", "districtId": "undermarket" },
-        { "id": "obj_act2_03", "textKey": "quest.act2.obj3", "districtId": "dead_tide" },
-        { "id": "obj_act2_04", "textKey": "quest.act2.obj4", "districtId": "dead_tide" },
-        { "id": "obj_act2_05", "textKey": "quest.act2.obj5", "districtId": "sky_spire" }
+        {
+          "id": "obj_act2_01",
+          "textKey": "quest.act2.obj1",
+          "districtId": "undermarket"
+        },
+        {
+          "id": "obj_act2_02",
+          "textKey": "quest.act2.obj2",
+          "districtId": "undermarket"
+        },
+        {
+          "id": "obj_act2_03",
+          "textKey": "quest.act2.obj3",
+          "districtId": "dead_tide"
+        },
+        {
+          "id": "obj_act2_04",
+          "textKey": "quest.act2.obj4",
+          "districtId": "dead_tide"
+        },
+        {
+          "id": "obj_act2_05",
+          "textKey": "quest.act2.obj5",
+          "districtId": "sky_spire"
+        }
       ]
     },
     {
@@ -46,12 +98,37 @@
       "titleKey": "quest.act3.title",
       "summaryKey": "quest.act3.summary",
       "districtId": "undermarket",
-      "involvedCharacters": ["sera_kang", "captain_reyes", "zero_mori", "lyra_chen", "doc_voss", "boss_jin", "mama_solis", "detective_han"],
-      "keyFlags": ["ending_path_ascension", "ending_path_singularity", "ending_path_liberation"],
+      "involvedCharacters": [
+        "sera_kang",
+        "captain_reyes",
+        "zero_mori",
+        "lyra_chen",
+        "doc_voss",
+        "boss_jin",
+        "mama_solis",
+        "detective_han"
+      ],
+      "keyFlags": [
+        "ending_path_ascension",
+        "ending_path_singularity",
+        "ending_path_liberation"
+      ],
       "objectives": [
-        { "id": "obj_act3_01", "textKey": "quest.act3.obj1", "districtId": "undermarket" },
-        { "id": "obj_act3_02", "textKey": "quest.act3.obj2", "districtId": "sky_spire" },
-        { "id": "obj_act3_03", "textKey": "quest.act3.obj3", "districtId": "dead_tide" }
+        {
+          "id": "obj_act3_01",
+          "textKey": "quest.act3.obj1",
+          "districtId": "undermarket"
+        },
+        {
+          "id": "obj_act3_02",
+          "textKey": "quest.act3.obj2",
+          "districtId": "sky_spire"
+        },
+        {
+          "id": "obj_act3_03",
+          "textKey": "quest.act3.obj3",
+          "districtId": "dead_tide"
+        }
       ]
     }
   ],
@@ -64,7 +141,10 @@
       "startingCredits": 1500,
       "startingItemId": "cw_opt_kiro_lite",
       "startingItemType": "cyberware",
-      "startingFactionRep": { "orbis_kagura": 10, "pacifica_watch": 5 }
+      "startingFactionRep": {
+        "orbis_kagura": 10,
+        "pacifica_watch": 5
+      }
     },
     {
       "id": "street_fixer",
@@ -74,7 +154,10 @@
       "startingCredits": 1200,
       "startingItemId": "cw_sande_reflex_chip",
       "startingItemType": "cyberware",
-      "startingFactionRep": { "chrome_tigers": 12, "civic_front": 8 }
+      "startingFactionRep": {
+        "chrome_tigers": 12,
+        "civic_front": 8
+      }
     },
     {
       "id": "blackwall_diver",
@@ -84,7 +167,9 @@
       "startingCredits": 1000,
       "startingItemId": "qh_ping_ghost",
       "startingItemType": "quickhack",
-      "startingFactionRep": { "blackwall_syndicate": 14 }
+      "startingFactionRep": {
+        "blackwall_syndicate": 14
+      }
     }
   ],
   "personalArcs": [
@@ -93,9 +178,49 @@
       "npcId": "sera_kang",
       "titleKey": "arc.sera_kang.title",
       "stages": [
-        { "stage": "stage1", "titleKey": "arc.sera_kang.s1.title", "summaryKey": "arc.sera_kang.s1.summary", "setsFlags": ["sera_data_secured"], "repDelta": { "orbis_kagura": 5 }, "trustDelta": { "sera_kang": 10 } },
-        { "stage": "stage2", "titleKey": "arc.sera_kang.s2.title", "summaryKey": "arc.sera_kang.s2.summary", "setsFlags": [], "repDelta": { "civic_front": 5 }, "trustDelta": { "sera_kang": 15 } },
-        { "stage": "stage3", "titleKey": "arc.sera_kang.s3.title", "summaryKey": "arc.sera_kang.s3.summary", "setsFlags": ["orbital_key_forged"], "repDelta": { "orbis_kagura": 10 }, "trustDelta": { "sera_kang": 20 } }
+        {
+          "stage": "stage1",
+          "titleKey": "arc.sera_kang.s1.title",
+          "summaryKey": "arc.sera_kang.s1.summary",
+          "setsFlags": [
+            "sera_data_secured"
+          ],
+          "repDelta": {
+            "orbis_kagura": 5
+          },
+          "trustDelta": {
+            "sera_kang": 10
+          },
+          "dialogueId": "dlg_arc_sera_kang_s1"
+        },
+        {
+          "stage": "stage2",
+          "titleKey": "arc.sera_kang.s2.title",
+          "summaryKey": "arc.sera_kang.s2.summary",
+          "setsFlags": [],
+          "repDelta": {
+            "civic_front": 5
+          },
+          "trustDelta": {
+            "sera_kang": 15
+          },
+          "dialogueId": "dlg_arc_sera_kang_s2"
+        },
+        {
+          "stage": "stage3",
+          "titleKey": "arc.sera_kang.s3.title",
+          "summaryKey": "arc.sera_kang.s3.summary",
+          "setsFlags": [
+            "orbital_key_forged"
+          ],
+          "repDelta": {
+            "orbis_kagura": 10
+          },
+          "trustDelta": {
+            "sera_kang": 20
+          },
+          "dialogueId": "dlg_arc_sera_kang_s3"
+        }
       ]
     },
     {
@@ -103,9 +228,45 @@
       "npcId": "doc_voss",
       "titleKey": "arc.doc_voss.title",
       "stages": [
-        { "stage": "stage1", "titleKey": "arc.doc_voss.s1.title", "summaryKey": "arc.doc_voss.s1.summary", "setsFlags": [], "repDelta": { "civic_front": 6 }, "trustDelta": { "doc_voss": 10 } },
-        { "stage": "stage2", "titleKey": "arc.doc_voss.s2.title", "summaryKey": "arc.doc_voss.s2.summary", "setsFlags": [], "repDelta": { "civic_front": 8 }, "trustDelta": { "doc_voss": 12 } },
-        { "stage": "stage3", "titleKey": "arc.doc_voss.s3.title", "summaryKey": "arc.doc_voss.s3.summary", "setsFlags": [], "repDelta": { "civic_front": 12 }, "trustDelta": { "doc_voss": 18 } }
+        {
+          "stage": "stage1",
+          "titleKey": "arc.doc_voss.s1.title",
+          "summaryKey": "arc.doc_voss.s1.summary",
+          "setsFlags": [],
+          "repDelta": {
+            "civic_front": 6
+          },
+          "trustDelta": {
+            "doc_voss": 10
+          },
+          "dialogueId": "dlg_arc_doc_voss_s1"
+        },
+        {
+          "stage": "stage2",
+          "titleKey": "arc.doc_voss.s2.title",
+          "summaryKey": "arc.doc_voss.s2.summary",
+          "setsFlags": [],
+          "repDelta": {
+            "civic_front": 8
+          },
+          "trustDelta": {
+            "doc_voss": 12
+          },
+          "dialogueId": "dlg_arc_doc_voss_s2"
+        },
+        {
+          "stage": "stage3",
+          "titleKey": "arc.doc_voss.s3.title",
+          "summaryKey": "arc.doc_voss.s3.summary",
+          "setsFlags": [],
+          "repDelta": {
+            "civic_front": 12
+          },
+          "trustDelta": {
+            "doc_voss": 18
+          },
+          "dialogueId": "dlg_arc_doc_voss_s3"
+        }
       ]
     },
     {
@@ -113,9 +274,47 @@
       "npcId": "zero_mori",
       "titleKey": "arc.zero_mori.title",
       "stages": [
-        { "stage": "stage1", "titleKey": "arc.zero_mori.s1.title", "summaryKey": "arc.zero_mori.s1.summary", "setsFlags": [], "repDelta": { "blackwall_syndicate": 8 }, "trustDelta": { "zero_mori": 10 } },
-        { "stage": "stage2", "titleKey": "arc.zero_mori.s2.title", "summaryKey": "arc.zero_mori.s2.summary", "setsFlags": ["nyx_handshake_complete"], "repDelta": { "blackwall_syndicate": 12 }, "trustDelta": { "zero_mori": 15 } },
-        { "stage": "stage3", "titleKey": "arc.zero_mori.s3.title", "summaryKey": "arc.zero_mori.s3.summary", "setsFlags": [], "repDelta": { "blackwall_syndicate": 15 }, "trustDelta": { "zero_mori": 20 } }
+        {
+          "stage": "stage1",
+          "titleKey": "arc.zero_mori.s1.title",
+          "summaryKey": "arc.zero_mori.s1.summary",
+          "setsFlags": [],
+          "repDelta": {
+            "blackwall_syndicate": 8
+          },
+          "trustDelta": {
+            "zero_mori": 10
+          },
+          "dialogueId": "dlg_arc_zero_mori_s1"
+        },
+        {
+          "stage": "stage2",
+          "titleKey": "arc.zero_mori.s2.title",
+          "summaryKey": "arc.zero_mori.s2.summary",
+          "setsFlags": [
+            "nyx_handshake_complete"
+          ],
+          "repDelta": {
+            "blackwall_syndicate": 12
+          },
+          "trustDelta": {
+            "zero_mori": 15
+          },
+          "dialogueId": "dlg_arc_zero_mori_s2"
+        },
+        {
+          "stage": "stage3",
+          "titleKey": "arc.zero_mori.s3.title",
+          "summaryKey": "arc.zero_mori.s3.summary",
+          "setsFlags": [],
+          "repDelta": {
+            "blackwall_syndicate": 15
+          },
+          "trustDelta": {
+            "zero_mori": 20
+          },
+          "dialogueId": "dlg_arc_zero_mori_s3"
+        }
       ]
     },
     {
@@ -123,9 +322,50 @@
       "npcId": "captain_reyes",
       "titleKey": "arc.captain_reyes.title",
       "stages": [
-        { "stage": "stage1", "titleKey": "arc.captain_reyes.s1.title", "summaryKey": "arc.captain_reyes.s1.summary", "setsFlags": ["reyes_protocol_signed"], "repDelta": { "pacifica_watch": 8 }, "trustDelta": { "captain_reyes": 10 } },
-        { "stage": "stage2", "titleKey": "arc.captain_reyes.s2.title", "summaryKey": "arc.captain_reyes.s2.summary", "setsFlags": [], "repDelta": { "pacifica_watch": 8 }, "trustDelta": { "captain_reyes": 12 } },
-        { "stage": "stage3", "titleKey": "arc.captain_reyes.s3.title", "summaryKey": "arc.captain_reyes.s3.summary", "setsFlags": ["orbital_key_forged"], "repDelta": { "pacifica_watch": 10, "orbis_kagura": 6 }, "trustDelta": { "captain_reyes": 18 } }
+        {
+          "stage": "stage1",
+          "titleKey": "arc.captain_reyes.s1.title",
+          "summaryKey": "arc.captain_reyes.s1.summary",
+          "setsFlags": [
+            "reyes_protocol_signed"
+          ],
+          "repDelta": {
+            "pacifica_watch": 8
+          },
+          "trustDelta": {
+            "captain_reyes": 10
+          },
+          "dialogueId": "dlg_arc_captain_reyes_s1"
+        },
+        {
+          "stage": "stage2",
+          "titleKey": "arc.captain_reyes.s2.title",
+          "summaryKey": "arc.captain_reyes.s2.summary",
+          "setsFlags": [],
+          "repDelta": {
+            "pacifica_watch": 8
+          },
+          "trustDelta": {
+            "captain_reyes": 12
+          },
+          "dialogueId": "dlg_arc_captain_reyes_s2"
+        },
+        {
+          "stage": "stage3",
+          "titleKey": "arc.captain_reyes.s3.title",
+          "summaryKey": "arc.captain_reyes.s3.summary",
+          "setsFlags": [
+            "orbital_key_forged"
+          ],
+          "repDelta": {
+            "pacifica_watch": 10,
+            "orbis_kagura": 6
+          },
+          "trustDelta": {
+            "captain_reyes": 18
+          },
+          "dialogueId": "dlg_arc_captain_reyes_s3"
+        }
       ]
     },
     {
@@ -133,9 +373,47 @@
       "npcId": "lyra_chen",
       "titleKey": "arc.lyra_chen.title",
       "stages": [
-        { "stage": "stage1", "titleKey": "arc.lyra_chen.s1.title", "summaryKey": "arc.lyra_chen.s1.summary", "setsFlags": [], "repDelta": { "civic_front": 8 }, "trustDelta": { "lyra_chen": 10 } },
-        { "stage": "stage2", "titleKey": "arc.lyra_chen.s2.title", "summaryKey": "arc.lyra_chen.s2.summary", "setsFlags": ["civic_relay_armed"], "repDelta": { "civic_front": 12 }, "trustDelta": { "lyra_chen": 15 } },
-        { "stage": "stage3", "titleKey": "arc.lyra_chen.s3.title", "summaryKey": "arc.lyra_chen.s3.summary", "setsFlags": [], "repDelta": { "civic_front": 14 }, "trustDelta": { "lyra_chen": 20 } }
+        {
+          "stage": "stage1",
+          "titleKey": "arc.lyra_chen.s1.title",
+          "summaryKey": "arc.lyra_chen.s1.summary",
+          "setsFlags": [],
+          "repDelta": {
+            "civic_front": 8
+          },
+          "trustDelta": {
+            "lyra_chen": 10
+          },
+          "dialogueId": "dlg_arc_lyra_chen_s1"
+        },
+        {
+          "stage": "stage2",
+          "titleKey": "arc.lyra_chen.s2.title",
+          "summaryKey": "arc.lyra_chen.s2.summary",
+          "setsFlags": [
+            "civic_relay_armed"
+          ],
+          "repDelta": {
+            "civic_front": 12
+          },
+          "trustDelta": {
+            "lyra_chen": 15
+          },
+          "dialogueId": "dlg_arc_lyra_chen_s2"
+        },
+        {
+          "stage": "stage3",
+          "titleKey": "arc.lyra_chen.s3.title",
+          "summaryKey": "arc.lyra_chen.s3.summary",
+          "setsFlags": [],
+          "repDelta": {
+            "civic_front": 14
+          },
+          "trustDelta": {
+            "lyra_chen": 20
+          },
+          "dialogueId": "dlg_arc_lyra_chen_s3"
+        }
       ]
     },
     {
@@ -143,9 +421,47 @@
       "npcId": "boss_jin",
       "titleKey": "arc.boss_jin.title",
       "stages": [
-        { "stage": "stage1", "titleKey": "arc.boss_jin.s1.title", "summaryKey": "arc.boss_jin.s1.summary", "setsFlags": [], "repDelta": { "chrome_tigers": 8 }, "trustDelta": { "boss_jin": 10 } },
-        { "stage": "stage2", "titleKey": "arc.boss_jin.s2.title", "summaryKey": "arc.boss_jin.s2.summary", "setsFlags": ["tiger_armory_opened"], "repDelta": { "chrome_tigers": 12 }, "trustDelta": { "boss_jin": 15 } },
-        { "stage": "stage3", "titleKey": "arc.boss_jin.s3.title", "summaryKey": "arc.boss_jin.s3.summary", "setsFlags": [], "repDelta": { "chrome_tigers": 15 }, "trustDelta": { "boss_jin": 20 } }
+        {
+          "stage": "stage1",
+          "titleKey": "arc.boss_jin.s1.title",
+          "summaryKey": "arc.boss_jin.s1.summary",
+          "setsFlags": [],
+          "repDelta": {
+            "chrome_tigers": 8
+          },
+          "trustDelta": {
+            "boss_jin": 10
+          },
+          "dialogueId": "dlg_arc_boss_jin_s1"
+        },
+        {
+          "stage": "stage2",
+          "titleKey": "arc.boss_jin.s2.title",
+          "summaryKey": "arc.boss_jin.s2.summary",
+          "setsFlags": [
+            "tiger_armory_opened"
+          ],
+          "repDelta": {
+            "chrome_tigers": 12
+          },
+          "trustDelta": {
+            "boss_jin": 15
+          },
+          "dialogueId": "dlg_arc_boss_jin_s2"
+        },
+        {
+          "stage": "stage3",
+          "titleKey": "arc.boss_jin.s3.title",
+          "summaryKey": "arc.boss_jin.s3.summary",
+          "setsFlags": [],
+          "repDelta": {
+            "chrome_tigers": 15
+          },
+          "trustDelta": {
+            "boss_jin": 20
+          },
+          "dialogueId": "dlg_arc_boss_jin_s3"
+        }
       ]
     },
     {
@@ -153,9 +469,48 @@
       "npcId": "mama_solis",
       "titleKey": "arc.mama_solis.title",
       "stages": [
-        { "stage": "stage1", "titleKey": "arc.mama_solis.s1.title", "summaryKey": "arc.mama_solis.s1.summary", "setsFlags": ["solis_debt_cleared"], "repDelta": { "chrome_tigers": 8 }, "trustDelta": { "mama_solis": 12 } },
-        { "stage": "stage2", "titleKey": "arc.mama_solis.s2.title", "summaryKey": "arc.mama_solis.s2.summary", "setsFlags": [], "repDelta": { "chrome_tigers": 6 }, "trustDelta": { "mama_solis": 12 } },
-        { "stage": "stage3", "titleKey": "arc.mama_solis.s3.title", "summaryKey": "arc.mama_solis.s3.summary", "setsFlags": [], "repDelta": { "chrome_tigers": 10, "civic_front": 5 }, "trustDelta": { "mama_solis": 16 } }
+        {
+          "stage": "stage1",
+          "titleKey": "arc.mama_solis.s1.title",
+          "summaryKey": "arc.mama_solis.s1.summary",
+          "setsFlags": [
+            "solis_debt_cleared"
+          ],
+          "repDelta": {
+            "chrome_tigers": 8
+          },
+          "trustDelta": {
+            "mama_solis": 12
+          },
+          "dialogueId": "dlg_arc_mama_solis_s1"
+        },
+        {
+          "stage": "stage2",
+          "titleKey": "arc.mama_solis.s2.title",
+          "summaryKey": "arc.mama_solis.s2.summary",
+          "setsFlags": [],
+          "repDelta": {
+            "chrome_tigers": 6
+          },
+          "trustDelta": {
+            "mama_solis": 12
+          },
+          "dialogueId": "dlg_arc_mama_solis_s2"
+        },
+        {
+          "stage": "stage3",
+          "titleKey": "arc.mama_solis.s3.title",
+          "summaryKey": "arc.mama_solis.s3.summary",
+          "setsFlags": [],
+          "repDelta": {
+            "chrome_tigers": 10,
+            "civic_front": 5
+          },
+          "trustDelta": {
+            "mama_solis": 16
+          },
+          "dialogueId": "dlg_arc_mama_solis_s3"
+        }
       ]
     },
     {
@@ -163,25 +518,220 @@
       "npcId": "detective_han",
       "titleKey": "arc.detective_han.title",
       "stages": [
-        { "stage": "stage1", "titleKey": "arc.detective_han.s1.title", "summaryKey": "arc.detective_han.s1.summary", "setsFlags": [], "repDelta": { "civic_front": 6 }, "trustDelta": { "detective_han": 12 } },
-        { "stage": "stage2", "titleKey": "arc.detective_han.s2.title", "summaryKey": "arc.detective_han.s2.summary", "setsFlags": ["han_dossier_verified"], "repDelta": { "civic_front": 10, "pacifica_watch": -5 }, "trustDelta": { "detective_han": 16 } },
-        { "stage": "stage3", "titleKey": "arc.detective_han.s3.title", "summaryKey": "arc.detective_han.s3.summary", "setsFlags": [], "repDelta": { "civic_front": 10 }, "trustDelta": { "detective_han": 18 } }
+        {
+          "stage": "stage1",
+          "titleKey": "arc.detective_han.s1.title",
+          "summaryKey": "arc.detective_han.s1.summary",
+          "setsFlags": [],
+          "repDelta": {
+            "civic_front": 6
+          },
+          "trustDelta": {
+            "detective_han": 12
+          },
+          "dialogueId": "dlg_arc_detective_han_s1"
+        },
+        {
+          "stage": "stage2",
+          "titleKey": "arc.detective_han.s2.title",
+          "summaryKey": "arc.detective_han.s2.summary",
+          "setsFlags": [
+            "han_dossier_verified"
+          ],
+          "repDelta": {
+            "civic_front": 10,
+            "pacifica_watch": -5
+          },
+          "trustDelta": {
+            "detective_han": 16
+          },
+          "dialogueId": "dlg_arc_detective_han_s2"
+        },
+        {
+          "stage": "stage3",
+          "titleKey": "arc.detective_han.s3.title",
+          "summaryKey": "arc.detective_han.s3.summary",
+          "setsFlags": [],
+          "repDelta": {
+            "civic_front": 10
+          },
+          "trustDelta": {
+            "detective_han": 18
+          },
+          "dialogueId": "dlg_arc_detective_han_s3"
+        }
       ]
     }
   ],
   "dailyGigTemplates": [
-    { "id": "gig_sky_01", "districtId": "sky_spire", "titleKey": "gig.gig_sky_01.title", "descKey": "gig.gig_sky_01.desc", "type": "hack", "difficulty": 3, "rewards": { "credits": 1800, "neuralKeys": 1, "chromeShards": 45, "seasonXp": 450 } },
-    { "id": "gig_sky_02", "districtId": "sky_spire", "titleKey": "gig.gig_sky_02.title", "descKey": "gig.gig_sky_02.desc", "type": "escort", "difficulty": 4, "rewards": { "credits": 2400, "neuralKeys": 1, "chromeShards": 60, "seasonXp": 550 } },
-    { "id": "gig_sky_03", "districtId": "sky_spire", "titleKey": "gig.gig_sky_03.title", "descKey": "gig.gig_sky_03.desc", "type": "intel", "difficulty": 2, "rewards": { "credits": 1400, "neuralKeys": 1, "chromeShards": 30, "seasonXp": 400 } },
-    { "id": "gig_sky_04", "districtId": "sky_spire", "titleKey": "gig.gig_sky_04.title", "descKey": "gig.gig_sky_04.desc", "type": "bounty", "difficulty": 5, "rewards": { "credits": 3200, "neuralKeys": 2, "chromeShards": 75, "seasonXp": 700 } },
-    { "id": "gig_um_01", "districtId": "undermarket", "titleKey": "gig.gig_um_01.title", "descKey": "gig.gig_um_01.desc", "type": "courier", "difficulty": 1, "rewards": { "credits": 1200, "neuralKeys": 1, "chromeShards": 30, "seasonXp": 350 } },
-    { "id": "gig_um_02", "districtId": "undermarket", "titleKey": "gig.gig_um_02.title", "descKey": "gig.gig_um_02.desc", "type": "bounty", "difficulty": 3, "rewards": { "credits": 1900, "neuralKeys": 1, "chromeShards": 45, "seasonXp": 480 } },
-    { "id": "gig_um_03", "districtId": "undermarket", "titleKey": "gig.gig_um_03.title", "descKey": "gig.gig_um_03.desc", "type": "escort", "difficulty": 2, "rewards": { "credits": 1500, "neuralKeys": 1, "chromeShards": 35, "seasonXp": 420 } },
-    { "id": "gig_um_04", "districtId": "undermarket", "titleKey": "gig.gig_um_04.title", "descKey": "gig.gig_um_04.desc", "type": "hack", "difficulty": 4, "rewards": { "credits": 2500, "neuralKeys": 1, "chromeShards": 60, "seasonXp": 580 } },
-    { "id": "gig_dt_01", "districtId": "dead_tide", "titleKey": "gig.gig_dt_01.title", "descKey": "gig.gig_dt_01.desc", "type": "intel", "difficulty": 3, "rewards": { "credits": 2000, "neuralKeys": 1, "chromeShards": 50, "seasonXp": 500 } },
-    { "id": "gig_dt_02", "districtId": "dead_tide", "titleKey": "gig.gig_dt_02.title", "descKey": "gig.gig_dt_02.desc", "type": "hack", "difficulty": 5, "rewards": { "credits": 3400, "neuralKeys": 2, "chromeShards": 90, "seasonXp": 750 } },
-    { "id": "gig_dt_03", "districtId": "dead_tide", "titleKey": "gig.gig_dt_03.title", "descKey": "gig.gig_dt_03.desc", "type": "courier", "difficulty": 2, "rewards": { "credits": 1600, "neuralKeys": 1, "chromeShards": 40, "seasonXp": 440 } },
-    { "id": "gig_dt_04", "districtId": "dead_tide", "titleKey": "gig.gig_dt_04.title", "descKey": "gig.gig_dt_04.desc", "type": "bounty", "difficulty": 4, "rewards": { "credits": 2700, "neuralKeys": 2, "chromeShards": 65, "seasonXp": 620 } }
+    {
+      "id": "gig_sky_01",
+      "districtId": "sky_spire",
+      "titleKey": "gig.gig_sky_01.title",
+      "descKey": "gig.gig_sky_01.desc",
+      "type": "hack",
+      "difficulty": 3,
+      "rewards": {
+        "credits": 1800,
+        "neuralKeys": 1,
+        "chromeShards": 45,
+        "seasonXp": 450
+      }
+    },
+    {
+      "id": "gig_sky_02",
+      "districtId": "sky_spire",
+      "titleKey": "gig.gig_sky_02.title",
+      "descKey": "gig.gig_sky_02.desc",
+      "type": "escort",
+      "difficulty": 4,
+      "rewards": {
+        "credits": 2400,
+        "neuralKeys": 1,
+        "chromeShards": 60,
+        "seasonXp": 550
+      }
+    },
+    {
+      "id": "gig_sky_03",
+      "districtId": "sky_spire",
+      "titleKey": "gig.gig_sky_03.title",
+      "descKey": "gig.gig_sky_03.desc",
+      "type": "intel",
+      "difficulty": 2,
+      "rewards": {
+        "credits": 1400,
+        "neuralKeys": 1,
+        "chromeShards": 30,
+        "seasonXp": 400
+      }
+    },
+    {
+      "id": "gig_sky_04",
+      "districtId": "sky_spire",
+      "titleKey": "gig.gig_sky_04.title",
+      "descKey": "gig.gig_sky_04.desc",
+      "type": "bounty",
+      "difficulty": 5,
+      "rewards": {
+        "credits": 3200,
+        "neuralKeys": 2,
+        "chromeShards": 75,
+        "seasonXp": 700
+      }
+    },
+    {
+      "id": "gig_um_01",
+      "districtId": "undermarket",
+      "titleKey": "gig.gig_um_01.title",
+      "descKey": "gig.gig_um_01.desc",
+      "type": "courier",
+      "difficulty": 1,
+      "rewards": {
+        "credits": 1200,
+        "neuralKeys": 1,
+        "chromeShards": 30,
+        "seasonXp": 350
+      }
+    },
+    {
+      "id": "gig_um_02",
+      "districtId": "undermarket",
+      "titleKey": "gig.gig_um_02.title",
+      "descKey": "gig.gig_um_02.desc",
+      "type": "bounty",
+      "difficulty": 3,
+      "rewards": {
+        "credits": 1900,
+        "neuralKeys": 1,
+        "chromeShards": 45,
+        "seasonXp": 480
+      }
+    },
+    {
+      "id": "gig_um_03",
+      "districtId": "undermarket",
+      "titleKey": "gig.gig_um_03.title",
+      "descKey": "gig.gig_um_03.desc",
+      "type": "escort",
+      "difficulty": 2,
+      "rewards": {
+        "credits": 1500,
+        "neuralKeys": 1,
+        "chromeShards": 35,
+        "seasonXp": 420
+      }
+    },
+    {
+      "id": "gig_um_04",
+      "districtId": "undermarket",
+      "titleKey": "gig.gig_um_04.title",
+      "descKey": "gig.gig_um_04.desc",
+      "type": "hack",
+      "difficulty": 4,
+      "rewards": {
+        "credits": 2500,
+        "neuralKeys": 1,
+        "chromeShards": 60,
+        "seasonXp": 580
+      }
+    },
+    {
+      "id": "gig_dt_01",
+      "districtId": "dead_tide",
+      "titleKey": "gig.gig_dt_01.title",
+      "descKey": "gig.gig_dt_01.desc",
+      "type": "intel",
+      "difficulty": 3,
+      "rewards": {
+        "credits": 2000,
+        "neuralKeys": 1,
+        "chromeShards": 50,
+        "seasonXp": 500
+      }
+    },
+    {
+      "id": "gig_dt_02",
+      "districtId": "dead_tide",
+      "titleKey": "gig.gig_dt_02.title",
+      "descKey": "gig.gig_dt_02.desc",
+      "type": "hack",
+      "difficulty": 5,
+      "rewards": {
+        "credits": 3400,
+        "neuralKeys": 2,
+        "chromeShards": 90,
+        "seasonXp": 750
+      }
+    },
+    {
+      "id": "gig_dt_03",
+      "districtId": "dead_tide",
+      "titleKey": "gig.gig_dt_03.title",
+      "descKey": "gig.gig_dt_03.desc",
+      "type": "courier",
+      "difficulty": 2,
+      "rewards": {
+        "credits": 1600,
+        "neuralKeys": 1,
+        "chromeShards": 40,
+        "seasonXp": 440
+      }
+    },
+    {
+      "id": "gig_dt_04",
+      "districtId": "dead_tide",
+      "titleKey": "gig.gig_dt_04.title",
+      "descKey": "gig.gig_dt_04.desc",
+      "type": "bounty",
+      "difficulty": 4,
+      "rewards": {
+        "credits": 2700,
+        "neuralKeys": 2,
+        "chromeShards": 65,
+        "seasonXp": 620
+      }
+    }
   ],
   "endings": [
     {
@@ -190,10 +740,19 @@
       "summaryKey": "ending.blackwall_singularity.summary",
       "epilogueKey": "ending.blackwall_singularity.epilogue",
       "priority": 100,
-      "requiredFlags": ["nyx_handshake_complete", "ending_path_singularity"],
-      "forbiddenFlags": ["nyx_firewall_purged"],
-      "minFactionRep": { "blackwall_syndicate": 25 },
-      "minNpcTrust": { "zero_mori": 35 }
+      "requiredFlags": [
+        "nyx_handshake_complete",
+        "ending_path_singularity"
+      ],
+      "forbiddenFlags": [
+        "nyx_firewall_purged"
+      ],
+      "minFactionRep": {
+        "blackwall_syndicate": 25
+      },
+      "minNpcTrust": {
+        "zero_mori": 35
+      }
     },
     {
       "id": "ending_orbital_ascension",
@@ -201,10 +760,22 @@
       "summaryKey": "ending.orbital_ascension.summary",
       "epilogueKey": "ending.orbital_ascension.epilogue",
       "priority": 90,
-      "requiredFlags": ["orbital_key_forged", "sera_data_secured", "ending_path_ascension"],
-      "forbiddenFlags": ["orbital_lift_sabotaged"],
-      "minFactionRep": { "orbis_kagura": 20, "pacifica_watch": 15 },
-      "minNpcTrust": { "sera_kang": 30, "captain_reyes": 20 }
+      "requiredFlags": [
+        "orbital_key_forged",
+        "sera_data_secured",
+        "ending_path_ascension"
+      ],
+      "forbiddenFlags": [
+        "orbital_lift_sabotaged"
+      ],
+      "minFactionRep": {
+        "orbis_kagura": 20,
+        "pacifica_watch": 15
+      },
+      "minNpcTrust": {
+        "sera_kang": 30,
+        "captain_reyes": 20
+      }
     },
     {
       "id": "ending_civic_liberation",
@@ -212,10 +783,22 @@
       "summaryKey": "ending.civic_liberation.summary",
       "epilogueKey": "ending.civic_liberation.epilogue",
       "priority": 80,
-      "requiredFlags": ["civic_relay_armed", "han_dossier_verified", "ending_path_liberation"],
-      "forbiddenFlags": ["engram_vault_locked"],
-      "minFactionRep": { "civic_front": 25, "chrome_tigers": 15 },
-      "minNpcTrust": { "lyra_chen": 30, "doc_voss": 25 }
+      "requiredFlags": [
+        "civic_relay_armed",
+        "han_dossier_verified",
+        "ending_path_liberation"
+      ],
+      "forbiddenFlags": [
+        "engram_vault_locked"
+      ],
+      "minFactionRep": {
+        "civic_front": 25,
+        "chrome_tigers": 15
+      },
+      "minNpcTrust": {
+        "lyra_chen": 30,
+        "doc_voss": 25
+      }
     }
   ]
 }

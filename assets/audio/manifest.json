@@ -1,0 +1,115 @@
+{
+  "sampleRate": 44100,
+  "bitDepth": 16,
+  "channels": 1,
+  "assets": [
+    {
+      "filename": "bgm_sky_spire.wav",
+      "category": "bgm",
+      "loop": true,
+      "durationSec": 8.0,
+      "sampleRate": 44100,
+      "bytes": 705644,
+      "sha256": "3a1ef5113852e54a73a71b238fe5e4e62ef92b3a8524ccea2c4a02d6806518b7"
+    },
+    {
+      "filename": "bgm_undermarket.wav",
+      "category": "bgm",
+      "loop": true,
+      "durationSec": 8.1356,
+      "sampleRate": 44100,
+      "bytes": 717604,
+      "sha256": "0cea832452cb51fc12327e7763c3e3795204b4f463ebf26527c5f9a68a266dc6"
+    },
+    {
+      "filename": "bgm_dead_tide.wav",
+      "category": "bgm",
+      "loop": true,
+      "durationSec": 8.0,
+      "sampleRate": 44100,
+      "bytes": 705644,
+      "sha256": "690d32c517ebbe8550536272a3882970e41d376aaa5b6fa60b8af33de56ec34d"
+    },
+    {
+      "filename": "sfx_rain_loop.wav",
+      "category": "ambience",
+      "loop": true,
+      "durationSec": 6.0,
+      "sampleRate": 44100,
+      "bytes": 529244,
+      "sha256": "ea0b60a4dbdeba26c0fa1a8aa4ce71dcd674e267d707d0592b52e5356498fde0"
+    },
+    {
+      "filename": "sfx_hoverbike_hum.wav",
+      "category": "sfx",
+      "loop": true,
+      "durationSec": 4.0,
+      "sampleRate": 44100,
+      "bytes": 352844,
+      "sha256": "65e966e3813502992f5a436ef61744a0cadb95a9769a84562191fba76bb4111e"
+    },
+    {
+      "filename": "sfx_gun_smart.wav",
+      "category": "sfx",
+      "loop": false,
+      "durationSec": 0.28,
+      "sampleRate": 44100,
+      "bytes": 24740,
+      "sha256": "b9dac43a102ff86bae0c59b123913acaf50273fcd2cada5453584732f8626a25"
+    },
+    {
+      "filename": "sfx_katana_slash.wav",
+      "category": "sfx",
+      "loop": false,
+      "durationSec": 0.35,
+      "sampleRate": 44100,
+      "bytes": 30914,
+      "sha256": "08a2d81ecb670eb03ade1a1fd4fe256a1794d906858e9d4fbba5500d8ad9c423"
+    },
+    {
+      "filename": "sfx_quickhack_upload.wav",
+      "category": "sfx",
+      "loop": false,
+      "durationSec": 0.55,
+      "sampleRate": 44100,
+      "bytes": 48554,
+      "sha256": "fddba3c7baaa63df0b6fde4cdc1330d34c02cf16aed929ec2451a8a59658158c"
+    },
+    {
+      "filename": "sfx_sandevistan_shift.wav",
+      "category": "sfx",
+      "loop": false,
+      "durationSec": 0.75,
+      "sampleRate": 44100,
+      "bytes": 66194,
+      "sha256": "990ae14d86f7f8462368d185195e88e036f5d2205278f88c5f0fe9564ac8ca9b"
+    },
+    {
+      "filename": "sfx_holocomms_ping.wav",
+      "category": "sfx",
+      "loop": false,
+      "durationSec": 0.45,
+      "sampleRate": 44100,
+      "bytes": 39734,
+      "sha256": "da057e165a74fcf73309f1e167d2df58119aba1a5c17483a1fd90d5024d9afce"
+    },
+    {
+      "filename": "sfx_gacha_ssr_fanfare.wav",
+      "category": "sfx",
+      "loop": false,
+      "durationSec": 1.6,
+      "sampleRate": 44100,
+      "bytes": 141164,
+      "sha256": "9004b6e1bbd93efd3f56be783b99985b4fb25e0a947ccf61145a1f8c0b7140b9"
+    },
+    {
+      "filename": "sfx_ui_click.wav",
+      "category": "sfx",
+      "loop": false,
+      "durationSec": 0.09,
+      "sampleRate": 44100,
+      "bytes": 7982,
+      "sha256": "4e7e1fdf328ba8a5180391065913ab61a9a869750a657b6fd71b2540503a5cd6"
+    }
+  ]
+}
